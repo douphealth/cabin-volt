@@ -1,5 +1,6 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { REG, yesNo } from "@/lib/registry";
+import { moreAirlines } from "@/lib/related";
 import { PageHead } from "@/components/Shell";
 import { Faq, Block } from "@/components/Faq";
 import { airlineAnswer, airlineFaq, airlineStats, peers, CAPACITIES, mahToWh, whVerdict, verdictClass, verified } from "@/lib/content";
@@ -49,6 +50,7 @@ function Page() {
       <Block title={`How ${a.short} compares with other airlines`}>
         <div className="overflow-x-auto"><table className="w-full text-sm border rounded-xl"><thead><tr className="text-left font-mono text-[11px] uppercase"><th className="p-3">Airline</th><th className="p-3">Banks</th><th className="p-3">Max Wh</th><th className="p-3">100–160 Wh</th><th className="p-3">In-flight use</th></tr></thead>
           <tbody>{[a, ...peers(a)].map((x) => <tr key={x.id} className={`border-t ${x.id === a.id ? "bg-secondary/50" : ""}`}><td className="p-3">{x.id === a.id ? <strong>{x.name}</strong> : <Link to="/airlines/$id" params={{ id: x.id }} className="hover:text-primary underline-offset-2 hover:underline">{x.name}</Link>}</td><td className="p-3">{x.limit ?? "?"}</td><td className="p-3 font-mono">{x.maxWh ? `${x.maxExclusive ? "<" : "≤"}${x.maxWh}` : "?"}</td><td className="p-3">{yesNo(x.large)}</td><td className="p-3">{yesNo(x.use)}</td></tr>)}</tbody></table></div>
+        <div className="flex flex-wrap gap-2">{moreAirlines(a.id).map((x) => <Link key={x.id} to="/airlines/$id" params={{ id: x.id }} className="border rounded-full px-3 py-1 text-sm hover:border-primary">{x.name} power bank rules</Link>)}</div>
         <p><Link to="/airlines" className="text-primary">See all {REG.airlines.length} airlines →</Link></p>
       </Block>
       <Block title="Before you fly: a 4-step check">
