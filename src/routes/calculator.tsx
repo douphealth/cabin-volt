@@ -13,15 +13,15 @@ const FAQ: QA[] = [
   { q: "How do you convert mAh to Wh?", a: "Multiply the capacity in mAh by the nominal cell voltage, then divide by 1,000. For example, 20,000 mAh × 3.7 V ÷ 1,000 = 74 Wh." },
   { q: "Which voltage should I use?", a: "Use the nominal cell voltage printed on the battery, usually 3.6 V, 3.7 V or 3.85 V. Do not use the 5 V USB output voltage, which would overstate the energy." },
   { q: "How many mAh is 100 Wh?", a: `About ${mahFor(100).toLocaleString("en")} mAh at 3.7 V, or about ${mahFor(100, 3.6).toLocaleString("en")} mAh at 3.6 V.` },
-  { q: "Why do airlines use Wh instead of mAh?", a: "Watt-hours measure stored energy regardless of voltage, so one limit works for every battery type. Airline and FAA limits are 100 Wh without approval and 160 Wh with approval." },
+  { q: "Why do airlines use Wh instead of mAh?", a: "Watt-hours measure stored energy regardless of voltage, so one limit works for every battery type. The limit for power banks is 100 Wh. Until 31 December 2026, 100–160 Wh can travel with airline approval; from 1 January 2027 the IATA rules forbid it." },
 ];
 
 export const Route = createFileRoute("/calculator")({
   head: () => ({ meta: [
     { title: "mAh to Wh converter for power banks and flights | CabinVolt" },
-    { name: "description", content: "Convert mAh to Wh (watt-hours) with the formula Wh = mAh × V ÷ 1000, see a table of common power bank sizes, and check them against the 100 Wh and 160 Wh flight limits." },
+    { name: "description", content: "Convert mAh to Wh (watt-hours) with the formula Wh = mAh × V ÷ 1000, see a table of common power bank sizes, and check them against the 100 Wh flight limit." },
     { property: "og:title", content: "mAh to Wh calculator for flights" },
-    { property: "og:description", content: "See instantly if your power bank is under 100 Wh or 160 Wh." },
+    { property: "og:description", content: "See instantly if your power bank is under the 100 Wh flight limit." },
     { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" },
   ] }),
   component: Calc,
@@ -31,7 +31,7 @@ function Calc() {
   const [mah, setMah] = useState(20000);
   const [v, setV] = useState(3.7);
   const wh = calculateWh(mah, v);
-  const zone = wh == null ? "" : wh > 160 ? "Above 160 Wh — not allowed as a passenger power bank." : wh > 100 ? "100–160 Wh — most airlines require approval, max two." : "Under 100 Wh — the usual cabin threshold. Airline limits still apply.";
+  const zone = wh == null ? "" : wh > 160 ? "Above 160 Wh — not allowed as a passenger power bank." : wh > 100 ? "100–160 Wh — not allowed from 1 January 2027. Until then, airline approval is needed." : "Under 100 Wh — the usual cabin threshold. Airline limits still apply.";
   return (
     <>
       <PageHead eyebrow="Wh calculator" title="Drag to see where you land.">Wh = mAh × nominal cell voltage ÷ 1000. Use the cell voltage on the label (usually 3.6–3.85 V), never the 5 V USB output.</PageHead>
@@ -52,7 +52,7 @@ function Calc() {
         <div>
           <h2 className="font-display text-2xl font-semibold">How to convert mAh to Wh</h2>
           <p className="mt-3 text-muted-foreground leading-relaxed">Watt-hours = milliamp-hours × nominal cell voltage ÷ 1,000. Most power banks use lithium-ion cells with a nominal voltage of 3.6–3.85 V; the label or manual states it. A 10,000 mAh power bank at 3.7 V holds 37 Wh.</p>
-          <p className="mt-3 text-muted-foreground leading-relaxed">Airlines care about Wh because it measures stored energy. Up to 100 Wh can go in carry-on without approval; 101–160 Wh needs airline approval; above 160 Wh is not allowed as a passenger spare.</p>
+          <p className="mt-3 text-muted-foreground leading-relaxed">Airlines care about Wh because it measures stored energy. Up to 100 Wh can go in carry-on without approval on most airlines. From 1 January 2027 the IATA rules forbid larger power banks. Until then, 101–160 Wh needs airline approval, and above 160 Wh is never allowed.</p>
           <p className="mt-3 text-sm"><Link to="/portable-charger-on-plane" className="text-primary hover:underline">Full rules for flying with a power bank →</Link> · <Link to="/100wh-power-banks" className="text-primary hover:underline">About 100 Wh power banks →</Link></p>
         </div>
         <div>

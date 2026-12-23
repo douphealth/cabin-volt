@@ -3,6 +3,7 @@ import { POWER_BANK_PICKS } from "@/lib/picks";
 import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { evaluateLookup, suggestions } from "@/lib/logic";
+import { flightDay, over100Banned } from "@/lib/rule-dates";
 import { REG, reasonText, levelLabel, t, type Model } from "@/lib/registry";
 import { WhGauge } from "@/components/WhGauge";
 import { LevelBadge } from "@/components/Shell";
@@ -33,13 +34,14 @@ function Index() {
   const [volts, setVolts] = useState("3.7");
   const [whInput, setWhInput] = useState("");
   const [serial, setSerial] = useState("");
+  const [flightDate, setFlightDate] = useState("");
   const [india, setIndia] = useState(false);
   const [adv, setAdv] = useState(false);
 
   const sugg = useMemo(() => (model ? [] : suggestions(modelText, REG.models)) as Model[], [modelText, model]);
   const result = useMemo(() => evaluateLookup({
-    modelId: model?.id, modelText, airlineId, quantity, mah: mah || "", volts: mah ? volts : "", whInput, serial, from: india ? "IN" : "", to: "", via: "",
-  }, REG), [model, modelText, airlineId, quantity, mah, volts, whInput, serial, india]);
+    modelId: model?.id, modelText, airlineId, quantity, mah: mah || "", volts: mah ? volts : "", whInput, serial, flightDate, from: india ? "IN" : "", to: "", via: "",
+  }, REG), [model, modelText, airlineId, quantity, mah, volts, whInput, serial, flightDate, india]);
   const touched = modelText || airlineId || mah || whInput;
   const sev = result.severity as "danger" | "caution" | "info";
   const ring = sev === "danger" ? "border-danger/60" : sev === "caution" ? "border-caution/60" : "border-safe/60";
@@ -107,6 +109,7 @@ function Index() {
                 <div><label className="text-xs text-muted-foreground">Serial number</label><input className={field + " mt-1 font-mono"} value={serial} onChange={(e) => setSerial(e.target.value)} /></div>
                 <div><label className="text-xs text-muted-foreground">Capacity (mAh)</label><input className={field + " mt-1 font-mono"} value={mah} onChange={(e) => setMah(e.target.value)} placeholder="20000" /></div>
                 <div><label className="text-xs text-muted-foreground">Cell voltage (V)</label><input className={field + " mt-1 font-mono"} value={volts} onChange={(e) => setVolts(e.target.value)} /></div>
+                <div className="col-span-2"><label htmlFor="cv-flight-date" className="text-xs text-muted-foreground">Date of your last flight (include the return)</label><input id="cv-flight-date" type="date" className={field + " mt-1 font-mono"} value={flightDate} onChange={(e) => setFlightDate(e.target.value)} /></div>
                 <label className="col-span-2 flex items-center gap-2 text-sm"><input type="checkbox" checked={india} onChange={(e) => setIndia(e.target.checked)} className="accent-primary" /> Route touches India (DGCA rules)</label>
               </div>
             )}
@@ -119,7 +122,7 @@ function Index() {
           <p className="text-xs text-muted-foreground mb-5">Dataset snapshot {REG.provenance.snapshotAsOf} · source verification varies by record · not flight clearance.</p>
           <div className="grid md:grid-cols-[auto_1fr] gap-8 items-center">
             <div className="flex flex-col items-center">
-              <WhGauge wh={result.wh} />
+              <WhGauge wh={result.wh} banned={over100Banned(flightDay(flightDate))} />
               <span className="font-mono text-[11px] text-muted-foreground uppercase">{result.whOrigin === "unknown" ? "rating unverified" : `${result.whOrigin} rating`}</span>
             </div>
             <div>

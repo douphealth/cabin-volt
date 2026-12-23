@@ -1,4 +1,5 @@
 // @ts-nocheck
+import { flightDay, over100Banned } from './rule-dates';
 // CabinVolt safety engine. No network, no telemetry, no optimistic safety claims.
 // A lookup is a dated reference check, never a flight clearance or certification.
 export function normalize(value: any = '') {
@@ -103,6 +104,7 @@ export function evaluateLookup(input: any, registry: any, now: Date = new Date()
     add('caution', 'wh-conflict', [...new Set([...(model?.sources || []), 'icao'])],'flight');
   } else if (wh != null) {
     if (wh > 160) add('danger','wh-above-160',['icao','faa'],'flight');
+    else if (wh > 100 && over100Banned(flightDay(input.flightDate, now))) add('danger','over-100-from-2027',['iata_dgr68','iata_dgr68_table'],'flight');
     else if (airline?.maxWh != null) {
       const exceeds = airline.maxExclusive ? wh >= airline.maxWh : wh > airline.maxWh;
       if (exceeds && airline.large === 'approval' && wh <= 160 && wh > 100) add('caution','airline-approval-required',[sourceKey],'flight');

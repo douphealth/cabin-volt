@@ -2,6 +2,7 @@ import { createFileRoute, Link } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import { REG, yesNo, hasDocumentedOnboardUse } from "@/lib/registry";
 import { PageHead } from "@/components/Shell";
+import { effectiveMaxWh } from "@/lib/content";
 import { Button } from "@/components/ui/button";
 
 export const Route = createFileRoute("/airlines/")({
@@ -38,7 +39,7 @@ function Airlines() {
               <div className="flex justify-between items-start"><h3 className="font-display text-lg font-semibold">{a.name}</h3><span className="font-mono text-xs border rounded px-1.5 py-0.5">{a.iata}</span></div>
               <div className="grid grid-cols-3 gap-2 mt-4 text-center">
                 <div className="rounded-lg bg-secondary/60 py-2"><div className="font-display text-2xl font-bold">{a.limit ?? "?"}</div><div className="font-mono text-[10px] text-muted-foreground">MAX</div></div>
-                <div className="rounded-lg bg-secondary/60 py-2"><div className="font-display text-2xl font-bold">{a.maxWh ?? "?"}</div><div className="font-mono text-[10px] text-muted-foreground">WH</div></div>
+                <div className="rounded-lg bg-secondary/60 py-2"><div className="font-display text-2xl font-bold">{effectiveMaxWh(a) ?? "?"}</div><div className="font-mono text-[10px] text-muted-foreground">WH</div></div>
                 <div className="rounded-lg bg-secondary/60 py-2 flex flex-col justify-center"><div className={`text-xs font-semibold ${a.use === "no" ? "text-danger" : a.use === "yes" ? "text-safe" : "text-caution"}`}>{yesNo(a.use)}</div><div className="font-mono text-[10px] text-muted-foreground">USE</div></div>
               </div>
               {a.coverage !== "full" && <p className="mt-3 font-mono text-[10px] text-caution">PARTIAL COVERAGE</p>}

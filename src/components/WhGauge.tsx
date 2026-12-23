@@ -1,8 +1,10 @@
-export function WhGauge({ wh, max = 200 }: { wh: number | null; max?: number }) {
+import { banActiveToday } from "@/lib/rule-dates";
+
+export function WhGauge({ wh, max = 200, banned = banActiveToday() }: { wh: number | null; max?: number; banned?: boolean }) {
   const v = wh == null ? 0 : Math.min(wh, max);
   const pct = v / max;
   const r = 80, c = Math.PI * r;
-  const color = wh == null ? "var(--muted-foreground)" : wh > 160 ? "var(--danger)" : wh > 100 ? "var(--caution)" : "var(--safe)";
+  const color = wh == null ? "var(--muted-foreground)" : wh > (banned ? 100 : 160) ? "var(--danger)" : wh > 100 ? "var(--caution)" : "var(--safe)";
   const tick = (w: number) => {
     const a = Math.PI * (1 - w / max);
     return { x: 100 + Math.cos(a) * 92, y: 100 - Math.sin(a) * 92 };

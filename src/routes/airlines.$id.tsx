@@ -3,7 +3,7 @@ import { REG, yesNo } from "@/lib/registry";
 import { moreAirlines } from "@/lib/related";
 import { PageHead } from "@/components/Shell";
 import { Faq, Block } from "@/components/Faq";
-import { airlineAnswer, airlineFaq, airlineStats, peers, CAPACITIES, mahToWh, whVerdict, verdictClass, verified } from "@/lib/content";
+import { airlineAnswer, airlineFaq, airlineStats, peers, CAPACITIES, effectiveMaxWh, largeLabel, mahToWh, whVerdict, verdictClass, verified } from "@/lib/content";
 import { AmazonPicks } from "@/components/AmazonPicks";
 import { POWER_BANK_PICKS } from "@/lib/picks";
 
@@ -22,7 +22,7 @@ function Page() {
   const a = Route.useLoaderData();
   const src = REG.sources[a.source];
   const banned = REG.models.filter((m) => a.bannedModels?.includes(m.id));
-  const facts = [["Power banks allowed", a.limit ?? "Unverified"], ["Max per bank", a.maxWh ? `${a.maxExclusive ? "<" : "≤"} ${a.maxWh} Wh` : "Unverified"], ["Over 100 Wh", yesNo(a.large)], ["Charge devices onboard", yesNo(a.use)], ["Recharge the bank onboard", yesNo(a.recharge)], ["Recalled units", a.banRecalled ? "Banned" : "Not stated"]];
+  const facts = [["Power banks allowed", a.limit ?? "Unverified"], ["Max per bank", a.maxWh ? `${a.maxExclusive ? "<" : "≤"} ${effectiveMaxWh(a)} Wh` : "Unverified"], ["Over 100 Wh", largeLabel(a)], ["Charge devices onboard", yesNo(a.use)], ["Recharge the bank onboard", yesNo(a.recharge)], ["Recalled units", a.banRecalled ? "Banned" : "Not stated"]];
   return (
     <>
       <PageHead eyebrow={`${a.iata} · ${a.coverage} coverage`} title={a.name}>{a.note}</PageHead>
@@ -40,7 +40,7 @@ function Page() {
       </section>
       <Block title={`Can I bring a power bank on ${a.short}?`}>
         <p className="text-foreground text-lg">{airlineAnswer(a)}</p>
-        {verified(a) && (() => { const s = airlineStats(a); return <p>Among the {s.total} airlines with verified limits in CabinVolt, {s.oneBank} cap passengers at one power bank{s.isOneBank ? ` (${a.short} is one of them)` : ""}, {s.noUse} ban in-flight use, and {s.approval} accept 100–160 Wh units with approval.</p>; })()}
+        {verified(a) && (() => { const s = airlineStats(a); return <p>Among the {s.total} airlines with verified limits in CabinVolt, {s.oneBank} cap passengers at one power bank{s.isOneBank ? ` (${a.short} is one of them)` : ""}, {s.noUse} ban in-flight use, and {s.approval} published an approval route for 100–160 Wh units in 2026. From 1 January 2027 the IATA rules forbid power banks over 100 Wh.</p>; })()}
       </Block>
       <Block title={`Which power bank sizes are allowed on ${a.short}?`}>
         <p>Watt-hours (Wh) decide what flies, not mAh. Convert with mAh × {"3.7"} V ÷ 1000, or read the Wh value printed on the label, which always takes precedence.</p>
@@ -49,7 +49,7 @@ function Page() {
       </Block>
       <Block title={`How ${a.short} compares with other airlines`}>
         <div className="overflow-x-auto"><table className="w-full text-sm border rounded-xl"><thead><tr className="text-left font-mono text-[11px] uppercase"><th className="p-3">Airline</th><th className="p-3">Banks</th><th className="p-3">Max Wh</th><th className="p-3">100–160 Wh</th><th className="p-3">In-flight use</th></tr></thead>
-          <tbody>{[a, ...peers(a)].map((x) => <tr key={x.id} className={`border-t ${x.id === a.id ? "bg-secondary/50" : ""}`}><td className="p-3">{x.id === a.id ? <strong>{x.name}</strong> : <Link to="/airlines/$id" params={{ id: x.id }} className="hover:text-primary underline-offset-2 hover:underline">{x.name}</Link>}</td><td className="p-3">{x.limit ?? "?"}</td><td className="p-3 font-mono">{x.maxWh ? `${x.maxExclusive ? "<" : "≤"}${x.maxWh}` : "?"}</td><td className="p-3">{yesNo(x.large)}</td><td className="p-3">{yesNo(x.use)}</td></tr>)}</tbody></table></div>
+          <tbody>{[a, ...peers(a)].map((x) => <tr key={x.id} className={`border-t ${x.id === a.id ? "bg-secondary/50" : ""}`}><td className="p-3">{x.id === a.id ? <strong>{x.name}</strong> : <Link to="/airlines/$id" params={{ id: x.id }} className="hover:text-primary underline-offset-2 hover:underline">{x.name}</Link>}</td><td className="p-3">{x.limit ?? "?"}</td><td className="p-3 font-mono">{x.maxWh ? `${x.maxExclusive ? "<" : "≤"}${effectiveMaxWh(x)}` : "?"}</td><td className="p-3">{largeLabel(x)}</td><td className="p-3">{yesNo(x.use)}</td></tr>)}</tbody></table></div>
         <div className="flex flex-wrap gap-2">{moreAirlines(a.id).map((x) => <Link key={x.id} to="/airlines/$id" params={{ id: x.id }} className="border rounded-full px-3 py-1 text-sm hover:border-primary">{x.name} power bank rules</Link>)}</div>
         <p><Link to="/airlines" className="text-primary">See all {REG.airlines.length} airlines →</Link></p>
       </Block>

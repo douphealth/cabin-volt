@@ -1,4 +1,5 @@
 import { REG, scopeLabel, yesNo, type Airline, type Model } from "@/lib/registry";
+import { banActiveToday } from "@/lib/rule-dates";
 import type { QA } from "@/components/Faq";
 
 /** Long-form page copy derived only from registry fields — no invented facts. */
@@ -10,11 +11,15 @@ export const mahToWh = (mah: number) => Math.round((mah * NOMINAL_V) / 100) / 10
 const banks = (n: number) => (n === 1 ? "one power bank" : `${n} power banks`);
 export const verified = (a: Airline) => a.maxWh != null && a.limit != null;
 
-export function whVerdict(a: Airline, wh: number): "Allowed" | "With approval" | "Not allowed" | "Check airline" {
+export const effectiveMaxWh = (a: Airline) => (a.maxWh != null && banActiveToday() ? Math.min(a.maxWh, 100) : a.maxWh);
+export const largeLabel = (a: Airline) => (a.large === "no" ? yesNo("no") : banActiveToday() ? "Above IATA limit" : a.large === "approval" ? "Approval, until 31 Dec 2026" : yesNo(a.large));
+
+export function whVerdict(a: Airline, wh: number): "Allowed" | "Approval, until 31 Dec 2026" | "Above IATA limit" | "Not allowed" | "Check airline" {
+  if (wh > 100 && banActiveToday() && a.large !== "no") return "Above IATA limit";
   if (!verified(a)) return "Check airline";
   const max = a.maxWh as number;
   if (wh <= 100 && (a.maxExclusive ? wh < max : wh <= max)) return "Allowed";
-  if (wh > 100 && wh <= 160 && a.large === "approval") return "With approval";
+  if (wh > 100 && wh <= 160 && a.large === "approval") return "Approval, until 31 Dec 2026";
   return "Not allowed";
 }
 
@@ -32,16 +37,16 @@ function rechargeText(a: Airline) {
   return `Whether you may recharge the power bank from the seat supply is not confirmed in our records.`;
 }
 function largeText(a: Airline) {
-  if (a.large === "approval") return `Power banks rated between 100 and 160 Wh need ${a.short}'s approval before travel; anything above 160 Wh is refused.`;
+  if (a.large === "approval") return `Power banks rated between 100 and 160 Wh need ${a.short}'s approval for flights until 31 December 2026. From 1 January 2027 the IATA rules forbid power banks above 100 Wh, so do not plan to take one.`;
   if (a.large === "no") return `Power banks above 100 Wh are not accepted.`;
   return "";
 }
 
 export function airlineAnswer(a: Airline): string {
   if (!verified(a)) {
-    return `We have not verified ${a.name}'s numeric power-bank limits yet${a.banRecalled ? `, but its policy refuses recalled power banks` : ""}. Check the official ${a.short} source linked on this page before you fly. Power banks are never allowed in checked baggage under ICAO dangerous-goods rules.`;
+    return `We have not verified ${a.name}'s numeric power-bank limits yet${a.banRecalled ? `, but its policy refuses recalled power banks` : ""}. Check the official ${a.short} source linked on this page before you fly. From 1 January 2027 the IATA rules forbid power banks above 100 Wh. Power banks are never allowed in checked baggage under ICAO dangerous-goods rules.`;
   }
-  return `Yes, with limits. ${a.name} allows ${banks(a.limit as number)} per passenger in cabin baggage, each ${a.maxExclusive ? "under" : "up to"} ${a.maxWh} Wh. ${largeText(a)} ${useText(a)} ${rechargeText(a)} Power banks are never allowed in checked baggage.`.replace(/\s+/g, " ").trim();
+  return `Yes, with limits. ${a.name} allows ${banks(a.limit as number)} per passenger in cabin baggage, each ${a.maxExclusive ? "under" : "up to"} ${effectiveMaxWh(a)} Wh. ${largeText(a)} ${useText(a)} ${rechargeText(a)} Power banks are never allowed in checked baggage.`.replace(/\s+/g, " ").trim();
 }
 
 export function airlineStats(a: Airline) {
@@ -68,7 +73,7 @@ export function airlineFaq(a: Airline): QA[] {
   const out: QA[] = [];
   if (verified(a)) {
     out.push({ q: `How many power banks can I take on ${a.short}?`, a: `${a.name} allows ${banks(a.limit as number)} per passenger, carried in cabin baggage only.${srcTxt}` });
-    out.push({ q: `What is the maximum power bank size on ${a.short}?`, a: `Each power bank must be ${a.maxExclusive ? "under" : "at most"} ${a.maxWh} Wh. ${largeText(a)}`.trim() });
+    out.push({ q: `What is the maximum power bank size on ${a.short}?`, a: `Each power bank must be ${a.maxExclusive ? "under" : "at most"} ${effectiveMaxWh(a)} Wh. ${largeText(a)}`.trim() });
     out.push({ q: `Is a 20,000 mAh power bank allowed on ${a.short}?`, a: `A typical 20,000 mAh power bank is about ${twenty} Wh (20,000 × ${NOMINAL_V} V ÷ 1000), so on ${a.short} it is: ${whVerdict(a, twenty).toLowerCase()}. Always check the Wh value printed on your own unit.` });
   } else {
     out.push({ q: `How many power banks can I take on ${a.short}?`, a: `We have not verified ${a.short}'s numeric limit. Check the airline's official dangerous-goods page before you fly.${srcTxt}` });
@@ -122,5 +127,5 @@ export function modelFaq(m: Model): QA[] {
   ];
 }
 
-export const verdictClass = (v: string) => (v === "Allowed" ? "text-safe" : v === "Not allowed" ? "text-danger" : "text-caution");
+export const verdictClass = (v: string) => (v === "Allowed" ? "text-safe" : v === "Not allowed" || v === "Above IATA limit" ? "text-danger" : "text-caution");
 export { yesNo };
