@@ -2,6 +2,18 @@
   "edition": "2026-11-01",
   "coverageNote": "Curated model notices and dated airline records, not a live global recall service. Some evidence remains unverified in the current audit. No match is not clearance.",
   "sources": {
+    "iata_dgr68": {
+      "name": "IATA — DGR 68th edition, significant changes (in force 1 January 2027)",
+      "url": "https://www.iata.org/contentassets/852fbcbda9c540b893adee66e9ad81ad/dgr-68-en-significant-changes.pdf",
+      "date": null,
+      "type": "industry"
+    },
+    "iata_dgr68_table": {
+      "name": "IATA — DGR 68th edition, Table 2.3.C (forbidden for passengers and crew)",
+      "url": "https://www.iata.org/contentassets/6fea26dd84d24b26a7a1fd5788561d6e/dgr-68-en-2.3.c.pdf",
+      "date": null,
+      "type": "industry"
+    },
     "icao": {
       "name": "ICAO — power-bank rule effective 27 March 2026",
       "url": "https://www.icao.int/news/new-power-bank-restrictions-will-safeguard-international-aviation",
@@ -735,8 +747,8 @@
       "recharge": "no",
       "coverage": "partial",
       "source": "easyjet",
-      "note": "Two power banks at most, each up to 160 Wh. For capacity over 100 Wh, confirm airline approval before travel; power bank use onboard is prohibited.",
-      "noteEl": "Έως δύο power banks των 160 Wh. Για πάνω από 100 Wh επιβεβαιώστε έγκριση πριν από την πτήση. Απαγορεύεται η χρήση onboard."
+      "note": "100 Wh maximum from 1 January 2027 under the IATA rules; approval for 100–160 Wh applies only until 31 December 2026. Two power banks at most, each up to 160 Wh. For capacity over 100 Wh, confirm airline approval before travel; power bank use onboard is prohibited.",
+      "noteEl": "Έως 100 Wh από 1 Ιανουαρίου 2027 με τους κανόνες της IATA· η έγκριση για 100–160 Wh ισχύει μόνο έως 31 Δεκεμβρίου 2026. Έως δύο power banks των 160 Wh. Για πάνω από 100 Wh επιβεβαιώστε έγκριση πριν από την πτήση. Απαγορεύεται η χρήση onboard."
     },
     {
       "id": "scoot",
@@ -751,8 +763,8 @@
       "recharge": "no",
       "coverage": "full",
       "source": "scoot",
-      "note": "Two power banks at most. Up to 100 Wh without approval; over 100 through 160 Wh only with carrier approval. Neither use nor charging onboard.",
-      "noteEl": "Έως δύο power banks. Έως 100 Wh χωρίς έγκριση, πάνω από 100 έως 160 Wh με έγκριση. Απαγορεύεται χρήση και φόρτιση onboard."
+      "note": "100 Wh maximum from 1 January 2027 under the IATA rules; approval for 100–160 Wh applies only until 31 December 2026. Two power banks at most. Up to 100 Wh without approval; over 100 through 160 Wh only with carrier approval. Neither use nor charging onboard.",
+      "noteEl": "Έως 100 Wh από 1 Ιανουαρίου 2027 με τους κανόνες της IATA· η έγκριση για 100–160 Wh ισχύει μόνο έως 31 Δεκεμβρίου 2026. Έως δύο power banks. Έως 100 Wh χωρίς έγκριση, πάνω από 100 έως 160 Wh με έγκριση. Απαγορεύεται χρήση και φόρτιση onboard."
     },
     {
       "id": "indigo",
@@ -767,8 +779,8 @@
       "recharge": "no",
       "coverage": "partial",
       "source": "indigo",
-      "note": "Cabin baggage only, max two power banks. IndiGo says each must not exceed 160 Wh; confirm approval for units over 100 Wh before departure.",
-      "noteEl": "Μόνο χειραποσκευή, έως δύο power banks. Η IndiGo δημοσιεύει όριο 160 Wh· για πάνω από 100 Wh ζητήστε προέγκριση."
+      "note": "100 Wh maximum from 1 January 2027 under the IATA rules; approval for 100–160 Wh applies only until 31 December 2026. Cabin baggage only, max two power banks. IndiGo says each must not exceed 160 Wh; confirm approval for units over 100 Wh before departure.",
+      "noteEl": "Έως 100 Wh από 1 Ιανουαρίου 2027 με τους κανόνες της IATA· η έγκριση για 100–160 Wh ισχύει μόνο έως 31 Δεκεμβρίου 2026. Μόνο χειραποσκευή, έως δύο power banks. Η IndiGo δημοσιεύει όριο 160 Wh· για πάνω από 100 Wh ζητήστε προέγκριση."
     },
     {
       "id": "vietnam",
@@ -844,7 +856,7 @@
       "coverage": "full",
       "source": "lufthansa26",
       "note": "Up to two power banks, each at most 100 Wh. No use or charging on board except approved medical devices; not in overhead lockers.",
-      "noteEl": "Έως δύο power banks. Μέχρι 100 Wh κανονικά· πάνω από 100 έως 160 Wh απαιτείται έγκριση. Απαγορεύεται χρήση ή φόρτιση εν πτήσει."
+      "noteEl": "Έως δύο power banks, έως 100 Wh το καθένα. Απαγορεύεται χρήση ή φόρτιση εν πτήσει, εκτός από εγκεκριμένες ιατρικές συσκευές. Όχι στα ντουλάπια πάνω από τα καθίσματα."
     },
     {
       "id": "klm",
@@ -859,8 +871,8 @@
       "recharge": "no",
       "coverage": "full",
       "source": "klm26",
-      "note": "Up to two power banks in cabin baggage. Above 100 through 160 Wh requires airline approval; no onboard use or charging, and do not use overhead bins.",
-      "noteEl": "Έως δύο power banks στην καμπίνα. Πάνω από 100 έως 160 Wh με έγκριση. Απαγορεύεται χρήση και φόρτιση εν πτήσει ή αποθήκευση στο ντουλάπι."
+      "note": "100 Wh maximum from 1 January 2027 under the IATA rules; approval for 100–160 Wh applies only until 31 December 2026. Up to two power banks in cabin baggage. Above 100 through 160 Wh requires airline approval; no onboard use or charging, and do not use overhead bins.",
+      "noteEl": "Έως 100 Wh από 1 Ιανουαρίου 2027 με τους κανόνες της IATA· η έγκριση για 100–160 Wh ισχύει μόνο έως 31 Δεκεμβρίου 2026. Έως δύο power banks στην καμπίνα. Πάνω από 100 έως 160 Wh με έγκριση. Απαγορεύεται χρήση και φόρτιση εν πτήσει ή αποθήκευση στο ντουλάπι."
     },
     {
       "id": "singapore",
@@ -875,8 +887,8 @@
       "recharge": "no",
       "coverage": "full",
       "source": "sia26",
-      "note": "Up to two power banks. Up to 100 Wh without approval; above 100 through 160 Wh requires approval. No onboard use or charging.",
-      "noteEl": "Έως δύο power banks: 100 Wh χωρίς έγκριση· πάνω από 100 έως 160 Wh μόνο με έγκριση. Όχι χρήση ή φόρτιση εν πτήσει."
+      "note": "100 Wh maximum from 1 January 2027 under the IATA rules; approval for 100–160 Wh applies only until 31 December 2026. Up to two power banks. Up to 100 Wh without approval; above 100 through 160 Wh requires approval. No onboard use or charging.",
+      "noteEl": "Έως 100 Wh από 1 Ιανουαρίου 2027 με τους κανόνες της IATA· η έγκριση για 100–160 Wh ισχύει μόνο έως 31 Δεκεμβρίου 2026. Έως δύο power banks: 100 Wh χωρίς έγκριση· πάνω από 100 έως 160 Wh μόνο με έγκριση. Όχι χρήση ή φόρτιση εν πτήσει."
     },
     {
       "id": "qantas",
@@ -891,8 +903,8 @@
       "recharge": "no",
       "coverage": "partial",
       "source": "qantas26",
-      "note": "Two power banks maximum, each no more than 160 Wh, carry-on only. Do not use or charge on board. Verify additional approval requirements for over 100 Wh directly.",
-      "noteEl": "Έως δύο power banks των 160 Wh, μόνο στην καμπίνα. Όχι χρήση/φόρτιση. Επιβεβαιώστε έγκριση άνω των 100 Wh."
+      "note": "100 Wh maximum from 1 January 2027 under the IATA rules; approval for 100–160 Wh applies only until 31 December 2026. Two power banks maximum, each no more than 160 Wh, carry-on only. Do not use or charge on board. Verify additional approval requirements for over 100 Wh directly.",
+      "noteEl": "Έως 100 Wh από 1 Ιανουαρίου 2027 με τους κανόνες της IATA· η έγκριση για 100–160 Wh ισχύει μόνο έως 31 Δεκεμβρίου 2026. Έως δύο power banks των 160 Wh, μόνο στην καμπίνα. Όχι χρήση/φόρτιση. Επιβεβαιώστε έγκριση άνω των 100 Wh."
     },
     {
       "id": "etihad",
@@ -939,8 +951,8 @@
       "recharge": "no",
       "coverage": "partial",
       "source": "korean26",
-      "note": "Two power banks max; 100–160 Wh requires approval. Carry-on only, protect terminals, and keep accessible. Verify route departure-specific restrictions.",
-      "noteEl": "Έως δύο power banks· 100–160 Wh μόνο με έγκριση. Μόνο χειραποσκευή. Ελέγξτε κανόνες αεροδρομίου αναχώρησης."
+      "note": "100 Wh maximum from 1 January 2027 under the IATA rules; approval for 100–160 Wh applies only until 31 December 2026. Two power banks max; 100–160 Wh requires approval. Carry-on only, protect terminals, and keep accessible. Verify route departure-specific restrictions.",
+      "noteEl": "Έως 100 Wh από 1 Ιανουαρίου 2027 με τους κανόνες της IATA· η έγκριση για 100–160 Wh ισχύει μόνο έως 31 Δεκεμβρίου 2026. Έως δύο power banks· 100–160 Wh μόνο με έγκριση. Μόνο χειραποσκευή. Ελέγξτε κανόνες αεροδρομίου αναχώρησης."
     },
     {
       "id": "airfrance",
@@ -955,8 +967,8 @@
       "recharge": "unconfirmed",
       "coverage": "partial",
       "source": "airfrance26",
-      "note": "Power banks 100–160 Wh need prior approval and must remain accessible in cabin. Exact use restrictions/quantity for this route require airline confirmation.",
-      "noteEl": "Power banks 100–160 Wh απαιτούν προέγκριση και πρέπει να είναι προσιτά στην καμπίνα. Επιβεβαιώστε τους ειδικούς περιορισμούς."
+      "note": "100 Wh maximum from 1 January 2027 under the IATA rules; approval for 100–160 Wh applies only until 31 December 2026. Power banks 100–160 Wh need prior approval and must remain accessible in cabin. Exact use restrictions/quantity for this route require airline confirmation.",
+      "noteEl": "Έως 100 Wh από 1 Ιανουαρίου 2027 με τους κανόνες της IATA· η έγκριση για 100–160 Wh ισχύει μόνο έως 31 Δεκεμβρίου 2026. Power banks 100–160 Wh απαιτούν προέγκριση και πρέπει να είναι προσιτά στην καμπίνα. Επιβεβαιώστε τους ειδικούς περιορισμούς."
     },
     {
       "id": "vueling",

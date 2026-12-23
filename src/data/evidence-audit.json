@@ -2,6 +2,24 @@
   "checkedAt": "2026-11-17",
   "records": [
     {
+      "id": "iata_dgr68",
+      "checkedAt": "2026-12-22",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Checked against the text of the official IATA PDF (68th edition, significant changes, section 2.3.1.4): power banks over 100 Wh are forbidden for passengers and crew.",
+      "excerpt": "exceeding 100 Wh are forbidden from being carried by passengers or crew",
+      "applicability": "Airlines that apply the IATA Dangerous Goods Regulations, flights from 1 January 2027. National rules may differ."
+    },
+    {
+      "id": "iata_dgr68_table",
+      "checkedAt": "2026-12-22",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Checked against the text of the official IATA PDF (68th edition, Table 2.3.C): the item is listed as forbidden, not as subject to operator approval.",
+      "excerpt": "Power banks exceeding 100 Wh. 2.3.1.4",
+      "applicability": "Airlines that apply the IATA Dangerous Goods Regulations, flights from 1 January 2027. National rules may differ."
+    },
+    {
       "id": "icao",
       "checkedAt": "2026-11-17",
       "httpStatus": 200,
