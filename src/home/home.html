@@ -88,7 +88,7 @@
             "@type": "HowToStep",
             "position": 3,
             "name": "Calculate Watt-Hours (Wh) from mAh and Nominal Voltage",
-            "text": "Use Wh = (mAh x Nominal Voltage) / 1000. Units at or below 100 Wh are standard carry-on; 100 to 160 Wh require airline approval; units above 160 Wh are prohibited."
+            "text": "Use Wh = (mAh x Nominal Voltage) / 1000. Units at or below 100 Wh are standard carry-on; 100 to 160 Wh need airline approval for flights until December 31, 2026 and are forbidden from January 1, 2027 under the IATA rules; units above 160 Wh are prohibited."
           }
         ]
       },
@@ -453,7 +453,7 @@
             <div class="space-y-1">
               <div class="font-mono text-[11px] font-bold uppercase tracking-widest text-sky-500 dark:text-sky-400">2026 Aviation Power Bank Rule — Quick Answer</div>
               <p class="text-sm text-slate-700 dark:text-slate-200 leading-relaxed">
-                Under the <strong>ICAO March 27, 2026 amendment</strong>, passengers may carry a maximum of <strong>2 power banks in cabin baggage only</strong> (never in checked luggage), rated <strong>≤ 100 Wh</strong> without approval or <strong>100–160 Wh</strong> with airline approval. Recharging power banks during flight is prohibited, recalled models are barred regardless of Wh, and carriers such as <strong>AEGEAN (A3)</strong> and <strong>Emirates (EK)</strong> enforce a stricter <strong>1-bank limit</strong>.
+                Under the <strong>ICAO March 27, 2026 amendment</strong>, passengers may carry a maximum of <strong>2 power banks in cabin baggage only</strong> (never in checked luggage), rated <strong>≤ 100 Wh</strong>. Power banks of <strong>100–160 Wh</strong> can fly with airline approval only until 31 December 2026. <strong>From 1 January 2027 the IATA rules forbid power banks over 100 Wh.</strong> Recharging power banks during flight is prohibited, recalled models are barred regardless of Wh, and carriers such as <strong>AEGEAN (A3)</strong> and <strong>Emirates (EK)</strong> enforce a stricter <strong>1-bank limit</strong>.
               </p>
             </div>
           </div>
@@ -577,6 +577,11 @@
                     <input id="indiaRouteCheck" type="checkbox" class="w-4 h-4 rounded accent-sky-500">
                     <span class="text-xs font-medium">Flight touches India route</span>
                   </label>
+                  <div>
+                    <label for="flightDateInput" class="block text-xs font-medium text-slate-500 dark:text-slate-400 mb-1">Date of your last flight (include the return)</label>
+                    <input id="flightDateInput" type="date"
+                      class="w-full px-3 py-2.5 rounded-xl bg-white dark:bg-cockpit-950 border border-slate-300 dark:border-slate-700 font-mono text-sm focus:border-sky-400 outline-none">
+                  </div>
                 </div>
               </div>
             </div>
@@ -639,7 +644,7 @@
                   </div>
                   <div class="flex items-center justify-between p-2.5 rounded-xl bg-amber-500/10 border border-amber-500/20">
                     <span class="font-semibold text-amber-700 dark:text-amber-300">100–160 Wh</span>
-                    <span class="text-slate-600 dark:text-slate-300">Airline approval required</span>
+                    <span class="text-slate-600 dark:text-slate-300">Not allowed from 1 Jan 2027</span>
                   </div>
                   <div class="flex items-center justify-between p-2.5 rounded-xl bg-rose-500/10 border border-rose-500/20">
                     <span class="font-semibold text-rose-700 dark:text-rose-300">&gt; 160 Wh / Recall</span>
@@ -884,7 +889,7 @@
                   <td class="py-3 pr-4 font-mono font-bold">30,000 mAh</td>
                   <td class="py-3 px-4 font-mono">111.0 Wh</td>
                   <td class="py-3 px-4 font-mono">150.0 Wh</td>
-                  <td class="py-3 pl-4"><span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-500/15 text-amber-700 dark:text-amber-300">Airline approval required (100–160 Wh)</span></td>
+                  <td class="py-3 pl-4"><span class="px-2 py-0.5 rounded-full text-[11px] font-bold bg-amber-500/15 text-amber-700 dark:text-amber-300">Not allowed from 1 Jan 2027 (approval needed before)</span></td>
                 </tr>
                 <tr>
                   <td class="py-3 pr-4 font-mono font-bold">45,000+ mAh</td>
@@ -1080,7 +1085,7 @@
                 <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-400 group-hover:text-sky-400 transition"></i>
               </div>
               <h3 class="font-bold text-base mb-1.5">Laptop power bank under 100 Wh</h3>
-              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">The largest size most airlines accept without approval. Confirm the Wh printed on the unit.</p>
+              <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Just under 100 Wh, the maximum from 1 January 2027. Confirm the Wh printed on the unit.</p>
             </div>
             <div class="mt-4 text-xs font-semibold text-sky-600 dark:text-sky-400">See options on Amazon →</div>
           </a>
@@ -1319,7 +1324,7 @@
       { code: 'DL', name: 'Delta Air Lines', maxBanks: 2, onboardUse: 'Verify carrier policy', category: [], note: 'ICAO 27 Mar 2026 baseline: max 2 power banks in cabin only; no recharging power bank in flight.' },
       { code: 'U2', name: 'easyJet', maxBanks: 2, onboardUse: 'Prohibited', category: ['nouse'], note: 'Prohibits onboard power-bank use; max 2 power banks in cabin baggage only.' },
       { code: 'EK', name: 'Emirates', maxBanks: 1, onboardUse: 'Prohibited', category: ['strict1', 'nouse'], note: 'Publishes a stricter 1-bank per passenger limit and prohibits power-bank use during flight.' },
-      { code: 'EY', name: 'Etihad Airways', maxBanks: 2, onboardUse: 'Verify carrier policy', category: [], note: 'ICAO 27 Mar 2026 baseline: max 2 power banks in cabin only; no recharging power bank in flight.' },
+      { code: 'EY', name: 'Etihad Airways', maxBanks: 1, onboardUse: 'Prohibited', category: ['strict1', 'nouse'], note: 'One power bank per passenger, up to 100 Wh, cabin only; no use or recharging during flight.' },
       { code: '6E', name: 'IndiGo', maxBanks: 2, onboardUse: 'Verify carrier policy', category: ['advisory'], note: 'India routes: carrier reporting cites DGCA AIC 14/2026 restriction for MOBIKINS MK-PB-04.' },
       { code: 'KL', name: 'KLM', maxBanks: 2, onboardUse: 'Verify carrier policy', category: [], note: 'ICAO 27 Mar 2026 baseline: max 2 power banks in cabin only; no recharging power bank in flight.' },
       { code: 'KE', name: 'Korean Air', maxBanks: 2, onboardUse: 'Verify carrier policy', category: [], note: 'ICAO 27 Mar 2026 baseline: max 2 power banks in cabin only; no recharging power bank in flight.' },
@@ -1333,7 +1338,7 @@
       { code: 'TK', name: 'Turkish Airlines', maxBanks: 2, onboardUse: 'Verify carrier policy', category: [], note: 'ICAO 27 Mar 2026 baseline: max 2 power banks in cabin only; no recharging power bank in flight.' },
       { code: 'VN', name: 'Vietnam Airlines', maxBanks: 2, onboardUse: 'Verify carrier policy', category: [], note: 'ICAO 27 Mar 2026 baseline: max 2 power banks in cabin only; no recharging power bank in flight.' },
       { code: 'VY', name: 'Vueling', maxBanks: 2, onboardUse: 'Verify carrier policy', category: [], note: 'ICAO 27 Mar 2026 baseline: max 2 power banks in cabin only; no recharging power bank in flight.' },
-      { code: 'W6', name: 'Wizz Air', maxBanks: 2, onboardUse: 'Verify carrier policy', category: [], note: 'ICAO 27 Mar 2026 baseline: max 2 power banks in cabin only; no recharging power bank in flight.' }
+      { code: 'W6', name: 'Wizz Air', maxBanks: 1, onboardUse: 'Prohibited', category: ['strict1', 'nouse'], note: 'One power bank per passenger, up to 100 Wh, cabin only; no use during flight.' }
     ];
 
     const NOTICES = [
@@ -1363,8 +1368,23 @@
       { q: 'Can I use a power bank during the flight?', a: 'It depends on the operating airline. For example, Ryanair permits some onboard device charging outside taxi/takeoff/landing, while AEGEAN, Emirates, easyJet and Scoot prohibit power-bank use. Follow crew instructions.' }
     ];
 
+    // IATA DGR 68th edition: power banks over 100 Wh are forbidden from this flight date.
+    const OVER_100_BAN_FROM = '2027-01-01';
+    // Airlines whose own published limit is already 100 Wh. Emirates: strictly under 100 Wh.
+    const CARRIER_100_WH = ['A3', 'BA', 'EK', 'EY', 'FR', 'LH', 'QR', 'W6'];
+    const isoDay = ms => new Date(ms).toISOString().slice(0, 10);
+    // No date, a bad date or a past date means today in the time zone that is furthest ahead.
+    function flightDay(value) {
+      const text = String(value || '');
+      const ms = /^\d{4}-\d{2}-\d{2}$/.test(text) ? Date.parse(text + 'T00:00:00Z') : NaN;
+      if (Number.isFinite(ms) && isoDay(ms) === text && text >= isoDay(Date.now() - 12 * 3600000)) return text;
+      return isoDay(Date.now() + 14 * 3600000);
+    }
+    const over100Banned = () => flightDay(state.flightDate) >= OVER_100_BAN_FROM;
+
     const state = {
       model: '',
+      flightDate: '',
       airlineCode: '',
       qty: 1,
       whDirect: '',
@@ -1476,8 +1496,11 @@
         badge.textContent = 'OVER 160 Wh · PROHIBITED';
         badge.className = 'font-mono text-[11px] font-bold px-2.5 py-1 rounded-full bg-rose-500/20 text-rose-500 border border-rose-500/30';
       } else if (wh > 100) {
-        badge.textContent = '100–160 Wh · APPROVAL NEEDED';
-        badge.className = 'font-mono text-[11px] font-bold px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-600 dark:text-amber-300 border border-amber-500/30';
+        const banned = over100Banned();
+        badge.textContent = banned ? 'OVER 100 Wh · NOT ALLOWED' : '100–160 Wh · APPROVAL UNTIL 31 DEC 2026';
+        badge.className = banned
+          ? 'font-mono text-[11px] font-bold px-2.5 py-1 rounded-full bg-rose-500/20 text-rose-500 border border-rose-500/30'
+          : 'font-mono text-[11px] font-bold px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-600 dark:text-amber-300 border border-amber-500/30';
       } else {
         badge.textContent = '≤ 100 Wh · STANDARD TIER';
         badge.className = 'font-mono text-[11px] font-bold px-2.5 py-1 rounded-full bg-emerald-500/15 text-emerald-600 dark:text-emerald-300 border border-emerald-500/30';
@@ -1496,8 +1519,10 @@
       const isRouteHit = Boolean(matched && matched.severity === 'route' && (state.indiaRoute || state.airlineCode === '6E'));
       const isRouteNotice = Boolean(matched && matched.severity === 'route');
       const countExceeded = state.qty > maxAllowed;
-      const whProhibited = wh !== null && wh > 160;
-      const whApproval = wh !== null && wh > 100 && wh <= 160;
+      const banned = over100Banned();
+      const carrierOver = Boolean(wh !== null && airline && CARRIER_100_WH.includes(airline.code) && (airline.code === 'EK' ? wh >= 100 : wh > 100));
+      const whProhibited = wh !== null && (wh > 160 || carrierOver || (banned && wh > 100));
+      const whApproval = wh !== null && wh > 100 && !whProhibited;
 
       updateGauge(wh, isRecallHit || isRouteHit);
 
@@ -1535,9 +1560,13 @@
       } else if (whProhibited) {
         tone = 'danger';
         vBadge = 'CAPACITY EXCEEDED';
-        vTitle = `Prohibited: ${wh.toFixed(1)} Wh exceeds 160 Wh max`;
-        vCode = '> 160 Wh';
-        vSummary = 'Spare lithium batteries above 160 Wh are prohibited in both cabin and checked passenger baggage under international aviation rules.';
+        vTitle = `Do not pack: ${wh.toFixed(1)} Wh is over the limit`;
+        vCode = wh > 160 ? '> 160 Wh' : 'MAX 100 Wh';
+        vSummary = wh > 160
+          ? 'Power banks above 160 Wh are prohibited in both cabin and checked passenger baggage, with or without airline approval.'
+          : carrierOver
+          ? `${airline.name} publishes a limit of ${airline.code === 'EK' ? 'less than 100 Wh' : '100 Wh'} per power bank and has no approval route for larger ones.`
+          : 'For flights from 1 January 2027, the IATA Dangerous Goods Regulations forbid passengers from carrying power banks over 100 Wh, in the cabin or in checked bags. Airline approval no longer changes this. Some national rules may still differ, so ask the airline if you think an exception applies.';
       } else if (countExceeded) {
         tone = 'danger';
         vBadge = 'PRIORITY 02 · CARRIER COUNT LIMIT';
@@ -1557,7 +1586,7 @@
         vBadge = 'AIRLINE APPROVAL REQUIRED';
         vTitle = `${wh.toFixed(1)} Wh requires prior airline approval`;
         vCode = '100–160 Wh';
-        vSummary = 'Batteries between 100 Wh and 160 Wh require explicit airline approval before travel and are subject to strict quantity limits.';
+        vSummary = 'For flights until 31 December 2026, a power bank between 100 Wh and 160 Wh needs airline approval before travel. From 1 January 2027 it is not allowed, so check the date of your return flight too.';
       } else if (state.model.trim() && !matched) {
         tone = 'warn';
         vBadge = 'UNMATCHED MODEL · NOT CLEARED';
@@ -1605,8 +1634,8 @@
 
       const whStatus = wh === null
         ? `<span class="text-slate-500 dark:text-slate-400">Unverified (enter Wh or mAh)</span>`
-        : wh > 160
-        ? `<span class="text-rose-500 font-bold">${wh.toFixed(1)} Wh — Prohibited (&gt;160)</span>`
+        : whProhibited
+        ? `<span class="text-rose-500 font-bold">${wh.toFixed(1)} Wh — Over the limit</span>`
         : wh > 100
         ? `<span class="text-amber-500 font-bold">${wh.toFixed(1)} Wh — Approval needed</span>`
         : `<span class="text-emerald-600 dark:text-emerald-400 font-semibold">${wh.toFixed(1)} Wh (${whInfo.source})</span>`;
@@ -1697,9 +1726,11 @@
         advice.textContent = 'Over 160 Wh: prohibited on commercial passenger flights in both carry-on and checked luggage.';
       } else if (wh > 100) {
         liquid.className = 'battery-liquid h-full rounded-xl bg-gradient-to-r from-amber-500 to-yellow-400 shadow-lg';
-        pill.textContent = '100–160 Wh · APPROVAL NEEDED';
+        pill.textContent = over100Banned() ? 'OVER 100 Wh · NOT ALLOWED' : '100–160 Wh · APPROVAL UNTIL 31 DEC 2026';
         pill.className = 'font-mono text-[11px] font-bold px-2.5 py-1 rounded-full bg-amber-500/20 text-amber-600 dark:text-amber-300 border border-amber-500/30';
-        advice.textContent = 'Between 100 Wh and 160 Wh: requires explicit prior airline approval and is limited to cabin baggage only.';
+        advice.textContent = over100Banned()
+          ? 'Over 100 Wh: not allowed for passengers from 1 January 2027, in the cabin or in checked bags.'
+          : 'Between 100 Wh and 160 Wh: cabin only and with airline approval, for flights until 31 December 2026. Not allowed from 1 January 2027.';
       } else {
         liquid.className = 'battery-liquid h-full rounded-xl bg-gradient-to-r from-emerald-500 to-cyan-400 shadow-lg';
         pill.textContent = 'UNDER 100 Wh · STANDARD';
@@ -1998,6 +2029,11 @@
         state.serial = e.target.value;
         evaluateChecker();
       });
+      document.getElementById('flightDateInput').addEventListener('change', e => {
+        state.flightDate = e.target.value;
+        evaluateChecker();
+        updateLab();
+      });
       document.getElementById('indiaRouteCheck').addEventListener('change', e => {
         state.indiaRoute = e.target.checked;
         evaluateChecker();
@@ -2011,6 +2047,8 @@
         state.volt = 3.7;
         state.serial = '';
         state.indiaRoute = false;
+        state.flightDate = '';
+        document.getElementById('flightDateInput').value = '';
         document.getElementById('modelInput').value = '';
         document.getElementById('airlineSelect').value = '';
         document.getElementById('qtyValue').textContent = '1';
