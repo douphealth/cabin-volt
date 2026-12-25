@@ -57,7 +57,7 @@ export function evaluateLookup(input: any, registry: any, now: Date = new Date()
         case 'batch-check': add('caution','recall-check',modelKeys,'recall');break;
         case 'serial-prefix': {
           const matches = (model.serialPrefixes || []).some(p => serial.startsWith(normalize(p)));
-          const requiredLength = model.id === 'bpb002' ? 14 : null;
+          const requiredLength = model.serialLength ?? null;
           if (matches && (!requiredLength || serial.length === requiredLength)) add('danger','serial-affected',modelKeys,'recall');
           else if (matches) add('caution','serial-length-check',modelKeys,'recall');
           else if (serial) add('info','serial-not-listed',modelKeys,'recall');

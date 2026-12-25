@@ -30,6 +30,7 @@ use the editor.
 <!-- LOVABLE:END -->
 
 - CabinVolt data is a static JSON registry (src/data) evaluated client-side by src/lib/logic.ts; keep verdict logic in that one engine so every page agrees.
+- The homepage has its own script, but its models and airlines are written in from the same registry by `src/home/data.ts` when it is served. Never type a model or an airline into `design/home.html`; `src/test/home.test.ts` types every tracked model into the served page and compares.
 - Store retrieval and reviewed-passage evidence separately from inherited source dates; an HTTP success or source hash must never automatically update safety rules or verification status.
 
 ## Homepage design (do not put index.html at the repo root)

@@ -1070,6 +1070,9 @@
           </p>
         </div>
 
+        <p class="text-[11px] text-slate-500 dark:text-slate-400 mb-4">
+          As an Amazon Associate we earn from qualifying purchases. Suggestions never change our research or verdicts.
+        </p>
         <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
           <a href="https://www.amazon.com/s?k=10000mah+power+bank+ul+certified" target="_blank" rel="noopener noreferrer sponsored"
             class="glass-panel rounded-2xl p-5 card-lift flex flex-col justify-between group">
@@ -1123,9 +1126,6 @@
             <div class="mt-4 text-xs font-semibold text-sky-600 dark:text-sky-400">See options on Amazon →</div>
           </a>
         </div>
-        <p class="text-[11px] text-slate-500 dark:text-slate-400 mt-3">
-          As an Amazon Associate we earn from qualifying purchases. Suggestions never change our research or verdicts.
-        </p>
       </div>
     </section>
 
@@ -1224,150 +1224,19 @@
   </div>
 
   <script>
-    const TRACKED_MODELS = [
-      {
-        code: 'A1263',
-        brand: 'Anker',
-        name: 'Anker PowerCore 10000 (Model A1263)',
-        severity: 'recall',
-        date: '2025-06-12',
-        wh: 37,
-        serialRule: 'US units with qualifying serial numbers (mfg Jan 2016–Oct 2019; sold Jun 2016–Dec 2022).',
-        summary: 'CPSC recall of over 1.1M units due to lithium-ion battery fire and burn hazards. Verify serial number on Anker\'s official recall form before any travel.',
-        sourceLabel: 'CPSC / Anker A1263 Recall',
-        sourceUrl: 'https://www.cpsc.gov/Recalls/2025/More-than-One-Million-Anker-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Manufactured-by-Anker-Innovations',
-        checkSerial: (s) => s ? 'Serial entered — confirm directly on Anker\'s official recall form before flying.' : 'No serial entered — treat as potentially affected until verified on Anker\'s recall form.'
-      },
-      {
-        code: 'PB2030MI',
-        brand: 'Xiaomi',
-        name: 'Xiaomi 33W Power Bank 20000mAh (Integrated Cable)',
-        severity: 'recall',
-        date: '2025-08-29',
-        wh: 74,
-        serialRule: 'Batches manufactured between August and September 2024 (146,891 units).',
-        summary: 'Voluntary safety recall due to supplier cell defect causing overheating and fire risk. Verify serial number on Xiaomi\'s official safety notice page.',
-        sourceLabel: 'Xiaomi Global Safety Notice',
-        sourceUrl: 'https://www.mi.com/global/support/safety-notice/',
-        checkSerial: (s) => s ? 'Serial entered — verify batch date (Aug–Sep 2024) on Xiaomi\'s safety portal.' : 'Verify serial number on Xiaomi\'s official portal; affected units cannot fly.'
-      },
-      {
-        code: 'BPB002',
-        brand: 'Belkin',
-        name: 'Belkin BoostCharge USB-C PD Power Bank 20K',
-        severity: 'recall',
-        date: '2025-11-13',
-        wh: 74,
-        serialRule: '14-digit serial numbers starting with "35S" are included in the recall.',
-        summary: 'CPSC and global product safety recall due to lithium cell overheating and fire hazard. Stop using affected units immediately.',
-        sourceLabel: 'CPSC / Belkin BPB002 Recall',
-        sourceUrl: 'https://www.cpsc.gov/Recalls/2026/Belkin-Recalls-Portable-Power-Banks-and-Wireless-Charging-Stands-Due-to-Fire-and-Burn-Hazards',
-        checkSerial: (s) => {
-          const clean = (s || '').trim().toUpperCase();
-          if (!clean) return 'Check the 14-digit serial on the back — units starting with "35S" are recalled.';
-          if (clean.startsWith('35S')) return 'MATCH: Serial starts with "35S" — falls within the recalled Belkin BPB002 range!';
-          return 'Serial does not start with "35S", but confirm directly on Belkin\'s official recall form.';
-        }
-      },
-      {
-        code: 'PB0003',
-        brand: 'Belkin / Playa',
-        name: 'Playa / Belkin USB-C Power Bank 20K (PB0003)',
-        severity: 'recall',
-        date: '2025-11-13',
-        wh: 74,
-        serialRule: 'Included in Belkin\'s November 2025 portable power bank safety recall.',
-        summary: 'Recalled alongside BPB002 due to overheating and fire hazard. Do not carry on board until confirmed unaffected.',
-        sourceLabel: 'Belkin Official Recall Notice',
-        sourceUrl: 'https://www.belkin.com/support-article/?articleNum=337289',
-        checkSerial: () => 'Verify unit eligibility on Belkin\'s official support recall page.'
-      },
-      {
-        code: 'HAIARA W5 PRO',
-        brand: 'HAIARA',
-        name: 'HAIARA W5 PRO Power Bank',
-        severity: 'recall',
-        date: '2026-10-29',
-        wh: null,
-        serialRule: 'CPSC notice identifies affected units without a date code, sold by Mitrytech.',
-        summary: 'CPSC recall published 2026-10-29 covering HAIARA W5 PRO units without a date code sold by Mitrytech.',
-        sourceLabel: 'CabinVolt Notice (2026-10-29)',
-        sourceUrl: 'https://cabinvolt.shop/',
-        checkSerial: (s) => (s || '').trim() ? 'Date code provided — confirm against the official CPSC notice.' : 'No date code entered — units without a date code are specifically flagged in the recall!'
-      },
-      {
-        code: 'MK-PB-04',
-        brand: 'MOBIKINS',
-        name: 'MOBIKINS MK-PB-04',
-        severity: 'route',
-        date: '2026-10-14',
-        wh: null,
-        serialRule: 'India route restriction reported via carrier notices citing DGCA AIC 14/2026.',
-        summary: 'Carrier reporting cites DGCA AIC 14/2026 restricting MOBIKINS MK-PB-04 on India routes. Primary regulatory applicability has not been independently verified in the current audit.',
-        sourceLabel: 'CabinVolt Notice (2026-10-14)',
-        sourceUrl: 'https://cabinvolt.shop/',
-        checkSerial: () => 'Applies specifically to India routes per carrier reporting; confirm directly with your carrier.'
-      },
-      {
-        code: 'PBP-100',
-        brand: 'PANTONE',
-        name: 'PANTONE PBP-100',
-        severity: 'recall',
-        date: '2026-10-05',
-        wh: null,
-        serialRule: 'Explicitly named by Sky Angkor Airlines (2026-10-05) and Air Seoul (2026-10-03).',
-        summary: 'Recalled power bank prohibited in both cabin and hold baggage by carrier notices (Sky Angkor Airlines & Air Seoul).',
-        sourceLabel: 'CabinVolt Notice (2026-10-05)',
-        sourceUrl: 'https://cabinvolt.shop/',
-        checkSerial: () => 'Do not bring in cabin or checked baggage; explicitly named in carrier recall bans.'
-      },
-      {
-        code: 'ZHX-PB22',
-        brand: 'NEWDERY',
-        name: 'NEWDERY ZHX-PB22',
-        severity: 'recall',
-        date: '2026-09-24',
-        wh: null,
-        serialRule: 'CPSC recall listing explosion and fire hazards.',
-        summary: 'CPSC recall (2026-09-24) flags explosion and fire hazards for NEWDERY ZHX-PB22. Do not fly with this unit.',
-        sourceLabel: 'CabinVolt Notice (2026-09-24)',
-        sourceUrl: 'https://cabinvolt.shop/',
-        checkSerial: () => 'High-severity explosion/fire recall — prohibited from flight.'
-      }
-    ];
-
-    const AIRLINES = [
-      { code: 'A3', name: 'AEGEAN / Olympic Air', maxBanks: 1, onboardUse: 'Prohibited', category: ['strict1', 'nouse', 'advisory'], note: 'Stricter 1-bank limit; prohibits onboard use; enhanced Athens airport checked-baggage screening since 8 Sep 2026.' },
-      { code: 'AF', name: 'Air France', maxBanks: 2, onboardUse: 'Verify carrier policy', category: [], note: 'ICAO 27 Mar 2026 baseline: max 2 power banks in cabin only; no recharging power bank in flight.' },
-      { code: 'RS', name: 'Air Seoul', maxBanks: 2, onboardUse: 'Verify carrier policy', category: ['advisory'], note: 'Prohibits recalled power banks; notice (2026-10-03) names PANTONE PBP-100 as a principal affected model.' },
-      { code: 'BA', name: 'British Airways', maxBanks: 2, onboardUse: 'Verify carrier policy', category: [], note: 'ICAO 27 Mar 2026 baseline: max 2 power banks in cabin only; no recharging power bank in flight.' },
-      { code: 'DL', name: 'Delta Air Lines', maxBanks: 2, onboardUse: 'Verify carrier policy', category: [], note: 'ICAO 27 Mar 2026 baseline: max 2 power banks in cabin only; no recharging power bank in flight.' },
-      { code: 'U2', name: 'easyJet', maxBanks: 2, onboardUse: 'Prohibited', category: ['nouse'], note: 'Prohibits onboard power-bank use; max 2 power banks in cabin baggage only.' },
-      { code: 'EK', name: 'Emirates', maxBanks: 1, onboardUse: 'Prohibited', category: ['strict1', 'nouse'], note: 'Publishes a stricter 1-bank per passenger limit and prohibits power-bank use during flight.' },
-      { code: 'EY', name: 'Etihad Airways', maxBanks: 1, onboardUse: 'Prohibited', category: ['strict1', 'nouse'], note: 'One power bank per passenger, up to 100 Wh, cabin only; no use or recharging during flight.' },
-      { code: '6E', name: 'IndiGo', maxBanks: 2, onboardUse: 'Verify carrier policy', category: ['advisory'], note: 'India routes: carrier reporting cites DGCA AIC 14/2026 restriction for MOBIKINS MK-PB-04.' },
-      { code: 'KL', name: 'KLM', maxBanks: 2, onboardUse: 'Verify carrier policy', category: [], note: 'ICAO 27 Mar 2026 baseline: max 2 power banks in cabin only; no recharging power bank in flight.' },
-      { code: 'KE', name: 'Korean Air', maxBanks: 2, onboardUse: 'Verify carrier policy', category: [], note: 'ICAO 27 Mar 2026 baseline: max 2 power banks in cabin only; no recharging power bank in flight.' },
-      { code: 'LH', name: 'Lufthansa', maxBanks: 2, onboardUse: 'Verify carrier policy', category: [], note: 'ICAO 27 Mar 2026 baseline: max 2 power banks in cabin only; no recharging power bank in flight.' },
-      { code: 'QF', name: 'Qantas', maxBanks: 2, onboardUse: 'Verify carrier policy', category: [], note: 'ICAO 27 Mar 2026 baseline: max 2 power banks in cabin only; no recharging power bank in flight.' },
-      { code: 'QR', name: 'Qatar Airways', maxBanks: 2, onboardUse: 'Verify carrier policy', category: [], note: 'ICAO 27 Mar 2026 baseline: max 2 power banks in cabin only; no recharging power bank in flight.' },
-      { code: 'FR', name: 'Ryanair', maxBanks: 2, onboardUse: 'Permitted outside TTL', category: ['allowed'], note: 'Permits some onboard device charging outside taxi, takeoff, and landing; recharging the power bank itself stays prohibited.' },
-      { code: 'TR', name: 'Scoot', maxBanks: 2, onboardUse: 'Prohibited', category: ['nouse'], note: 'Prohibits onboard power-bank use; max 2 power banks in cabin baggage only.' },
-      { code: 'SQ', name: 'Singapore Airlines', maxBanks: 2, onboardUse: 'Verify carrier policy', category: [], note: 'ICAO 27 Mar 2026 baseline: max 2 power banks in cabin only; no recharging power bank in flight.' },
-      { code: 'ZA', name: 'Sky Angkor Airlines', maxBanks: 2, onboardUse: 'Verify carrier policy', category: ['advisory'], note: 'Notice (2026-10-05) names recalled PANTONE PBP-100 and warns recalled banks cannot travel in cabin or hold.' },
-      { code: 'TK', name: 'Turkish Airlines', maxBanks: 2, onboardUse: 'Verify carrier policy', category: [], note: 'ICAO 27 Mar 2026 baseline: max 2 power banks in cabin only; no recharging power bank in flight.' },
-      { code: 'VN', name: 'Vietnam Airlines', maxBanks: 2, onboardUse: 'Verify carrier policy', category: [], note: 'ICAO 27 Mar 2026 baseline: max 2 power banks in cabin only; no recharging power bank in flight.' },
-      { code: 'VY', name: 'Vueling', maxBanks: 2, onboardUse: 'Verify carrier policy', category: [], note: 'ICAO 27 Mar 2026 baseline: max 2 power banks in cabin only; no recharging power bank in flight.' },
-      { code: 'W6', name: 'Wizz Air', maxBanks: 1, onboardUse: 'Prohibited', category: ['strict1', 'nouse'], note: 'One power bank per passenger, up to 100 Wh, cabin only; no use during flight.' }
-    ];
+    // Models and airlines come from src/data/registry.json, the list behind every other page of the site.
+    // src/home/data.ts writes them in here when the page is served. Opened as a plain file, both lists are empty.
+    const REGISTRY = /*registry*/{ "models": [], "airlines": [] }/*end*/;
+    const TRACKED_MODELS = REGISTRY.models;
+    const AIRLINES = REGISTRY.airlines;
 
     const NOTICES = [
-      { date: '2026-10-29', type: 'recall', tag: 'CPSC Recall', title: 'HAIARA W5 PRO recall published', body: 'CPSC notice identifies affected units without a date code, sold by Mitrytech.', testModel: 'HAIARA W5 PRO', url: 'https://cabinvolt.shop/' },
-      { date: '2026-10-14', type: 'carrier', tag: 'India Route', title: 'India flight restriction: MOBIKINS MK-PB-04', body: 'Carrier reporting cites DGCA AIC 14/2026 for this model on India routes. Primary regulatory applicability has not been independently verified here.', testModel: 'MK-PB-04', url: 'https://cabinvolt.shop/' },
-      { date: '2026-10-05', type: 'carrier', tag: 'Carrier Ban', title: 'Sky Angkor names recalled PANTONE PBP-100', body: 'Carrier warns that recalled power banks cannot travel in cabin or hold.', testModel: 'PBP-100', url: 'https://cabinvolt.shop/' },
-      { date: '2026-10-03', type: 'carrier', tag: 'Carrier Ban', title: 'Air Seoul prohibits recalled power banks', body: 'Carrier notice names PANTONE PBP-100 as a principal affected model.', testModel: 'PBP-100', url: 'https://cabinvolt.shop/' },
-      { date: '2026-09-24', type: 'recall', tag: 'CPSC Recall', title: 'NEWDERY ZHX-PB22 recall', body: 'CPSC lists explosion and fire hazards for this model.', testModel: 'ZHX-PB22', url: 'https://cabinvolt.shop/' },
-      { date: '2026-09-08', type: 'airport', tag: 'Airport Screening', title: 'Athens airport baggage screening update', body: 'AEGEAN reports enhanced checks for power banks inside checked baggage from 8 September.', testModel: '', testAirline: 'A3', url: 'https://cabinvolt.shop/' },
+      { date: '2026-10-29', type: 'recall', tag: 'CPSC Recall', title: 'HAIARA W5 PRO recall published', body: 'CPSC notice identifies affected units without a date code, sold by Mitrytech.', testModel: 'HAIARA W5 PRO', url: 'https://www.cpsc.gov/Recalls/2027/HAIARA-Power-Banks-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards-Sold-on-Amazon-com-by-Mitrytech' },
+      { date: '2026-10-14', type: 'carrier', tag: 'India Route', title: 'India flight restriction: MOBIKINS MK-PB-04', body: 'Carrier reporting cites DGCA AIC 14/2026 for this model on India routes. Primary regulatory applicability has not been independently verified here.', testModel: 'MK-PB-04', url: 'https://www.nepalairlines.com.np/notices/restriction-to-carry-mobikins-mk-pb-04-power-bank-in-india-sector' },
+      { date: '2026-10-05', type: 'carrier', tag: 'Carrier Ban', title: 'Sky Angkor names recalled PANTONE PBP-100', body: 'Carrier warns that recalled power banks cannot travel in cabin or hold.', testModel: 'PBP-100', url: 'https://www.skyangkorair.com/en/airport/notice.php?act=view&encData=aWR4PTE2NSZzdGFydD0m' },
+      { date: '2026-10-03', type: 'carrier', tag: 'Carrier Ban', title: 'Air Seoul prohibits recalled power banks', body: 'Carrier notice names PANTONE PBP-100 as a principal affected model.', testModel: 'PBP-100', url: 'https://flyairseoul.com/CM/en/noticeContent.do?board_id=notice&seq=11160' },
+      { date: '2026-09-24', type: 'recall', tag: 'CPSC Recall', title: 'NEWDERY ZHX-PB22 recall', body: 'CPSC lists explosion and fire hazards for this model.', testModel: 'ZHX-PB22', url: 'https://www.cpsc.gov/Recalls/2026/NEWDERY-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Risk-of-Serious-Injury-Sold-on-Amazon' },
+      { date: '2026-09-08', type: 'airport', tag: 'Airport Screening', title: 'Athens airport baggage screening update', body: 'AEGEAN reports enhanced checks for power banks inside checked baggage from 8 September.', testModel: '', testAirline: 'A3', url: 'https://en.aegeanair.com/travel-info/travelling-with-aegean/baggage/dangerous-goods/' },
       { date: '2025-11-13', type: 'recall', tag: 'CPSC / Global', title: 'Belkin BPB002 & PB0003 recall', body: 'Portable power banks recalled for fire/burn hazards; BPB002 14-digit serials starting with 35S affected.', testModel: 'BPB002', url: 'https://www.cpsc.gov/Recalls/2026/Belkin-Recalls-Portable-Power-Banks-and-Wireless-Charging-Stands-Due-to-Fire-and-Burn-Hazards' },
       { date: '2025-06-12', type: 'recall', tag: 'CPSC Recall', title: 'Anker PowerCore 10000 (A1263) recall', body: 'Over 1.1 million US units recalled due to lithium-ion fire and burn hazards; verify serial number.', testModel: 'A1263', url: 'https://www.cpsc.gov/Recalls/2025/More-than-One-Million-Anker-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Manufactured-by-Anker-Innovations' }
     ];
@@ -1390,8 +1259,6 @@
 
     // IATA DGR 68th edition: power banks over 100 Wh are forbidden from this flight date.
     const OVER_100_BAN_FROM = '2027-01-01';
-    // Airlines whose own published limit is already 100 Wh. Emirates: strictly under 100 Wh.
-    const CARRIER_100_WH = ['A3', 'BA', 'EK', 'EY', 'FR', 'LH', 'QR', 'W6'];
     const isoDay = ms => new Date(ms).toISOString().slice(0, 10);
     // No date, a bad date or a past date means today in the time zone that is furthest ahead.
     function flightDay(value) {
@@ -1468,8 +1335,24 @@
       if (!norm) return null;
       return TRACKED_MODELS.find(m => {
         const mNorm = normalizeModel(m.code);
-        return norm === mNorm || norm.includes(mNorm) || (norm.length >= 4 && mNorm.includes(norm));
+        return [mNorm, ...(m.aliases || []).map(normalizeModel)].some(k => norm.includes(k));
       }) || null;
+    }
+
+    // What the visitor has to look at on the unit, by the scope of the recall.
+    function unitNote(m, typed) {
+      const serial = normalizeModel(typed);
+      if (m.scope === 'all') return 'The recall covers this model whatever its serial number. Stop using it.';
+      if (m.scope === 'serial-prefix') {
+        if (!serial) return `Recalled serial numbers start with ${m.serialPrefixes.join(', ')}. Check yours.`;
+        if (!m.serialPrefixes.some(p => serial.startsWith(p))) return 'This serial number is not in the ranges the notice names. Confirm it on the official recall page.';
+        if (m.serialLength && serial.length !== m.serialLength) return `This serial number starts like a recalled one, but recalled ones have ${m.serialLength} characters. Read it again.`;
+        return 'MATCH: this serial number is in the recalled range!';
+      }
+      if (m.scope === 'manufacture-range') return `The recall covers units made from ${m.start} to ${m.end}. Check the date on yours.`;
+      if (m.scope === 'seller-us-amazon') return 'If yours was sold on Amazon.com in the USA, do not take it. If not, confirm with the maker.';
+      if (m.scope === 'no-date-code') return 'If yours has no date code or you do not know who sold it, do not take it.';
+      return (serial ? 'Serial entered. Confirm it' : 'Only some units are recalled. Check your serial number') + ' on the official recall page before you travel.';
     }
 
     function getEffectiveWh(matchedModel) {
@@ -1540,7 +1423,7 @@
       const isRouteNotice = Boolean(matched && matched.severity === 'route');
       const countExceeded = state.qty > maxAllowed;
       const banned = over100Banned();
-      const carrierOver = Boolean(wh !== null && airline && CARRIER_100_WH.includes(airline.code) && (airline.code === 'EK' ? wh >= 100 : wh > 100));
+      const carrierOver = Boolean(wh !== null && airline && airline.ownMaxWh !== null && (airline.ownMaxExclusive ? wh >= airline.ownMaxWh : wh > airline.ownMaxWh));
       const whProhibited = wh !== null && (wh > 160 || carrierOver || (banned && wh > 100));
       const whApproval = wh !== null && wh > 100 && !whProhibited;
 
@@ -1570,7 +1453,7 @@
         vBadge = 'PRIORITY 01 · RECALL ALERT';
         vTitle = `Do not fly: ${matched.name}`;
         vCode = 'RECALLED';
-        vSummary = `${matched.summary} ${matched.checkSerial(state.serial)}`;
+        vSummary = `${matched.summary} ${unitNote(matched, state.serial)}`;
       } else if (isRouteHit) {
         tone = 'danger';
         vBadge = 'ROUTE RESTRICTION MATCH';
@@ -1581,11 +1464,11 @@
         tone = 'danger';
         vBadge = 'CAPACITY EXCEEDED';
         vTitle = `Do not pack: ${wh.toFixed(1)} Wh is over the limit`;
-        vCode = wh > 160 ? '> 160 Wh' : 'MAX 100 Wh';
+        vCode = wh > 160 ? '> 160 Wh' : `MAX ${carrierOver ? airline.ownMaxWh : 100} Wh`;
         vSummary = wh > 160
           ? 'Power banks above 160 Wh are prohibited in both cabin and checked passenger baggage, with or without airline approval.'
           : carrierOver
-          ? `${airline.name} publishes a limit of ${airline.code === 'EK' ? 'less than 100 Wh' : '100 Wh'} per power bank and has no approval route for larger ones.`
+          ? `${airline.name} publishes a limit of ${airline.ownMaxExclusive ? 'less than ' : ''}${airline.ownMaxWh} Wh per power bank and has no approval route for larger ones.`
           : 'For flights from 1 January 2027, the IATA Dangerous Goods Regulations forbid passengers from carrying power banks over 100 Wh, in the cabin or in checked bags. Airline approval no longer changes this. Some national rules may still differ, so ask the airline if you think an exception applies.';
       } else if (countExceeded) {
         tone = 'danger';
@@ -1610,7 +1493,7 @@
       } else if (state.model.trim() && !matched) {
         tone = 'warn';
         vBadge = 'UNMATCHED MODEL · NOT CLEARED';
-        vTitle = `"${state.model.trim().toUpperCase()}" not in 18-model snapshot`;
+        vTitle = `"${state.model.trim().toUpperCase()}" not in ${TRACKED_MODELS.length}-model snapshot`;
         vCode = 'VERIFY';
         vSummary = 'An unmatched model is never treated as cleared. Verify against the manufacturer, CPSC/regulator portals, physical condition, and printed Wh label.';
       } else {
@@ -1694,7 +1577,7 @@
       } else if (airline) {
         srcBox.classList.remove('hidden');
         srcText.textContent = `${airline.name} (${airline.code}) · 2026-10-30`;
-        srcLink.href = 'https://cabinvolt.shop/';
+        srcLink.href = airline.sourceUrl;
       } else {
         srcBox.classList.add('hidden');
       }

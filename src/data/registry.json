@@ -338,6 +338,7 @@
       "issue": "recall",
       "scope": "serial-check",
       "date": "2025-06-12",
+      "nominalWh": 37,
       "description": "Anker PowerCore 10000 A1263 appears in a US CPSC recall. Check the actual unit and serial against Anker's instructions; model match alone does not confirm which units qualify.",
       "descriptionEl": "Το Anker PowerCore 10000 A1263 περιλαμβάνεται σε ανάκληση της αμερικανικής CPSC. Ελέγξτε τη συσκευή και τον σειριακό αριθμό μέσω Anker.",
       "sources": [
@@ -481,7 +482,9 @@
       "serialPrefixes": [
         "35S"
       ],
+      "serialLength": 14,
       "date": "2025-11-13",
+      "nominalWh": 74,
       "description": "The US CPSC notice includes BPB002 power banks with 14-character serial numbers beginning 35S. UK authorities also published a model-level recall notice; confirm your country and exact unit with Belkin.",
       "descriptionEl": "Η αμερικανική ανάκληση αφορά BPB002 με σειριακό 14 χαρακτήρων που ξεκινά από 35S. Η βρετανική αρχή δημοσίευσε και ανάκληση σε επίπεδο μοντέλου· επιβεβαίωσε τη χώρα και τη συγκεκριμένη συσκευή.",
       "sources": [
@@ -667,6 +670,7 @@
       "recharge": "no",
       "coverage": "full",
       "source": "aegean",
+      "homeNote": "Enhanced checks of checked bags in Athens since 8 September 2026.",
       "note": "Only one power bank per passenger, up to 100 Wh. Cabin only; neither charging a device from it nor recharging it is allowed in flight.",
       "noteEl": "Μόνο ένα power bank ανά επιβάτη έως 100 Wh, μόνο σε χειραποσκευή. Απαγορεύεται η χρήση και η φόρτισή του κατά την πτήση."
     },
@@ -779,6 +783,7 @@
       "recharge": "no",
       "coverage": "partial",
       "source": "indigo",
+      "homeNote": "India routes: see the MOBIKINS MK-PB-04 notice.",
       "note": "100 Wh maximum from 1 January 2027 under the IATA rules; approval for 100–160 Wh applies only until 31 December 2026. Cabin baggage only, max two power banks. IndiGo says each must not exceed 160 Wh; confirm approval for units over 100 Wh before departure.",
       "noteEl": "Έως 100 Wh από 1 Ιανουαρίου 2027 με τους κανόνες της IATA· η έγκριση για 100–160 Wh ισχύει μόνο έως 31 Δεκεμβρίου 2026. Μόνο χειραποσκευή, έως δύο power banks. Η IndiGo δημοσιεύει όριο 160 Wh· για πάνω από 100 Wh ζητήστε προέγκριση."
     },
@@ -819,6 +824,7 @@
         "pbp100"
       ],
       "source": "airseoul",
+      "homeNote": "Refuses recalled power banks and names PANTONE PBP-100 (3 October 2026).",
       "note": "Prohibits recalled power banks for carriage; explicitly names PANTONE PBP-100. General capacity/count rules need direct airline confirmation.",
       "noteEl": "Απαγορεύει τη μεταφορά ανακληθέντων power banks, ειδικά PANTONE PBP-100. Τα γενικά όρια χρειάζονται επιβεβαίωση από την εταιρεία."
     },
@@ -839,6 +845,7 @@
         "pbp100"
       ],
       "source": "skyangkor",
+      "homeNote": "Refuses recalled power banks in cabin and hold and names PANTONE PBP-100 (5 October 2026).",
       "note": "Prohibits recalled power banks, naming PANTONE PBP-100. General power bank size/quantity policy is not independently recorded here.",
       "noteEl": "Απαγορεύει ανακληθέντα power banks, ονομαστικά PANTONE PBP-100. Δεν έχει επαληθευτεί εδώ γενικό όριο Wh/τεμαχίων."
     },

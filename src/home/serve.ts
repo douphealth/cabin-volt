@@ -3,6 +3,7 @@
 // "Explore" block that links every page in seoPages(): it is the homepage's path to the rest
 // of the site for both visitors and search engines.
 import raw from "./home.html?raw";
+import { fillHome } from "./data";
 import { SEO, seoPages } from "@/seo.config";
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -47,8 +48,9 @@ let page: string | undefined;
 export function homePage(): string {
   if (!page) {
     const block = exploreBlock();
+    const html = fillHome(raw);
     // Before the design's own footer if it has one, otherwise at the end of the body.
-    page = raw.includes("<footer") ? raw.replace(/<footer\b/, `${block}\n<footer`) : raw.replace("</body>", `${block}\n</body>`);
+    page = html.includes("<footer") ? html.replace(/<footer\b/, () => `${block}\n<footer`) : html.replace("</body>", () => `${block}\n</body>`);
   }
   return page;
 }

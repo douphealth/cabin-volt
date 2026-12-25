@@ -2,8 +2,9 @@ import registry from "@/data/registry.json";
 import i18n from "@/data/i18n.json";
 
 export type Source = { name: string; url: string; date: string | null; type: string; independentlyReviewed?: string; reviewMethod?: string };
-export type Model = { id: string; brand: string; model: string; name: string; aliases?: string[]; issue: string; scope: string; date: string; description: string; wh?: number | null; sources?: string[]; serialPrefixes?: string[] };
-export type Airline = { id: string; name: string; short: string; iata: string; limit: number | null; maxWh: number | null; maxExclusive: boolean; large: string; use: string; recharge: string; coverage: string; source: string; note: string; bannedModels?: string[]; banRecalled?: boolean };
+export type Model = { id: string; brand: string; model: string; name: string; aliases?: string[]; issue: string; scope: string; date: string; description: string; wh?: number | null; nominalWh?: number; sources?: string[]; serialPrefixes?: string[]; serialLength?: number; start?: string; end?: string };
+// nominalWh: printed capacity times 3.7 V, shown on the homepage gauge only. wh is a rating the maker publishes.
+export type Airline = { id: string; name: string; short: string; iata: string; limit: number | null; maxWh: number | null; maxExclusive: boolean; large: string; use: string; recharge: string; coverage: string; source: string; note: string; homeNote?: string; bannedModels?: string[]; banRecalled?: boolean };
 export type Update = { date: string; title: string; description: string; source: string; model?: string };
 
 export const REG = registry as unknown as {
