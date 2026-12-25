@@ -38,6 +38,7 @@ function exploreBlock(): string {
 .sx-explore ul{list-style:none;margin:0;padding:0}
 .sx-explore li{margin:0 0 6px}
 .sx-explore a{color:#cbd5e1;text-decoration:none}
+@media (pointer:coarse){.sx-explore li{margin:0}.sx-explore li a{display:block;padding:12px 0}.sx-explore summary{padding:11px 0;margin:0}}
 .sx-explore a:hover,.sx-explore a:focus-visible{color:#fff;text-decoration:underline}
 </style>
 <nav class="sx-explore" aria-label="All ${esc(SEO.name)} pages"><div class="sx-in"><h2>Explore ${esc(SEO.name)}</h2><div class="sx-grid">${cols}</div></div></nav>`;

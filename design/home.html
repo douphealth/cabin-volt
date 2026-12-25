@@ -294,6 +294,55 @@
     #scrollProgress {
       transition: width 0.1s linear;
     }
+    /* The answer card stands far below the fields on a phone, so its headline is repeated right under them. */
+    .quick-verdict { display: none; }
+    #check, #airlines { scroll-margin-top: 80px; }
+    #verdictCard { scroll-margin-top: 84px; }
+    @media (max-width: 1023px) {
+      .quick-verdict:not([hidden]) {
+        display: flex; flex-direction: column; gap: 4px; padding: 12px 16px; border-radius: 16px;
+        border: 2px solid var(--tone); color: inherit; font-size: 15px; line-height: 1.35;
+      }
+      .quick-verdict strong { font-weight: 800; overflow-wrap: anywhere; }
+      .quick-verdict span { font-size: 13px; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+      .quick-verdict { --tone: rgba(148, 163, 184, 0.5); }
+      .quick-verdict[data-tone="danger"] { --tone: #f43f5e; }
+      .quick-verdict[data-tone="warn"] { --tone: #f59e0b; }
+      .quick-verdict[data-tone="ok"] { --tone: #10b981; }
+    }
+    /* Small phones: nothing may push the page wider than the screen or cut a word. */
+    @media (max-width: 479px) {
+      #check .grid > *, #airlines .grid > * { min-width: 0; }
+      #compareLeg1, #compareLeg2 { width: 100%; min-width: 0; }
+      .photo-notes { gap: 6px; }
+      .photo-notes > div { padding: 8px 6px; }
+      .photo-notes .truncate { white-space: normal; overflow: visible; }
+    }
+    @media (max-width: 359px) { header.sticky > div { padding-left: 12px; padding-right: 12px; } }
+    /* A finger needs 44 px, and an iPhone zooms in on fields with letters under 16 px. A mouse keeps the dense look. */
+    @media (pointer: coarse) {
+      input:not([type="checkbox"]):not([type="range"]), select[id] { font-size: 16px; min-height: 44px; }
+      #themeToggle, #mobileMenuBtn, #qtyMinus, #qtyPlus { min-width: 44px; min-height: 44px; justify-content: center; }
+      .model-chip, .lab-preset, .airline-filter-btn, .notice-filter-btn, #copyVerdictBtn, #applyLabToCheckerBtn { min-height: 44px; }
+      .model-chip { min-width: 44px; }
+      #resetCheckerBtn, #noticesGrid a, #noticesGrid button { position: relative; }
+      #resetCheckerBtn::after, #noticesGrid a::after, #noticesGrid button::after { content: ''; position: absolute; inset: -14px -6px; }
+      input[type="range"]::-webkit-slider-thumb { width: 32px; height: 32px; }
+      input[type="range"]::-moz-range-thumb { width: 28px; height: 28px; }
+    }
+    @media (max-width: 1023px) and (pointer: coarse) { #mobileMenuBtn { display: inline-flex; align-items: center; } }
+    /* Phones: the blur behind some sixty cards and three moving lights made scrolling stutter. The cards look the same. */
+    @media (pointer: coarse) {
+      .glass-panel { backdrop-filter: none; -webkit-backdrop-filter: none; }
+      header.glass-panel { background: #fff; }
+      .dark header.glass-panel { background: #090e1a; }
+      .hero-glow-orb { animation: none; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .hero-glow-orb, .live-dot::after { animation: none; }
+      .gauge-needle, .gauge-arc, .battery-liquid, .card-lift { transition: none; }
+    }
   </style>
 </head>
 <body class="bg-slate-50 text-slate-900 dark:bg-cockpit-950 dark:text-slate-100 antialiased selection:bg-sky-500/30 selection:text-sky-200">
@@ -449,7 +498,7 @@
               </div>
 
               <!-- Floating HUD Bottom Bar -->
-              <div class="absolute bottom-4 left-4 right-4 grid grid-cols-3 gap-2.5">
+              <div class="photo-notes absolute bottom-4 left-4 right-4 grid grid-cols-3 gap-2.5">
                 <div class="rounded-xl bg-cockpit-950/80 border border-white/15 backdrop-blur-md p-2.5 text-white">
                   <div class="text-[10px] font-mono uppercase text-sky-300">Priority 01</div>
                   <div class="text-xs font-bold mt-0.5 truncate">Recall First</div>
@@ -510,7 +559,7 @@
               </div>
               <div class="relative">
                 <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
-                <input id="modelInput" type="text" autocomplete="off"
+                <input id="modelInput" type="text" autocomplete="off" autocapitalize="characters" autocorrect="off" spellcheck="false"
                   placeholder="e.g. A1263, PB2030MI, BPB002, HAIARA W5 PRO..."
                   class="w-full pl-10 pr-4 py-3.5 rounded-2xl bg-slate-100/90 dark:bg-cockpit-900 border border-slate-300 dark:border-slate-700 focus:border-sky-400 focus:ring-2 focus:ring-sky-400/25 outline-none font-mono text-sm transition">
               </div>
@@ -524,6 +573,11 @@
                 <button type="button" data-model-chip="MK-PB-04" class="model-chip px-2.5 py-1 rounded-lg text-xs font-mono font-semibold bg-amber-500/10 text-amber-700 dark:text-amber-300 border border-amber-500/25 hover:bg-amber-500/20 transition">MK-PB-04</button>
                 <button type="button" data-model-chip="PBP-100" class="model-chip px-2.5 py-1 rounded-lg text-xs font-mono font-semibold bg-rose-500/10 text-rose-600 dark:text-rose-300 border border-rose-500/25 hover:bg-rose-500/20 transition">PBP-100</button>
               </div>
+            </div>
+
+            <!-- Phones and tablets only: the headline of the answer card, and the way to it -->
+            <div aria-live="polite">
+              <a id="quickVerdict" class="quick-verdict" href="#verdictCard" hidden><strong id="quickVerdictTitle"></strong><span>See the full answer</span></a>
             </div>
 
             <!-- Airline + Quantity Grid -->
@@ -1538,6 +1592,10 @@
       title.textContent = vTitle;
       codePill.textContent = vCode;
       summary.textContent = vSummary;
+      const quick = document.getElementById('quickVerdict');
+      quick.hidden = !hasAnyInput;
+      quick.dataset.tone = tone;
+      document.getElementById('quickVerdictTitle').textContent = vTitle;
 
       state.lastVerdictCopy = `CabinVolt Flight Check (Snapshot {{snapshot}})\nStatus: ${vTitle} [${vCode}]\nModel: ${state.model.trim() || 'Not specified'} | Airline: ${airline ? `${airline.name} (${airline.code})` : 'ICAO Baseline'} | Qty: ${state.qty} | Wh: ${wh !== null ? wh.toFixed(1) + ' Wh' : 'Unverified'}\nNote: ${vSummary}\nhttps://cabinvolt.shop/`;
 
@@ -1894,10 +1952,14 @@
 
       const mobileMenu = document.getElementById('mobileMenu');
       document.getElementById('mobileMenuBtn').addEventListener('click', () => {
-        mobileMenu.classList.toggle('hidden');
+        const closed = mobileMenu.classList.toggle('hidden');
+        document.getElementById('mobileMenuBtn').setAttribute('aria-expanded', String(!closed));
       });
       document.querySelectorAll('.mobile-nav-link').forEach(link => {
-        link.addEventListener('click', () => mobileMenu.classList.add('hidden'));
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          document.getElementById('mobileMenuBtn').setAttribute('aria-expanded', 'false');
+        });
       });
 
       document.getElementById('modelInput').addEventListener('input', e => {
@@ -1935,6 +1997,7 @@
         const chev = document.getElementById('advancedChevron');
         const hidden = panel.classList.toggle('hidden');
         chev.classList.toggle('rotate-180', !hidden);
+        document.getElementById('toggleAdvancedBtn').setAttribute('aria-expanded', String(!hidden));
       });
       document.getElementById('whDirectInput').addEventListener('input', e => {
         state.whDirect = e.target.value;

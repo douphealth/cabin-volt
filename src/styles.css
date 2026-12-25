@@ -123,3 +123,19 @@
   transition: filter .2s, transform .2s;
   &:hover { filter: brightness(1.1); transform: translateY(-1px); }
 }
+
+/* A finger needs 44 px. A mouse keeps the dense look. */
+@media (pointer: coarse) {
+  header button { min-width: 44px; padding: 11px; }
+  main button, main a.rounded-full { min-height: 44px; }
+  main a.rounded-full { display: inline-flex; align-items: center; }
+  main summary { padding-block: 10px; }
+  main input[type="range"] { height: 44px; margin-top: 0; }
+  #site-menu a { padding-block: 12px; }
+  footer nav { row-gap: 0; }
+  footer nav a { padding-block: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .animate-rise, .animate-scan, .animate-pulse-dot { animation: none; }
+}
