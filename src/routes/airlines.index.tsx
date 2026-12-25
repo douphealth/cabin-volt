@@ -26,7 +26,7 @@ function Airlines() {
     .sort((a, b) => sort === "name" ? a.name.localeCompare(b.name) : ((a[sort] ?? 99) as number) - ((b[sort] ?? 99) as number)), [q, sort, noUse]);
   return (
     <>
-      <PageHead eyebrow="Airline policies" title="Who lets what on board.">Dated records from each carrier's own pages. Strictest first when you sort by count or Wh.</PageHead>
+      <PageHead eyebrow="Airline policies" title="Who lets what on board.">Dated records from each carrier's own pages, each with the day we last checked it. Strictest first when you sort by count or Wh.</PageHead>
       <section className="mx-auto max-w-6xl px-5">
         <div className="flex flex-wrap gap-3 mb-5">
           <input aria-label="Search airline or IATA" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search airline or IATA…" className="flex-1 min-w-48 rounded-xl border bg-background/60 px-4 py-2.5 outline-none focus:border-primary" />
@@ -42,7 +42,7 @@ function Airlines() {
                 <div className="rounded-lg bg-secondary/60 py-2"><div className="font-display text-2xl font-bold">{effectiveMaxWh(a) ?? "?"}</div><div className="font-mono text-[10px] text-muted-foreground">WH</div></div>
                 <div className="rounded-lg bg-secondary/60 py-2 flex flex-col justify-center"><div className={`text-xs font-semibold ${a.use === "no" ? "text-danger" : a.use === "yes" ? "text-safe" : "text-caution"}`}>{yesNo(a.use)}</div><div className="font-mono text-[10px] text-muted-foreground">USE</div></div>
               </div>
-              {a.coverage !== "full" && <p className="mt-3 font-mono text-[10px] text-caution">PARTIAL COVERAGE</p>}
+              <p className={`mt-3 text-xs ${a.check.state === "checked" ? "text-muted-foreground" : "text-caution"}`}>{a.check.label}{a.check.state === "checked" && a.coverage !== "full" ? " · some points still open" : ""}</p>
             </Link>
           ))}
         </div>

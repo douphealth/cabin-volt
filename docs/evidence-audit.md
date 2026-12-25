@@ -20,6 +20,16 @@ Retried every unreviewed source; 35 of 45 now have an inspected supporting passa
 - **Noted, kept precautionary:** easyJet grants automatic approval up to 160 Wh; the checker still asks over-100 Wh travelers to confirm.
 - All ten CPSC recall scopes (models, serial prefixes, seller channels, dates) match the registry.
 
+## Third pass — 25 December 2026
+
+Read again: ICAO, FAA PackSafe, UK CAA, both IATA extracts for 2027, easyJet, Scoot, Etihad, Qantas, Vietnam Airlines, Air Seoul and Sky Angkor. New records: EASA advice for passengers, Air Seoul notice of 24 December 2026, Sky Angkor carry-on rules, CPSC recall of the HALO Lipstick power banks. Totals: 51 source records, 41 with a reviewed passage, 8 needs-review, 2 unavailable.
+
+- **Corrected:** Qantas now gives 100 Wh per power bank, not 160 Wh. Its page contradicts itself: the notice at the top prohibits larger ones from 1 January 2027, the section "Power bank - not exceeding 100Wh" does not permit them at all. The site shows both passages and says "ask Qantas".
+- **Corrected:** Air Seoul (from 1 January 2027) and Sky Angkor publish limits: two power banks, 100 Wh.
+- **Corrected:** Wizz Air, Air France and IndiGo limits come from an older record. No page shows them as checked any more.
+- **Not read again:** AEGEAN, Ryanair, Emirates, Qatar Airways, British Airways, Lufthansa, KLM, Singapore Airlines, Korean Air, IndiGo, Wizz Air, Air France, Vueling and Delta refuse automatic reading. Their check date stays 17 November 2026 (`notReadAgain` in `src/data/evidence-audit.json`). The Turkish Airlines page answered without readable text.
+- CPSC recall data: of all recalls published since 28 October 2026, HALO Lipstick is the only new one for power banks. Other countries were not searched.
+
 ## Inventory (first pass)
 
 | Source | Retrieval | Audit status |

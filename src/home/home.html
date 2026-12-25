@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CabinVolt — Can This Power Bank Fly? 2026 ICAO &amp; Airline Recall Checker</title>
-  <meta name="description" content="Instant source-backed power bank flight checker for the March 27, 2026 ICAO rule. Screen 18 recalled models, compare 22 airline limits, and calculate Watt-hours (Wh) on your device.">
+  <meta name="description" content="Instant source-backed power bank flight checker for the March 27, 2026 ICAO rule. Screen {{models}} recalled models, compare {{airlines}} airline limits, and calculate Watt-hours (Wh) on your device.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="CabinVolt">
   <meta name="theme-color" content="#050811">
@@ -18,7 +18,7 @@
   <meta property="og:site_name" content="CabinVolt">
   <meta property="og:url" content="https://cabinvolt.shop/">
   <meta property="og:title" content="CabinVolt — Can This Power Bank Fly? 2026 ICAO &amp; Airline Recall Checker">
-  <meta property="og:description" content="Check 18 tracked power bank recalls, 22 airline policies, and 100 Wh / 160 Wh limits under the March 27, 2026 ICAO rule—evaluated privately on your device.">
+  <meta property="og:description" content="Check {{models}} tracked power bank recalls, {{airlines}} airline policies, and 100 Wh / 160 Wh limits under the March 27, 2026 ICAO rule—evaluated privately on your device.">
   <meta property="og:image" content="https://cabinvolt.shop/img/og-cabinvolt.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -27,7 +27,7 @@
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="CabinVolt — Can This Power Bank Fly? 2026 ICAO &amp; Recall Checker">
-  <meta name="twitter:description" content="Screen 18 tracked power bank recalls, compare 22 airline rules (including 1-bank carriers), and calculate Watt-hours instantly.">
+  <meta name="twitter:description" content="Screen {{models}} tracked power bank recalls, compare {{airlines}} airline rules (including 1-bank carriers), and calculate Watt-hours instantly.">
   <meta name="twitter:image" content="https://cabinvolt.shop/img/og-cabinvolt.jpg">
 
   <!-- Structured Data Graph for SEO, AEO & GEO (Google Rich Results + AI Answer Engines) -->
@@ -44,21 +44,21 @@
         "operatingSystem": "All",
         "browserRequirements": "Requires JavaScript",
         "datePublished": "2026-03-27",
-        "dateModified": "2026-11-01",
+        "dateModified": "{{release}}",
         "offers": {
           "@type": "Offer",
           "price": "0",
           "priceCurrency": "USD"
         },
-        "description": "On-device aviation power bank checker evaluating 18 tracked recall models, 22 airline policy records, and ICAO March 27, 2026 watt-hour limits."
+        "description": "On-device aviation power bank checker evaluating {{models}} tracked recall models, {{airlines}} airline policy records, and ICAO March 27, 2026 watt-hour limits."
       },
       {
         "@type": "Dataset",
         "@id": "https://cabinvolt.shop/#dataset",
         "name": "CabinVolt 2026 Power Bank Recall & Airline Policy Snapshot",
-        "description": "Curated snapshot (2026-10-30) covering 18 tracked power bank safety notices, 22 operating airline policies, and 45 cited regulatory and carrier sources.",
-        "version": "2026-10-30",
-        "dateModified": "2026-10-30",
+        "description": "Curated snapshot ({{snapshot}}) covering {{models}} tracked power bank safety notices, {{airlines}} operating airline policies, and {{sources}} cited regulatory and carrier sources.",
+        "version": "{{snapshot}}",
+        "dateModified": "{{snapshot}}",
         "url": "https://cabinvolt.shop/",
         "creator": {
           "@type": "Organization",
@@ -156,8 +156,9 @@
 
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <script src="https://unpkg.com/lucide@0.460.0/dist/umd/lucide.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet" media="print" onload="this.onload=null;this.media='all'">
+  <noscript><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet"></noscript>
+  <!-- Icons: Lucide 0.460.0, ISC licence, full text at /licenses/lucide.txt -->
   <link rel="stylesheet" href="/home-5bf24ae92c.css">
   <style>
     :root {
@@ -274,7 +275,6 @@
       transition: width 0.1s linear;
     }
   </style>
-<style>i[data-lucide]{display:block;flex-shrink:0}i[data-lucide]:not([class*="w-"]){width:24px;height:24px}</style>
 </head>
 <body class="bg-slate-50 text-slate-900 dark:bg-cockpit-950 dark:text-slate-100 antialiased selection:bg-sky-500/30 selection:text-sky-200">
 
@@ -301,9 +301,9 @@
         <span class="text-slate-300 hidden sm:inline">Max 2 power banks in cabin · Recharging power banks in flight prohibited</span>
       </div>
       <div class="flex items-center gap-3 font-mono text-[11px] text-slate-400">
-        <span>Release <strong class="text-slate-200">2026-11-01</strong></span>
+        <span>Release <strong class="text-slate-200">{{release}}</strong></span>
         <span>·</span>
-        <span>Snapshot <strong class="text-slate-200">2026-10-30</strong></span>
+        <span>Snapshot <strong class="text-slate-200">{{snapshot}}</strong></span>
       </div>
     </div>
   </div>
@@ -314,7 +314,7 @@
       <a href="#top" class="flex items-center gap-2.5 group shrink-0">
         <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-sky-400 via-sky-500 to-amber-400 p-[1.5px] shadow-lg shadow-sky-500/20">
           <div class="w-full h-full rounded-[10px] bg-cockpit-950 flex items-center justify-center">
-            <i data-lucide="zap" class="w-5 h-5 text-amber-400 group-hover:scale-110 transition-transform"></i>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-zap w-5 h-5 text-amber-400 group-hover:scale-110 transition-transform"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>
           </div>
         </div>
         <div>
@@ -338,24 +338,24 @@
       <div class="flex items-center gap-2">
         <button id="themeToggle" type="button" aria-label="Toggle color theme"
           class="inline-flex items-center gap-1.5 px-3 py-2 rounded-xl text-xs font-semibold border border-slate-300/80 dark:border-slate-700/80 bg-white/70 dark:bg-slate-900/70 hover:border-sky-400 transition-colors">
-          <i data-lucide="sun" class="w-4 h-4 hidden dark:block text-amber-400"></i>
-          <i data-lucide="moon" class="w-4 h-4 block dark:hidden text-sky-600"></i>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-sun w-4 h-4 hidden dark:block text-amber-400"><circle cx="12" cy="12" r="4"/><path d="M12 2v2"/><path d="M12 20v2"/><path d="m4.93 4.93 1.41 1.41"/><path d="m17.66 17.66 1.41 1.41"/><path d="M2 12h2"/><path d="M20 12h2"/><path d="m6.34 17.66-1.41 1.41"/><path d="m19.07 4.93-1.41 1.41"/></svg>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-moon w-4 h-4 block dark:hidden text-sky-600"><path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"/></svg>
           <span class="hidden sm:inline" id="themeLabel">Daylight</span>
         </button>
         <a href="#check" class="hidden sm:inline-flex items-center gap-1.5 px-4 py-2 rounded-xl text-xs font-bold bg-gradient-to-r from-sky-500 to-cyan-400 text-slate-950 shadow-md shadow-sky-500/25 hover:brightness-110 transition">
-          <i data-lucide="shield-check" class="w-4 h-4"></i>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-shield-check w-4 h-4"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12 2 2 4-4"/></svg>
           <span>Instant Check</span>
         </a>
         <button id="mobileMenuBtn" type="button" aria-label="Toggle menu"
           class="lg:hidden p-2 rounded-xl border border-slate-300/80 dark:border-slate-700/80 bg-white/70 dark:bg-slate-900/70">
-          <i data-lucide="menu" class="w-5 h-5"></i>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-menu w-5 h-5"><line x1="4" x2="20" y1="12" y2="12"/><line x1="4" x2="20" y1="6" y2="6"/><line x1="4" x2="20" y1="18" y2="18"/></svg>
         </button>
       </div>
     </div>
     <!-- Mobile Nav Drawer -->
     <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-200 dark:border-slate-800 px-4 py-3 space-y-1 bg-white/95 dark:bg-cockpit-900/95">
       <a href="#check" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Instant Check</a>
-      <a href="#airlines" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">22 Airlines &amp; Comparator</a>
+      <a href="#airlines" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">{{airlines}} Airlines &amp; Comparator</a>
       <a href="#recalls" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Recalls &amp; Notices</a>
       <a href="#calculator" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Wh Calculator Lab</a>
       <a href="#rules" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Flying Rules &amp; Checklist</a>
@@ -371,7 +371,7 @@
           <!-- Hero Left -->
           <div class="lg:col-span-6 space-y-6">
             <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-amber-500/10 border border-amber-500/30 text-amber-700 dark:text-amber-300 text-xs font-semibold">
-              <i data-lucide="plane-takeoff" class="w-3.5 h-3.5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-plane-takeoff w-3.5 h-3.5"><path d="M2 22h20"/><path d="M6.36 17.4 4 17l-2-4 1.1-.55a2 2 0 0 1 1.8 0l.17.1a2 2 0 0 0 1.8 0L8 12 5 6l.9-.45a2 2 0 0 1 2.09.2l4.02 3a2 2 0 0 0 2.1.2l4.19-2.06a2.41 2.41 0 0 1 1.73-.17L21 7a1.4 1.4 0 0 1 .87 1.99l-.38.76c-.23.46-.6.84-1.07 1.08L7.58 17.2a2 2 0 0 1-1.22.18Z"/></svg>
               <span>ICAO 27 Mar 2026 Amendment · Max 2 Power Banks</span>
             </div>
 
@@ -382,33 +382,33 @@
             </h1>
 
             <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-xl">
-              Check <strong class="text-slate-900 dark:text-white">18 tracked models</strong>, <strong class="text-slate-900 dark:text-white">22 airline policy records</strong>, and watt-hour limits against a dated dataset. Every input is evaluated privately on your device—this is a dated reference check, never flight clearance.
+              Check <strong class="text-slate-900 dark:text-white">{{models}} tracked models</strong>, <strong class="text-slate-900 dark:text-white">{{airlines}} airline policy records</strong>, and watt-hour limits against a dated dataset. Every input is evaluated privately on your device—this is a dated reference check, never flight clearance.
             </p>
 
             <!-- Hero KPI Telemetry Row -->
             <div class="grid grid-cols-3 gap-3 max-w-lg">
               <div class="glass-panel rounded-2xl p-3.5 text-center card-lift">
-                <div class="font-mono text-2xl sm:text-3xl font-extrabold text-sky-500 dark:text-sky-400">18</div>
+                <div class="font-mono text-2xl sm:text-3xl font-extrabold text-sky-500 dark:text-sky-400">{{models}}</div>
                 <div class="text-[11px] sm:text-xs font-medium text-slate-500 dark:text-slate-400 mt-0.5">Tracked Models</div>
               </div>
               <div class="glass-panel rounded-2xl p-3.5 text-center card-lift">
-                <div class="font-mono text-2xl sm:text-3xl font-extrabold text-amber-500 dark:text-amber-400">22</div>
+                <div class="font-mono text-2xl sm:text-3xl font-extrabold text-amber-500 dark:text-amber-400">{{airlines}}</div>
                 <div class="text-[11px] sm:text-xs font-medium text-slate-500 dark:text-slate-400 mt-0.5">Airlines</div>
               </div>
               <div class="glass-panel rounded-2xl p-3.5 text-center card-lift">
-                <div class="font-mono text-2xl sm:text-3xl font-extrabold text-emerald-500 dark:text-emerald-400">45</div>
+                <div class="font-mono text-2xl sm:text-3xl font-extrabold text-emerald-500 dark:text-emerald-400">{{sources}}</div>
                 <div class="text-[11px] sm:text-xs font-medium text-slate-500 dark:text-slate-400 mt-0.5">Cited Sources</div>
               </div>
             </div>
 
             <div class="flex flex-wrap items-center gap-3 pt-1">
               <a href="#check" class="inline-flex items-center gap-2 px-6 py-3.5 rounded-2xl font-bold text-sm bg-gradient-to-r from-sky-500 to-cyan-400 text-slate-950 shadow-xl shadow-sky-500/25 hover:brightness-110 transition">
-                <i data-lucide="scan-line" class="w-4 h-4"></i>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-scan-line w-4 h-4"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><path d="M7 12h10"/></svg>
                 <span>Run Instant Flight Check</span>
               </a>
               <a href="#airlines" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-2xl font-semibold text-sm glass-panel hover:border-sky-400/60 transition">
-                <i data-lucide="globe" class="w-4 h-4 text-sky-400"></i>
-                <span>Compare 22 Airlines</span>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-globe w-4 h-4 text-sky-400"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20 14.5 14.5 0 0 0 0-20"/><path d="M2 12h20"/></svg>
+                <span>Compare {{airlines}} Airlines</span>
               </a>
             </div>
           </div>
@@ -484,12 +484,12 @@
                   Model number on the label
                 </label>
                 <button id="resetCheckerBtn" type="button" class="text-xs font-semibold text-sky-600 dark:text-sky-400 hover:underline flex items-center gap-1">
-                  <i data-lucide="rotate-ccw" class="w-3.5 h-3.5"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-rotate-ccw w-3.5 h-3.5"><path d="M3 12a9 9 0 1 0 9-9 9.75 9.75 0 0 0-6.74 2.74L3 8"/><path d="M3 3v5h5"/></svg>
                   <span>Reset</span>
                 </button>
               </div>
               <div class="relative">
-                <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-search w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
                 <input id="modelInput" type="text" autocomplete="off"
                   placeholder="e.g. A1263, PB2030MI, BPB002, HAIARA W5 PRO..."
                   class="w-full pl-10 pr-4 py-3.5 rounded-2xl bg-slate-100/90 dark:bg-cockpit-900 border border-slate-300 dark:border-slate-700 focus:border-sky-400 focus:ring-2 focus:ring-sky-400/25 outline-none font-mono text-sm transition">
@@ -537,10 +537,10 @@
               <button id="toggleAdvancedBtn" type="button" aria-expanded="true"
                 class="w-full px-4 py-3.5 flex items-center justify-between text-left text-xs font-bold uppercase tracking-wider text-sky-600 dark:text-sky-400 hover:bg-slate-100/70 dark:hover:bg-slate-800/40 transition">
                 <span class="flex items-center gap-2">
-                  <i data-lucide="sliders-horizontal" class="w-4 h-4"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-sliders-horizontal w-4 h-4"><line x1="21" x2="14" y1="4" y2="4"/><line x1="10" x2="3" y1="4" y2="4"/><line x1="21" x2="12" y1="12" y2="12"/><line x1="8" x2="3" y1="12" y2="12"/><line x1="21" x2="16" y1="20" y2="20"/><line x1="12" x2="3" y1="20" y2="20"/><line x1="14" x2="14" y1="2" y2="6"/><line x1="8" x2="8" y1="10" y2="14"/><line x1="16" x2="16" y1="18" y2="22"/></svg>
                   <span>Capacity (Wh / mAh), Serial &amp; Route</span>
                 </span>
-                <i id="advancedChevron" data-lucide="chevron-down" class="w-4 h-4 transition-transform rotate-180"></i>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" id="advancedChevron" class="lucide lucide-chevron-down w-4 h-4 transition-transform rotate-180"><path d="m6 9 6 6 6-6"/></svg>
               </button>
 
               <div id="advancedPanel" class="px-4 pb-4 pt-1 space-y-4 border-t border-slate-200/70 dark:border-slate-800/80">
@@ -587,7 +587,7 @@
             </div>
 
             <div class="flex items-center justify-between text-[11px] font-mono text-slate-500 dark:text-slate-400 pt-1">
-              <span>Dataset snapshot 2026-10-30</span>
+              <span>Dataset snapshot {{snapshot}}</span>
               <span>Evaluated locally · Not flight clearance</span>
             </div>
           </div>
@@ -659,7 +659,7 @@
               <div id="verdictHeader" class="px-6 py-4 bg-slate-100/80 dark:bg-cockpit-900/90 border-b border-dashed border-slate-300 dark:border-slate-700 flex items-center justify-between gap-3">
                 <div class="flex items-center gap-3">
                   <div id="verdictIconWrap" class="w-10 h-10 rounded-2xl bg-sky-500/15 text-sky-500 flex items-center justify-center shrink-0">
-                    <i data-lucide="radar" class="w-5 h-5"></i>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-radar w-5 h-5"><path d="M19.07 4.93A10 10 0 0 0 6.99 3.34"/><path d="M4 6h.01"/><path d="M2.29 9.62A10 10 0 1 0 21.31 8.35"/><path d="M16.24 7.76A6 6 0 1 0 8.23 16.67"/><path d="M12 18h.01"/><path d="M17.99 11.66A6 6 0 0 1 15.77 16.67"/><circle cx="12" cy="12" r="2"/><path d="m13.41 10.59 5.66-5.66"/></svg>
                   </div>
                   <div>
                     <div id="verdictBadge" class="font-mono text-[11px] font-bold uppercase tracking-widest text-sky-600 dark:text-sky-400">WAITING FOR INPUT</div>
@@ -671,7 +671,7 @@
 
               <div class="p-6 space-y-4">
                 <p id="verdictSummary" class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                  Enter a power bank model number from its label, choose your operating airline, or add a watt-hour rating to evaluate against the 2026-10-30 dataset snapshot.
+                  Enter a power bank model number from its label, choose your operating airline, or add a watt-hour rating to evaluate against the {{snapshot}} dataset snapshot.
                 </p>
 
                 <!-- 4-Point Priority Breakdown -->
@@ -701,12 +701,12 @@
                     <a id="verdictSourceLink" href="https://cabinvolt.shop/" target="_blank" rel="noopener noreferrer"
                       class="inline-flex items-center gap-1 font-semibold text-sky-600 dark:text-sky-400 hover:underline">
                       <span>Source</span>
-                      <i data-lucide="external-link" class="w-3.5 h-3.5"></i>
+                      <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-external-link w-3.5 h-3.5"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
                     </a>
                   </div>
                   <button id="copyVerdictBtn" type="button"
                     class="ml-auto inline-flex items-center gap-1.5 px-3 py-1.5 rounded-xl font-semibold bg-slate-200/80 dark:bg-slate-800 hover:bg-sky-500/20 hover:text-sky-500 transition">
-                    <i data-lucide="copy" class="w-3.5 h-3.5"></i>
+                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-copy w-3.5 h-3.5"><rect width="14" height="14" x="8" y="8" rx="2" ry="2"/><path d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"/></svg>
                     <span>Copy Verdict Summary</span>
                   </button>
                 </div>
@@ -724,7 +724,7 @@
           <article class="glass-panel rounded-3xl p-6 card-lift relative overflow-hidden">
             <div class="font-mono text-5xl font-black text-rose-500/15 absolute top-3 right-5 select-none">01</div>
             <div class="w-11 h-11 rounded-2xl bg-rose-500/15 text-rose-500 flex items-center justify-center mb-4">
-              <i data-lucide="shield-alert" class="w-5 h-5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-shield-alert w-5 h-5"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="M12 8v4"/><path d="M12 16h.01"/></svg>
             </div>
             <h3 class="text-lg font-extrabold mb-2">Recall first</h3>
             <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -735,7 +735,7 @@
           <article class="glass-panel rounded-3xl p-6 card-lift relative overflow-hidden">
             <div class="font-mono text-5xl font-black text-amber-500/15 absolute top-3 right-5 select-none">02</div>
             <div class="w-11 h-11 rounded-2xl bg-amber-500/15 text-amber-500 flex items-center justify-center mb-4">
-              <i data-lucide="plane" class="w-5 h-5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-plane w-5 h-5"><path d="M17.8 19.2 16 11l3.5-3.5C21 6 21.5 4 21 3c-1-.5-3 0-4.5 1.5L13 8 4.8 6.2c-.5-.1-.9.1-1.1.5l-.3.5c-.2.5-.1 1 .3 1.3L9 12l-2 3H4l-1 1 3 2 2 3 1-1v-3l3-2 3.5 5.3c.3.4.8.5 1.3.3l.5-.2c.4-.3.6-.7.5-1.2z"/></svg>
             </div>
             <h3 class="text-lg font-extrabold mb-2">The carrier decides</h3>
             <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -746,7 +746,7 @@
           <article class="glass-panel rounded-3xl p-6 card-lift relative overflow-hidden">
             <div class="font-mono text-5xl font-black text-sky-500/15 absolute top-3 right-5 select-none">03</div>
             <div class="w-11 h-11 rounded-2xl bg-sky-500/15 text-sky-500 flex items-center justify-center mb-4">
-              <i data-lucide="battery-charging" class="w-5 h-5"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-battery-charging w-5 h-5"><path d="M15 7h1a2 2 0 0 1 2 2v6a2 2 0 0 1-2 2h-2"/><path d="M6 7H4a2 2 0 0 0-2 2v6a2 2 0 0 0 2 2h1"/><path d="m11 7-3 5h4l-3 5"/><line x1="22" x2="22" y1="11" y2="13"/></svg>
             </div>
             <h3 class="text-lg font-extrabold mb-2">Know your Wh</h3>
             <p class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
@@ -839,7 +839,7 @@
 
                 <button id="applyLabToCheckerBtn" type="button"
                   class="w-full py-3 rounded-xl font-bold text-xs uppercase tracking-wider bg-sky-500 hover:bg-sky-400 text-slate-950 transition flex items-center justify-center gap-2">
-                  <i data-lucide="arrow-up-right" class="w-4 h-4"></i>
+                  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-arrow-up-right w-4 h-4"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
                   <span>Send to Instant Checker</span>
                 </button>
               </div>
@@ -904,16 +904,16 @@
       </div>
     </section>
 
-    <!-- 22 AIRLINES POLICY MATRIX + CONNECTING-FLIGHT COMPARATOR -->
+    <!-- AIRLINES POLICY MATRIX + CONNECTING-FLIGHT COMPARATOR -->
     <section id="airlines" aria-labelledby="airlines-heading" class="py-12 lg:py-16 scroll-mt-20">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-6">
           <div>
-            <div class="font-mono text-xs font-bold uppercase tracking-widest text-sky-500 dark:text-sky-400 mb-1.5">22 Tracked Carriers · Snapshot 2026-10-30</div>
+            <div class="font-mono text-xs font-bold uppercase tracking-widest text-sky-500 dark:text-sky-400 mb-1.5">{{airlines}} Tracked Carriers · Snapshot {{snapshot}}</div>
             <h2 id="airlines-heading" class="text-3xl sm:text-4xl font-extrabold tracking-tight">Airline Policy Matrix</h2>
           </div>
           <div class="relative w-full lg:w-80">
-            <i data-lucide="search" class="w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"></i>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-search w-4 h-4 text-slate-400 absolute left-3.5 top-1/2 -translate-y-1/2 pointer-events-none"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg>
             <input id="airlineSearch" type="text" placeholder="Filter by airline or IATA code (e.g. EK, A3)..."
               class="w-full pl-10 pr-4 py-2.5 rounded-xl bg-white/80 dark:bg-cockpit-900 border border-slate-300 dark:border-slate-700 text-sm focus:border-sky-400 outline-none">
           </div>
@@ -924,7 +924,7 @@
           <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4">
             <div class="space-y-1">
               <div class="font-mono text-[11px] font-bold uppercase tracking-widest text-sky-500 dark:text-sky-400 flex items-center gap-1.5">
-                <i data-lucide="git-compare" class="w-3.5 h-3.5"></i>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-git-compare w-3.5 h-3.5"><circle cx="18" cy="18" r="3"/><circle cx="6" cy="6" r="3"/><path d="M13 6h3a2 2 0 0 1 2 2v7"/><path d="M11 18H8a2 2 0 0 1-2-2V9"/></svg>
                 <span>Connecting Flight Comparator</span>
               </div>
               <p class="text-xs text-slate-600 dark:text-slate-400">Flying two carriers on one trip? Your strictest leg governs what you can bring.</p>
@@ -941,7 +941,7 @@
 
         <!-- Filter Pills -->
         <div class="flex flex-wrap gap-2 mb-6">
-          <button type="button" data-airline-filter="all" class="airline-filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-sky-500 text-slate-950 transition">All 22 Airlines</button>
+          <button type="button" data-airline-filter="all" class="airline-filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-sky-500 text-slate-950 transition">All {{airlines}} Airlines</button>
           <button type="button" data-airline-filter="strict1" class="airline-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold glass-panel hover:border-amber-400 transition">Strict 1-Bank Limit</button>
           <button type="button" data-airline-filter="nouse" class="airline-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold glass-panel hover:border-rose-400 transition">Onboard Use Prohibited</button>
           <button type="button" data-airline-filter="advisory" class="airline-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold glass-panel hover:border-sky-400 transition">Active Carrier Notices</button>
@@ -1017,7 +1017,7 @@
             <div id="checklistItems" class="space-y-2.5"></div>
 
             <div id="checklistCompleteBanner" class="hidden p-3.5 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-700 dark:text-emerald-300 text-xs font-semibold flex items-center gap-2">
-              <i data-lucide="check-circle-2" class="w-4 h-4 shrink-0"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-check-circle-2 w-4 h-4 shrink-0"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
               <span>Pre-flight self-check complete! Remember: your operating airline and cabin crew always have the final word.</span>
             </div>
           </div>
@@ -1059,7 +1059,7 @@
             <div>
               <div class="flex items-center justify-between mb-3">
                 <span class="font-mono text-xs font-bold px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-600 dark:text-emerald-300">≈ 37 Wh</span>
-                <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-400 group-hover:text-sky-400 transition"></i>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-arrow-up-right w-4 h-4 text-slate-400 group-hover:text-sky-400 transition"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
               </div>
               <h3 class="font-bold text-base mb-1.5">10,000 mAh power bank</h3>
               <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Pocket-sized and far below the 100 Wh limit most airlines use.</p>
@@ -1072,7 +1072,7 @@
             <div>
               <div class="flex items-center justify-between mb-3">
                 <span class="font-mono text-xs font-bold px-2.5 py-1 rounded-lg bg-emerald-500/15 text-emerald-600 dark:text-emerald-300">≈ 74 Wh</span>
-                <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-400 group-hover:text-sky-400 transition"></i>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-arrow-up-right w-4 h-4 text-slate-400 group-hover:text-sky-400 transition"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
               </div>
               <h3 class="font-bold text-base mb-1.5">20,000 mAh power bank</h3>
               <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">More charges while staying under 100 Wh. Check your airline's per-passenger count.</p>
@@ -1085,7 +1085,7 @@
             <div>
               <div class="flex items-center justify-between mb-3">
                 <span class="font-mono text-xs font-bold px-2.5 py-1 rounded-lg bg-sky-500/15 text-sky-600 dark:text-sky-300">&lt; 100 Wh</span>
-                <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-400 group-hover:text-sky-400 transition"></i>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-arrow-up-right w-4 h-4 text-slate-400 group-hover:text-sky-400 transition"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
               </div>
               <h3 class="font-bold text-base mb-1.5">Laptop power bank under 100 Wh</h3>
               <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Just under 100 Wh, the maximum from 1 January 2027. Confirm the Wh printed on the unit.</p>
@@ -1098,7 +1098,7 @@
             <div>
               <div class="flex items-center justify-between mb-3">
                 <span class="font-mono text-xs font-bold px-2.5 py-1 rounded-lg bg-amber-500/15 text-amber-700 dark:text-amber-300">PROTECTION</span>
-                <i data-lucide="arrow-up-right" class="w-4 h-4 text-slate-400 group-hover:text-sky-400 transition"></i>
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-arrow-up-right w-4 h-4 text-slate-400 group-hover:text-sky-400 transition"><path d="M7 7h10v10"/><path d="M7 17 17 7"/></svg>
               </div>
               <h3 class="font-bold text-base mb-1.5">Power bank travel case</h3>
               <p class="text-xs text-slate-600 dark:text-slate-400 leading-relaxed">Helps keep terminals protected from short circuits in your carry-on.</p>
@@ -1119,7 +1119,7 @@
               <h2 id="sources-heading" class="text-2xl font-extrabold mt-1">Source-Backed Verification</h2>
             </div>
             <div class="font-mono text-xs px-3 py-1.5 rounded-xl bg-slate-200/70 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
-              Snapshot 2026-10-30 · 18 models · 22 airlines · 45 sources
+              Snapshot {{snapshot}} · {{models}} models · {{airlines}} airlines · {{sources}} sources
             </div>
           </div>
 
@@ -1130,7 +1130,7 @@
                 <div class="font-bold text-slate-900 dark:text-white">ICAO — 27 March 2026 Power Bank Rule</div>
                 <div class="text-slate-500 dark:text-slate-400 mt-0.5">International aviation safety amendment</div>
               </div>
-              <i data-lucide="external-link" class="w-4 h-4 text-sky-500 shrink-0"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-external-link w-4 h-4 text-sky-500 shrink-0"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
             </a>
             <a href="https://www.cpsc.gov/Recalls/2025/More-than-One-Million-Anker-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Manufactured-by-Anker-Innovations" target="_blank" rel="noopener noreferrer"
               class="p-3.5 rounded-2xl bg-slate-100/80 dark:bg-cockpit-900 border border-slate-200 dark:border-slate-800 hover:border-sky-400 transition flex items-start justify-between gap-2">
@@ -1138,7 +1138,7 @@
                 <div class="font-bold text-slate-900 dark:text-white">CPSC — Anker A1263 Recall</div>
                 <div class="text-slate-500 dark:text-slate-400 mt-0.5">Over 1.1M PowerCore 10000 units recalled</div>
               </div>
-              <i data-lucide="external-link" class="w-4 h-4 text-sky-500 shrink-0"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-external-link w-4 h-4 text-sky-500 shrink-0"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
             </a>
             <a href="https://www.mi.com/global/support/safety-notice/" target="_blank" rel="noopener noreferrer"
               class="p-3.5 rounded-2xl bg-slate-100/80 dark:bg-cockpit-900 border border-slate-200 dark:border-slate-800 hover:border-sky-400 transition flex items-start justify-between gap-2">
@@ -1146,7 +1146,7 @@
                 <div class="font-bold text-slate-900 dark:text-white">Xiaomi — PB2030MI Safety Notice</div>
                 <div class="text-slate-500 dark:text-slate-400 mt-0.5">Aug–Sep 2024 batch recall verification</div>
               </div>
-              <i data-lucide="external-link" class="w-4 h-4 text-sky-500 shrink-0"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-external-link w-4 h-4 text-sky-500 shrink-0"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
             </a>
             <a href="https://www.cpsc.gov/Recalls/2026/Belkin-Recalls-Portable-Power-Banks-and-Wireless-Charging-Stands-Due-to-Fire-and-Burn-Hazards" target="_blank" rel="noopener noreferrer"
               class="p-3.5 rounded-2xl bg-slate-100/80 dark:bg-cockpit-900 border border-slate-200 dark:border-slate-800 hover:border-sky-400 transition flex items-start justify-between gap-2">
@@ -1154,15 +1154,15 @@
                 <div class="font-bold text-slate-900 dark:text-white">CPSC — Belkin BPB002 &amp; PB0003</div>
                 <div class="text-slate-500 dark:text-slate-400 mt-0.5">Nov 2025 portable power bank fire recall</div>
               </div>
-              <i data-lucide="external-link" class="w-4 h-4 text-sky-500 shrink-0"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-external-link w-4 h-4 text-sky-500 shrink-0"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
             </a>
             <a href="https://cabinvolt.shop/" target="_blank" rel="noopener noreferrer"
               class="p-3.5 rounded-2xl bg-slate-100/80 dark:bg-cockpit-900 border border-slate-200 dark:border-slate-800 hover:border-sky-400 transition flex items-start justify-between gap-2">
               <div>
                 <div class="font-bold text-slate-900 dark:text-white">CabinVolt Live Reference</div>
-                <div class="text-slate-500 dark:text-slate-400 mt-0.5">Original 2026-10-30 curated dataset</div>
+                <div class="text-slate-500 dark:text-slate-400 mt-0.5">Curated dataset of {{snapshot}}</div>
               </div>
-              <i data-lucide="external-link" class="w-4 h-4 text-sky-500 shrink-0"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-external-link w-4 h-4 text-sky-500 shrink-0"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
             </a>
             <a href="https://github.com/douphealth/cabin-volt" target="_blank" rel="noopener noreferrer"
               class="p-3.5 rounded-2xl bg-slate-100/80 dark:bg-cockpit-900 border border-slate-200 dark:border-slate-800 hover:border-sky-400 transition flex items-start justify-between gap-2">
@@ -1170,7 +1170,7 @@
                 <div class="font-bold text-slate-900 dark:text-white">GitHub · douphealth/cabin-volt</div>
                 <div class="text-slate-500 dark:text-slate-400 mt-0.5">Project repository</div>
               </div>
-              <i data-lucide="external-link" class="w-4 h-4 text-sky-500 shrink-0"></i>
+              <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-external-link w-4 h-4 text-sky-500 shrink-0"><path d="M15 3h6v6"/><path d="M10 14 21 3"/><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/></svg>
             </a>
           </div>
         </div>
@@ -1183,12 +1183,12 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-4">
       <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
         <div class="flex items-center gap-2 font-extrabold text-base">
-          <i data-lucide="zap" class="w-4 h-4 text-amber-400"></i>
+          <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-zap w-4 h-4 text-amber-400"><path d="M4 14a1 1 0 0 1-.78-1.63l9.9-10.2a.5.5 0 0 1 .86.46l-1.92 6.02A1 1 0 0 0 13 10h7a1 1 0 0 1 .78 1.63l-9.9 10.2a.5.5 0 0 1-.86-.46l1.92-6.02A1 1 0 0 0 11 14z"/></svg>
           <span>CabinVolt</span>
-          <span class="font-mono text-xs font-normal text-slate-500">· Release 2026-11-01</span>
+          <span class="font-mono text-xs font-normal text-slate-500">· Release {{release}}</span>
         </div>
         <div class="font-mono text-xs text-slate-500 dark:text-slate-400">
-          Dataset snapshot 2026-10-30 · 18 models · 22 airlines · 45 sources
+          Dataset snapshot {{snapshot}} · {{models}} models · {{airlines}} airlines · {{sources}} sources
         </div>
       </div>
       <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed max-w-4xl">
@@ -1199,7 +1199,7 @@
 
   <!-- Toast Notification -->
   <div id="toast" class="hidden fixed bottom-6 left-1/2 -translate-x-1/2 z-50 px-4 py-2.5 rounded-2xl bg-slate-900 dark:bg-white text-white dark:text-slate-950 text-xs font-bold shadow-2xl flex items-center gap-2">
-    <i data-lucide="check-circle" class="w-4 h-4 text-emerald-400 dark:text-emerald-600"></i>
+    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-check-circle w-4 h-4 text-emerald-400 dark:text-emerald-600"><path d="M21.801 10A10 10 0 1 1 17 3.335"/><path d="m9 11 3 3L22 4"/></svg>
     <span id="toastText">Updated</span>
   </div>
 
@@ -1211,6 +1211,8 @@
     const AIRLINES = REGISTRY.airlines;
 
     const NOTICES = [
+      { date: '2026-12-24', type: 'carrier', tag: 'Carrier Rule', title: 'Air Seoul: nothing over 100 Wh from 1 January 2027', body: 'Up to two power banks of at most 100 Wh each, in the cabin only. Until 31 December 2026 the airline drew the line at 160 Wh.', testModel: '', testAirline: 'RS', url: 'https://flyairseoul.com/CM/en/noticeContent.do?board_id=notice&seq=11388' },
+      { date: '2026-12-10', type: 'recall', tag: 'CPSC Recall', title: 'HALO Lipstick power banks recalled', body: 'Eight models, HAL-PBK-0060 to 0064 and 0085 to 0087, about 101,270 units. CPSC counts ten reports of overheating or fire. The company replaces them for free.', testModel: 'HAL-PBK-0060', url: 'https://www.cpsc.gov/Recalls/2027/Alliance-Sports-Group-Recalls-HALO-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-or-Burn-Hazards' },
       { date: '2026-10-29', type: 'recall', tag: 'CPSC Recall', title: 'HAIARA W5 PRO recall published', body: 'CPSC notice identifies affected units without a date code, sold by Mitrytech.', testModel: 'HAIARA W5 PRO', url: 'https://www.cpsc.gov/Recalls/2027/HAIARA-Power-Banks-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards-Sold-on-Amazon-com-by-Mitrytech' },
       { date: '2026-10-14', type: 'carrier', tag: 'India Route', title: 'India flight restriction: MOBIKINS MK-PB-04', body: 'Carrier reporting cites DGCA AIC 14/2026 for this model on India routes. Primary regulatory applicability has not been independently verified here.', testModel: 'MK-PB-04', url: 'https://www.nepalairlines.com.np/notices/restriction-to-carry-mobikins-mk-pb-04-power-bank-in-india-sector' },
       { date: '2026-10-05', type: 'carrier', tag: 'Carrier Ban', title: 'Sky Angkor names recalled PANTONE PBP-100', body: 'Carrier warns that recalled power banks cannot travel in cabin or hold.', testModel: 'PBP-100', url: 'https://www.skyangkorair.com/en/airport/notice.php?act=view&encData=aWR4PTE2NSZzdGFydD0m' },
@@ -1267,7 +1269,7 @@
       labVolt: 3.7,
       compareLeg1: 'EK',
       compareLeg2: 'LH',
-      lastVerdictCopy: 'CabinVolt Check (Snapshot 2026-10-30): Waiting for input.'
+      lastVerdictCopy: 'CabinVolt Check (Snapshot {{snapshot}}): Waiting for input.'
     };
 
     let toastTimer = null;
@@ -1424,7 +1426,7 @@
       let vBadge = 'WAITING FOR INPUT';
       let vTitle = 'Type a model or pick an airline';
       let vCode = 'STANDBY';
-      let vSummary = 'Enter a power bank model number from its label, choose your operating airline, or add a watt-hour rating to evaluate against the 2026-10-30 dataset snapshot.';
+      let vSummary = 'Enter a power bank model number from its label, choose your operating airline, or add a watt-hour rating to evaluate against the {{snapshot}} dataset snapshot.';
 
       if (!hasAnyInput) {
         tone = 'neutral';
@@ -1447,6 +1449,8 @@
         vCode = wh > 160 ? '> 160 Wh' : `MAX ${carrierOver ? airline.ownMaxWh : 100} Wh`;
         vSummary = wh > 160
           ? 'Power banks above 160 Wh are prohibited in both cabin and checked passenger baggage, with or without airline approval.'
+          : carrierOver && !airline.confirmed
+          ? `Our record for ${airline.name} gives a limit of ${airline.ownMaxWh} Wh per power bank, but we could not check it on the airline's page. Leave the larger one at home or ask ${airline.name}.`
           : carrierOver
           ? `${airline.name} publishes a limit of ${airline.ownMaxExclusive ? 'less than ' : ''}${airline.ownMaxWh} Wh per power bank and has no approval route for larger ones.`
           : 'For flights from 1 January 2027, the IATA Dangerous Goods Regulations forbid passengers from carrying power banks over 100 Wh, in the cabin or in checked bags. Airline approval no longer changes this. Some national rules may still differ, so ask the airline if you think an exception applies.';
@@ -1455,7 +1459,9 @@
         vBadge = 'PRIORITY 02 · CARRIER COUNT LIMIT';
         vTitle = `${state.qty} banks exceeds ${airline ? airline.name : 'ICAO'} limit (${maxAllowed})`;
         vCode = `MAX ${maxAllowed}`;
-        vSummary = airline && airline.maxBanks === 1
+        vSummary = airline && airline.maxBanks === 1 && !airline.confirmed
+          ? `Our record for ${airline.name} says one power bank per passenger, but we could not check it on the airline's page. Take one, or ask ${airline.name}.`
+          : airline && airline.maxBanks === 1
           ? `${airline.name} publishes a stricter 1-bank limit per passenger (stricter than ICAO's 2-bank baseline). Reduce to 1 unit.`
           : `Under the ICAO 27 Mar 2026 rule, passengers are limited to a maximum of 2 power banks in cabin baggage.`;
       } else if (isRouteNotice) {
@@ -1464,6 +1470,12 @@
         vTitle = `${matched.name} — Verify route`;
         vCode = 'CHECK ROUTE';
         vSummary = `${matched.summary} Toggle "Flight touches India route" if traveling to/from India.`;
+      } else if (whApproval && airline && airline.over100) {
+        tone = 'warn';
+        vBadge = 'ASK THE AIRLINE';
+        vTitle = `${wh.toFixed(1)} Wh: ask ${airline.name} first`;
+        vCode = '100–160 Wh';
+        vSummary = airline.over100;
       } else if (whApproval) {
         tone = 'warn';
         vBadge = 'AIRLINE APPROVAL REQUIRED';
@@ -1476,6 +1488,12 @@
         vTitle = `"${state.model.trim().toUpperCase()}" not in ${TRACKED_MODELS.length}-model snapshot`;
         vCode = 'VERIFY';
         vSummary = 'An unmatched model is never treated as cleared. Verify against the manufacturer, CPSC/regulator portals, physical condition, and printed Wh label.';
+      } else if (airline && !airline.confirmed) {
+        tone = 'warn';
+        vBadge = 'AIRLINE LIMITS NOT CHECKED';
+        vTitle = `Ask ${airline.name}: we have not checked its limits`;
+        vCode = 'ASK AIRLINE';
+        vSummary = `${airline.note} ${airline.checked}.`;
       } else {
         tone = 'ok';
         vBadge = 'BASELINE CHECK PASSED · VERIFY LABEL';
@@ -1501,7 +1519,7 @@
       codePill.textContent = vCode;
       summary.textContent = vSummary;
 
-      state.lastVerdictCopy = `CabinVolt Flight Check (Snapshot 2026-10-30)\nStatus: ${vTitle} [${vCode}]\nModel: ${state.model.trim() || 'Not specified'} | Airline: ${airline ? `${airline.name} (${airline.code})` : 'ICAO Baseline'} | Qty: ${state.qty} | Wh: ${wh !== null ? wh.toFixed(1) + ' Wh' : 'Unverified'}\nNote: ${vSummary}\nhttps://cabinvolt.shop/`;
+      state.lastVerdictCopy = `CabinVolt Flight Check (Snapshot {{snapshot}})\nStatus: ${vTitle} [${vCode}]\nModel: ${state.model.trim() || 'Not specified'} | Airline: ${airline ? `${airline.name} (${airline.code})` : 'ICAO Baseline'} | Qty: ${state.qty} | Wh: ${wh !== null ? wh.toFixed(1) + ' Wh' : 'Unverified'}\nNote: ${vSummary}\nhttps://cabinvolt.shop/`;
 
       const recallStatus = isRecallHit
         ? `<span class="text-rose-500 font-bold">MATCH: ${matched.code} (${matched.date})</span>`
@@ -1520,7 +1538,7 @@
         : whProhibited
         ? `<span class="text-rose-500 font-bold">${wh.toFixed(1)} Wh — Over the limit</span>`
         : wh > 100
-        ? `<span class="text-amber-500 font-bold">${wh.toFixed(1)} Wh — Approval needed</span>`
+        ? `<span class="text-amber-500 font-bold">${wh.toFixed(1)} Wh — ${airline && airline.over100 ? 'Ask the airline' : 'Approval needed'}</span>`
         : `<span class="text-emerald-600 dark:text-emerald-400 font-semibold">${wh.toFixed(1)} Wh (${whInfo.source})</span>`;
 
       const onboardStatus = airline
@@ -1556,7 +1574,7 @@
         srcLink.href = matched.sourceUrl;
       } else if (airline) {
         srcBox.classList.remove('hidden');
-        srcText.textContent = `${airline.name} (${airline.code}) · 2026-10-30`;
+        srcText.textContent = `${airline.name} (${airline.code}) · ${airline.checked}`;
         srcLink.href = airline.sourceUrl;
       } else {
         srcBox.classList.add('hidden');
@@ -1568,7 +1586,8 @@
       const a2 = AIRLINES.find(a => a.code === state.compareLeg2) || AIRLINES[1];
       const combinedMax = Math.min(a1.maxBanks, a2.maxBanks);
       const anyProhibited = a1.onboardUse === 'Prohibited' || a2.onboardUse === 'Prohibited';
-      const stricterCarrier = a1.maxBanks < a2.maxBanks ? a1.name : a2.maxBanks < a1.maxBanks ? a2.name : 'Both carriers (ICAO baseline)';
+      const who = a => a.confirmed ? a.name : `${a.name} (limits not checked)`;
+      const stricterCarrier = a1.maxBanks < a2.maxBanks ? who(a1) : a2.maxBanks < a1.maxBanks ? who(a2) : 'Both carriers (ICAO baseline)';
 
       document.getElementById('compareResult').innerHTML = `
         <div class="p-3.5 rounded-2xl bg-slate-100/80 dark:bg-cockpit-900 border border-slate-200 dark:border-slate-800">
@@ -1639,7 +1658,7 @@
       grid.innerHTML = filtered.map(a => {
         const maxPill = a.maxBanks === 1
           ? `<span class="font-mono text-[11px] font-bold px-2 py-0.5 rounded-md bg-amber-500/15 text-amber-600 dark:text-amber-300 border border-amber-500/30">MAX 1 BANK</span>`
-          : `<span class="font-mono text-[11px] font-bold px-2 py-0.5 rounded-md bg-sky-500/10 text-sky-600 dark:text-sky-300 border border-sky-500/20">MAX 2 BANKS</span>`;
+          : `<span class="font-mono text-[11px] font-bold px-2 py-0.5 rounded-md bg-sky-500/10 text-sky-600 dark:text-sky-300 border border-sky-500/20">${a.ownLimit ? 'MAX 2 BANKS' : 'ICAO MAX 2'}</span>`;
 
         const usePill = a.onboardUse === 'Prohibited'
           ? `<span class="text-[11px] font-semibold text-rose-500">No onboard use</span>`
@@ -1657,6 +1676,7 @@
               </div>
               <h3 class="font-bold text-sm text-slate-900 dark:text-white leading-snug">${a.name}</h3>
               <p class="text-xs text-slate-600 dark:text-slate-400 mt-1.5 leading-relaxed">${a.note}</p>
+              <p class="text-[11px] mt-1.5 ${a.confirmed ? 'text-slate-500 dark:text-slate-400' : 'font-semibold text-amber-600 dark:text-amber-300'}">${a.checked}</p>
             </div>
             <div class="pt-2.5 border-t border-slate-200/70 dark:border-slate-800 flex items-center justify-between w-full">
               ${usePill}
@@ -1693,7 +1713,7 @@
         const actionBtn = n.testModel
           ? `<button type="button" data-test-model="${n.testModel}" class="notice-test-btn inline-flex items-center gap-1 text-xs font-bold text-sky-600 dark:text-sky-400 hover:underline">Test ${n.testModel} in Checker →</button>`
           : n.testAirline
-          ? `<button type="button" data-test-airline="${n.testAirline}" class="notice-airline-btn inline-flex items-center gap-1 text-xs font-bold text-sky-600 dark:text-sky-400 hover:underline">Check AEGEAN (${n.testAirline}) →</button>`
+          ? `<button type="button" data-test-airline="${n.testAirline}" class="notice-airline-btn inline-flex items-center gap-1 text-xs font-bold text-sky-600 dark:text-sky-400 hover:underline">Check ${(AIRLINES.find(a => a.code === n.testAirline) || { name: 'airline' }).name} (${n.testAirline}) →</button>`
           : '';
 
         return `
@@ -1736,7 +1756,7 @@
           document.getElementById('airlineSelect').value = code;
           evaluateChecker();
           document.getElementById('check').scrollIntoView({ behavior: 'smooth' });
-          showToast(`Loaded AEGEAN (${code}) into checker`);
+          showToast(`Loaded ${(AIRLINES.find(a => a.code === code) || { name: 'airline' }).name} (${code}) into checker`);
         });
       });
     }
@@ -1780,7 +1800,7 @@
         <div class="faq-item glass-panel rounded-2xl overflow-hidden" data-open="${idx === 0 ? 'true' : 'false'}">
           <button type="button" class="faq-trigger w-full px-5 py-4 flex items-center justify-between gap-4 text-left font-bold text-sm sm:text-base hover:bg-slate-100/50 dark:hover:bg-slate-800/40 transition">
             <span>${f.q}</span>
-            <i data-lucide="chevron-down" class="faq-chevron w-5 h-5 text-sky-500 shrink-0"></i>
+            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" class="lucide lucide-chevron-down faq-chevron w-5 h-5 text-sky-500 shrink-0"><path d="m6 9 6 6 6-6"/></svg>
           </button>
           <div class="faq-body">
             <div class="overflow-hidden">
@@ -2010,10 +2030,6 @@
       renderNotices();
       renderChecklist();
       renderFaqs();
-
-      if (window.lucide) {
-        window.lucide.createIcons();
-      }
     }
 
     window.addEventListener('DOMContentLoaded', init);

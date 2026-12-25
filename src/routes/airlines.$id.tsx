@@ -1,6 +1,7 @@
 import { createFileRoute, Link, notFound } from "@tanstack/react-router";
 import { REG, yesNo } from "@/lib/registry";
 import { moreAirlines } from "@/lib/related";
+import { evidenceAudit, evidenceFor, longDate } from "@/lib/evidence";
 import { PageHead } from "@/components/Shell";
 import { Faq, Block } from "@/components/Faq";
 import { airlineAnswer, airlineFaq, airlineStats, peers, CAPACITIES, effectiveMaxWh, largeLabel, mahToWh, whVerdict, verdictClass, verified } from "@/lib/content";
@@ -21,25 +22,33 @@ export const Route = createFileRoute("/airlines/$id")({
 function Page() {
   const a = Route.useLoaderData();
   const src = REG.sources[a.source];
+  const evidence = evidenceFor(a.source);
+  const recall = a.recallSource ? REG.sources[a.recallSource] : undefined;
+  const checked = a.check.state === "checked";
   const banned = REG.models.filter((m) => a.bannedModels?.includes(m.id));
   const facts = [["Power banks allowed", a.limit ?? "Unverified"], ["Max per bank", a.maxWh ? `${a.maxExclusive ? "<" : "≤"} ${effectiveMaxWh(a)} Wh` : "Unverified"], ["Over 100 Wh", largeLabel(a)], ["Charge devices onboard", yesNo(a.use)], ["Recharge the bank onboard", yesNo(a.recharge)], ["Recalled units", a.banRecalled ? "Banned" : "Not stated"]];
+  // A number from a record nobody could check must not look like a checked one.
+  const unchecked = a.check.state === "not-checked" && a.limit != null;
   return (
     <>
-      <PageHead eyebrow={`${a.iata} · ${a.coverage} coverage`} title={a.name}>{a.note}</PageHead>
+      <PageHead eyebrow={`${a.iata} · ${a.check.state === "not-checked" ? "limits not checked" : `${a.coverage} coverage`}`} title={a.name}>{a.note}</PageHead>
       <section className="mx-auto max-w-6xl px-5 grid lg:grid-cols-[2fr_1fr] gap-6">
         <div className="grid sm:grid-cols-2 gap-3">
-          {facts.map(([k, v]) => <div key={k as string} className="panel p-5"><div className="font-mono text-[11px] uppercase text-muted-foreground">{k}</div><div className="font-display text-2xl font-semibold mt-1">{v}</div></div>)}
+          {facts.map(([k, v]) => <div key={k as string} className="panel p-5"><div className="font-mono text-[11px] uppercase text-muted-foreground">{k}</div><div className="font-display text-2xl font-semibold mt-1">{v}</div>{unchecked && k !== "Recalled units" && <div className="text-xs text-caution mt-1">Not checked</div>}</div>)}
         </div>
         <aside className="panel p-6 h-fit">
           <p className="eyebrow">Source</p>
           {src && <a href={src.url} target="_blank" rel="noreferrer" className="block mt-2 font-medium hover:text-primary">{src.name} ↗</a>}
-          {src?.independentlyReviewed && <p className="font-mono text-xs text-muted-foreground mt-2">Reviewed {src.independentlyReviewed}</p>}
+          {recall && <a href={recall.url} target="_blank" rel="noreferrer" className="block mt-2 font-medium hover:text-primary">{recall.name} ↗</a>}
+          <p className={`text-sm mt-3 ${checked ? "text-muted-foreground" : "text-caution"}`}>{a.check.label}</p>
+          {evidence?.notReadAgain && <p className="text-xs text-muted-foreground mt-1">Not read again on {longDate(evidenceAudit.checkedAt)}, because this airline's site refuses automatic reading. Look at the page yourself before you fly.</p>}
           {banned.length > 0 && <><p className="eyebrow mt-6">Named banned models</p><div className="flex flex-wrap gap-2 mt-2">{banned.map((m) => <Link key={m.id} to="/models/$id" params={{ id: m.id }} className="font-mono text-xs border rounded-full px-2.5 py-1 hover:border-danger">{m.model}</Link>)}</div></>}
           <a href="/#check" className="mt-6 inline-block rounded-full bg-primary text-primary-foreground px-5 py-2 font-medium">Check my power bank →</a>
         </aside>
       </section>
       <Block title={`Can I bring a power bank on ${a.short}?`}>
         <p className="text-foreground text-lg">{airlineAnswer(a)}</p>
+        {a.conflict && <ul className="list-disc pl-5 space-y-2">{a.conflict.places.map((p) => <li key={p.url}><a href={p.url} target="_blank" rel="noreferrer" className="text-primary hover:underline">{p.label} ↗</a></li>)}</ul>}
         {verified(a) && (() => { const s = airlineStats(a); return <p>Among the {s.total} airlines with verified limits in CabinVolt, {s.oneBank} cap passengers at one power bank{s.isOneBank ? ` (${a.short} is one of them)` : ""}, {s.noUse} ban in-flight use, and {s.approval} published an approval route for 100–160 Wh units in 2026. From 1 January 2027 the IATA rules forbid power banks over 100 Wh.</p>; })()}
       </Block>
       <Block title={`Which power bank sizes are allowed on ${a.short}?`}>

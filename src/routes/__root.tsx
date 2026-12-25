@@ -68,6 +68,11 @@ function ErrorComponent({ error, reset }: ErrorComponentProps) {
   );
 }
 
+// The fonts come from Google. A stylesheet that a script adds does not hold back the page, so a slow font
+// server cannot leave it blank. Until the fonts arrive, or if they never do, the text shows in a system font.
+const FONTS = "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap";
+const LOAD_FONTS = `(function(){var l=document.createElement("link");l.rel="stylesheet";l.href=${JSON.stringify(FONTS)};document.head.appendChild(l)})()`;
+
 export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()({
   head: () => ({
     // Replace these placeholders with the app's name and description when first building the app.
@@ -92,8 +97,8 @@ export const Route = createRootRouteWithContext<{ queryClient: QueryClient }>()(
       { rel: "icon", href: "/favicon.svg", type: "image/svg+xml" },
       { rel: "preconnect", href: "https://fonts.googleapis.com" },
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
-      { rel: "stylesheet", href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500;600;700&display=swap" },
     ],
+    scripts: [{ children: LOAD_FONTS }],
   }),
   shellComponent: RootShell,
   component: RootComponent,

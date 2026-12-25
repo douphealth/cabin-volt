@@ -1,6 +1,6 @@
 {
-  "edition": "2026-11-01",
-  "coverageNote": "Curated model notices and dated airline records, not a live global recall service. Some evidence remains unverified in the current audit. No match is not clearance.",
+  "edition": "2026-12-25",
+  "coverageNote": "Curated model notices and dated airline records, not a live global recall service. Some airline limits are not checked; each airline page says so and shows its check date. No match is not clearance.",
   "sources": {
     "iata_dgr68": {
       "name": "IATA — DGR 68th edition, significant changes (in force 1 January 2027)",
@@ -29,6 +29,12 @@
       "type": "regulator",
       "independentlyReviewed": "2026-10-30",
       "reviewMethod": "official page content reviewed, not live monitoring"
+    },
+    "easa": {
+      "name": "EASA — Dangerous goods, advice for passengers",
+      "url": "https://www.easa.europa.eu/en/domains/air-operations/dangerous-goods",
+      "date": null,
+      "type": "regulator"
     },
     "cpsc_anker_2025": {
       "name": "US CPSC — Anker A1257 / A1647 / A1652 / A1681 / A1689",
@@ -117,6 +123,12 @@
       "type": "regulator",
       "independentlyReviewed": "2026-10-30",
       "reviewMethod": "official page content reviewed, not live monitoring"
+    },
+    "cpsc_halo": {
+      "name": "US CPSC — HALO Lipstick HAL-PBK-0060 to 0064 and 0085 to 0087",
+      "url": "https://www.cpsc.gov/Recalls/2027/Alliance-Sports-Group-Recalls-HALO-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-or-Burn-Hazards",
+      "date": "2026-12-10",
+      "type": "regulator"
     },
     "xiaomi_recall": {
       "name": "Xiaomi — PB2030MI recall checker",
@@ -222,10 +234,22 @@
       "date": "2026-10-03",
       "type": "airline"
     },
+    "airseoul_100wh": {
+      "name": "Air Seoul — Nothing over 100 Wh from 1 January 2027",
+      "url": "https://flyairseoul.com/CM/en/noticeContent.do?board_id=notice&seq=11388",
+      "date": "2026-12-24",
+      "type": "airline"
+    },
     "skyangkor": {
       "name": "Sky Angkor — Recalled power bank ban",
       "url": "https://www.skyangkorair.com/en/airport/notice.php?act=view&encData=aWR4PTE2NSZzdGFydD0m",
       "date": "2026-10-05",
+      "type": "airline"
+    },
+    "skyangkor_rules": {
+      "name": "Sky Angkor — Power banks carry-on rules",
+      "url": "https://www.skyangkorair.com/en/airport/notice.php?act=view&encData=aWR4PTE1MiZzdGFydD0m",
+      "date": "2026-04-23",
       "type": "airline"
     },
     "uk_belkin": {
@@ -597,6 +621,31 @@
       "actionUrl": "https://www.cpsc.gov/Recalls/2027/HAIARA-Power-Banks-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards-Sold-on-Amazon-com-by-Mitrytech"
     },
     {
+      "id": "halpbk0060",
+      "brand": "HALO",
+      "model": "HAL-PBK-0060",
+      "name": "Lipstick Power Bank",
+      "aliases": [
+        "HAL-PBK-0061",
+        "HAL-PBK-0062",
+        "HAL-PBK-0063",
+        "HAL-PBK-0064",
+        "HAL-PBK-0085",
+        "HAL-PBK-0086",
+        "HAL-PBK-0087",
+        "HALO Lipstick"
+      ],
+      "issue": "recall",
+      "scope": "all",
+      "date": "2026-12-10",
+      "description": "US CPSC recall of the HALO Lipstick power banks, models HAL-PBK-0060 to 0064 and HAL-PBK-0085 to 0087, about 101,270 units sold online from October 2023 to May 2026. The battery can overheat and catch fire. The model number is on the attached label.",
+      "descriptionEl": "Ανάκληση της αμερικανικής CPSC για τα HALO Lipstick, μοντέλα HAL-PBK-0060 έως 0064 και HAL-PBK-0085 έως 0087, περίπου 101.270 συσκευές που πουλήθηκαν online από τον Οκτώβριο 2023 έως τον Μάιο 2026. Η μπαταρία μπορεί να υπερθερμανθεί και να πιάσει φωτιά. Το μοντέλο γράφεται στην ετικέτα.",
+      "sources": [
+        "cpsc_halo"
+      ],
+      "actionUrl": "https://halo.acgbrands.com/en_US/contact.html#recall"
+    },
+    {
       "id": "pb2030mi",
       "brand": "Xiaomi",
       "model": "PB2030MI",
@@ -784,8 +833,8 @@
       "coverage": "partial",
       "source": "indigo",
       "homeNote": "India routes: see the MOBIKINS MK-PB-04 notice.",
-      "note": "100 Wh maximum from 1 January 2027 under the IATA rules; approval for 100–160 Wh applies only until 31 December 2026. Cabin baggage only, max two power banks. IndiGo says each must not exceed 160 Wh; confirm approval for units over 100 Wh before departure.",
-      "noteEl": "Έως 100 Wh από 1 Ιανουαρίου 2027 με τους κανόνες της IATA· η έγκριση για 100–160 Wh ισχύει μόνο έως 31 Δεκεμβρίου 2026. Μόνο χειραποσκευή, έως δύο power banks. Η IndiGo δημοσιεύει όριο 160 Wh· για πάνω από 100 Wh ζητήστε προέγκριση."
+      "note": "Partly checked. IndiGo's page gives at most 160 Wh per power bank and no use or charging in flight. We could not confirm how many you may carry or how approval works, so ask IndiGo. From 1 January 2027 the IATA rules allow at most 100 Wh.",
+      "noteEl": "Ελέγχθηκε μόνο ένα μέρος. Η σελίδα της IndiGo δίνει έως 160 Wh ανά power bank και όχι χρήση ή φόρτιση εν πτήσει. Δεν επιβεβαιώσαμε πόσα επιτρέπονται ούτε πώς δίνεται η έγκριση, οπότε ρώτησε την IndiGo. Από 1 Ιανουαρίου 2027 οι κανόνες της IATA επιτρέπουν έως 100 Wh."
     },
     {
       "id": "vietnam",
@@ -812,42 +861,44 @@
       "name": "Air Seoul",
       "short": "Air Seoul",
       "iata": "RS",
-      "limit": null,
-      "maxWh": null,
+      "limit": 2,
+      "maxWh": 100,
       "maxExclusive": false,
-      "large": "unknown",
+      "large": "ask",
       "use": "unconfirmed",
       "recharge": "unconfirmed",
-      "coverage": "recall-only",
+      "coverage": "partial",
       "banRecalled": true,
       "bannedModels": [
         "pbp100"
       ],
-      "source": "airseoul",
+      "source": "airseoul_100wh",
       "homeNote": "Refuses recalled power banks and names PANTONE PBP-100 (3 October 2026).",
-      "note": "Prohibits recalled power banks for carriage; explicitly names PANTONE PBP-100. General capacity/count rules need direct airline confirmation.",
-      "noteEl": "Απαγορεύει τη μεταφορά ανακληθέντων power banks, ειδικά PANTONE PBP-100. Τα γενικά όρια χρειάζονται επιβεβαίωση από την εταιρεία."
+      "note": "From 1 January 2027: up to two power banks of at most 100 Wh each, in the cabin only. Until then Air Seoul refuses those over 160 Wh, so ask it about anything between 100 and 160 Wh. It also refuses recalled power banks and names PANTONE PBP-100.",
+      "noteEl": "Από 1 Ιανουαρίου 2027: έως δύο power banks των 100 Wh το πολύ, μόνο στην καμπίνα. Έως τότε η Air Seoul αρνείται όσα ξεπερνούν τα 160 Wh· για 100 έως 160 Wh ρώτησε την εταιρεία. Αρνείται επίσης ανακληθέντα power banks, ονομαστικά το PANTONE PBP-100.",
+      "recallSource": "airseoul"
     },
     {
       "id": "skyangkor",
       "name": "Sky Angkor Airlines",
       "short": "Sky Angkor",
       "iata": "ZA",
-      "limit": null,
-      "maxWh": null,
+      "limit": 2,
+      "maxWh": 100,
       "maxExclusive": false,
-      "large": "unknown",
-      "use": "unconfirmed",
-      "recharge": "unconfirmed",
-      "coverage": "recall-only",
+      "large": "ask",
+      "use": "no",
+      "recharge": "no",
+      "coverage": "partial",
       "banRecalled": true,
       "bannedModels": [
         "pbp100"
       ],
-      "source": "skyangkor",
+      "source": "skyangkor_rules",
       "homeNote": "Refuses recalled power banks in cabin and hold and names PANTONE PBP-100 (5 October 2026).",
-      "note": "Prohibits recalled power banks, naming PANTONE PBP-100. General power bank size/quantity policy is not independently recorded here.",
-      "noteEl": "Απαγορεύει ανακληθέντα power banks, ονομαστικά PANTONE PBP-100. Δεν έχει επαληθευτεί εδώ γενικό όριο Wh/τεμαχίων."
+      "note": "Two power banks per person, in the cabin only and not in the overhead bins. No use and no charging on board. Over 100 Wh, Sky Angkor tells you to contact the airline. It refuses recalled power banks and names PANTONE PBP-100.",
+      "noteEl": "Δύο power banks ανά άτομο, μόνο στην καμπίνα και όχι στα ντουλάπια. Όχι χρήση ή φόρτιση εν πτήσει. Για πάνω από 100 Wh η Sky Angkor ζητά να επικοινωνήσεις μαζί της. Αρνείται ανακληθέντα power banks, ονομαστικά το PANTONE PBP-100.",
+      "recallSource": "skyangkor"
     },
     {
       "id": "lufthansa",
@@ -903,15 +954,29 @@
       "short": "Qantas",
       "iata": "QF",
       "limit": 2,
-      "maxWh": 160,
+      "maxWh": 100,
       "maxExclusive": false,
-      "large": "approval",
+      "large": "ask",
       "use": "no",
       "recharge": "no",
       "coverage": "partial",
       "source": "qantas26",
-      "note": "100 Wh maximum from 1 January 2027 under the IATA rules; approval for 100–160 Wh applies only until 31 December 2026. Two power banks maximum, each no more than 160 Wh, carry-on only. Do not use or charge on board. Verify additional approval requirements for over 100 Wh directly.",
-      "noteEl": "Έως 100 Wh από 1 Ιανουαρίου 2027 με τους κανόνες της IATA· η έγκριση για 100–160 Wh ισχύει μόνο έως 31 Δεκεμβρίου 2026. Έως δύο power banks των 160 Wh, μόνο στην καμπίνα. Όχι χρήση/φόρτιση. Επιβεβαιώστε έγκριση άνω των 100 Wh."
+      "note": "Two power banks at most, each up to 100 Wh, in the cabin only. Do not use or charge them on board. For flights before 1 January 2027, Qantas says two different things about power banks over 100 Wh: ask Qantas before you take one. From that date they are not allowed.",
+      "noteEl": "Έως δύο power banks, έως 100 Wh το καθένα, μόνο στην καμπίνα. Όχι χρήση ή φόρτιση εν πτήσει. Για πτήσεις πριν από την 1 Ιανουαρίου 2027 η Qantas γράφει δύο διαφορετικά πράγματα για power banks πάνω από 100 Wh: ρώτησε την Qantas πριν πάρεις ένα. Από εκείνη την ημέρα δεν επιτρέπονται.",
+      "homeNote": "Qantas says two different things about larger ones before 1 January 2027, so ask Qantas.",
+      "conflict": {
+        "text": "Qantas contradicts itself on power banks over 100 Wh. The notice at the top of its page says they are prohibited from 1 January 2027. The section further down says they are not permitted and gives no date. For a flight before 1 January 2027, ask Qantas. For a flight from that date on, both places say no.",
+        "places": [
+          {
+            "label": "Notice at the top of the Qantas page: prohibited from 1 January 2027",
+            "url": "https://www.qantas.com/en-us/baggage/dangerous-goods/spare-batteries-and-powerbanks"
+          },
+          {
+            "label": "Section “Power bank - not exceeding 100Wh”: over 100 Wh not permitted",
+            "url": "https://www.qantas.com/en-us/baggage/dangerous-goods/spare-batteries-and-powerbanks#power-bank-not-exceeding-100Wh"
+          }
+        ]
+      }
     },
     {
       "id": "etihad",
@@ -926,8 +991,9 @@
       "recharge": "no",
       "coverage": "full",
       "source": "etihad26",
-      "note": "One power bank only, visibly labelled 100 Wh or below. No use or charging during flight, cabin only.",
-      "noteEl": "Μόνο ένα power bank έως και 100 Wh, με εμφανή σήμανση. Απαγορεύεται χρήση ή φόρτιση εν πτήσει."
+      "note": "One power bank only, visibly labelled 100 Wh or below. No use or charging during flight, cabin only. On flights to or from India Etihad refuses the MOBIKINS MK-PB-04. On flights from South Korea it refuses power banks recalled there.",
+      "noteEl": "Μόνο ένα power bank έως και 100 Wh, με εμφανή σήμανση. Απαγορεύεται χρήση ή φόρτιση εν πτήσει. Σε πτήσεις από ή προς Ινδία δεν δέχεται το MOBIKINS MK-PB-04. Σε πτήσεις από τη Νότια Κορέα δεν δέχεται όσα έχουν ανακληθεί εκεί.",
+      "homeNote": "Refuses the MOBIKINS MK-PB-04 on flights to or from India, and power banks recalled in South Korea on flights from there."
     },
     {
       "id": "wizz",
@@ -942,8 +1008,8 @@
       "recharge": "no",
       "coverage": "full",
       "source": "wizz26",
-      "note": "One power bank maximum, at most 100 Wh with clear label, no use on board and no checked-baggage carriage.",
-      "noteEl": "Μόνο ένα power bank, το πολύ 100 Wh με σαφή ένδειξη. Όχι χρήση εν πτήσει και όχι σε παραδοτέα αποσκευή."
+      "note": "Not checked. Our older record says one power bank of at most 100 Wh, in the cabin only and not for use on board. We could not read Wizz Air's page, so ask Wizz Air before you fly.",
+      "noteEl": "Δεν ελέγχθηκε. Η παλιότερη εγγραφή μας λέει ένα power bank έως 100 Wh, μόνο στην καμπίνα και χωρίς χρήση εν πτήσει. Δεν μπορέσαμε να διαβάσουμε τη σελίδα της Wizz Air, οπότε ρώτησέ την πριν πετάξεις."
     },
     {
       "id": "korean",
@@ -974,8 +1040,8 @@
       "recharge": "unconfirmed",
       "coverage": "partial",
       "source": "airfrance26",
-      "note": "100 Wh maximum from 1 January 2027 under the IATA rules; approval for 100–160 Wh applies only until 31 December 2026. Power banks 100–160 Wh need prior approval and must remain accessible in cabin. Exact use restrictions/quantity for this route require airline confirmation.",
-      "noteEl": "Έως 100 Wh από 1 Ιανουαρίου 2027 με τους κανόνες της IATA· η έγκριση για 100–160 Wh ισχύει μόνο έως 31 Δεκεμβρίου 2026. Power banks 100–160 Wh απαιτούν προέγκριση και πρέπει να είναι προσιτά στην καμπίνα. Επιβεβαιώστε τους ειδικούς περιορισμούς."
+      "note": "Not checked. Our older record says power banks of 100–160 Wh need approval before the flight. We could not read Air France's page, so ask Air France. From 1 January 2027 the IATA rules allow at most 100 Wh.",
+      "noteEl": "Δεν ελέγχθηκε. Η παλιότερη εγγραφή μας λέει ότι power banks 100–160 Wh θέλουν έγκριση πριν από την πτήση. Δεν μπορέσαμε να διαβάσουμε τη σελίδα της Air France, οπότε ρώτησέ την. Από 1 Ιανουαρίου 2027 οι κανόνες της IATA επιτρέπουν έως 100 Wh."
     },
     {
       "id": "vueling",
@@ -1027,6 +1093,24 @@
     }
   ],
   "updates": [
+    {
+      "date": "2026-12-24",
+      "title": "Air Seoul: nothing over 100 Wh from 1 January 2027",
+      "titleEl": "Air Seoul: τίποτα πάνω από 100 Wh από 1 Ιανουαρίου 2027",
+      "description": "Up to two power banks of at most 100 Wh each, in the cabin only. Until 31 December 2026 the airline drew the line at 160 Wh.",
+      "descriptionEl": "Έως δύο power banks των 100 Wh το πολύ, μόνο στην καμπίνα. Έως 31 Δεκεμβρίου 2026 το όριο ήταν τα 160 Wh.",
+      "source": "airseoul_100wh",
+      "model": null
+    },
+    {
+      "date": "2026-12-10",
+      "title": "HALO Lipstick power banks recalled",
+      "titleEl": "Ανάκληση HALO Lipstick",
+      "description": "Eight models, HAL-PBK-0060 to 0064 and 0085 to 0087, about 101,270 units. CPSC counts ten reports of overheating or fire. The company replaces them for free.",
+      "descriptionEl": "Οκτώ μοντέλα, HAL-PBK-0060 έως 0064 και 0085 έως 0087, περίπου 101.270 συσκευές. Η CPSC μετρά δέκα αναφορές για υπερθέρμανση ή φωτιά. Η εταιρεία τα αντικαθιστά δωρεάν.",
+      "source": "cpsc_halo",
+      "model": "halpbk0060"
+    },
     {
       "date": "2026-10-29",
       "title": "HAIARA W5 PRO recall published",
@@ -1083,8 +1167,8 @@
     }
   ],
   "provenance": {
-    "snapshotAsOf": "2026-10-30",
-    "lastManualReview": "2026-10-30",
+    "snapshotAsOf": "2026-12-25",
+    "lastManualReview": "2026-12-25",
     "continuousMonitoring": false,
     "authorityOrder": [
       "regulator",
@@ -1095,12 +1179,12 @@
     "limitations": [
       "Partial model coverage",
       "Manufacturer serial/batch decisions require their own official checker",
-      "Some airline policies have partial coverage",
+      "Some airline policies have partial coverage, and some airline sites refuse automatic reading",
       "No automatic data updates from regulators or airlines"
     ],
-    "release": "2026-11-01",
+    "release": "2026-12-25",
     "cpsc_api": "No live CPSC lookup is implemented in this app.",
-    "airline_reviews": "Official airline pages retrieved on 2026-11-01; not live-parsed and may subsequently change."
+    "airline_reviews": "Seven airlines were read again on 2026-12-25. The other records keep the date of their last real check, see evidence-audit.json."
   },
   "dataModes": {
     "curatedRegistry": "static source-reviewed records",

@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>CabinVolt — Can This Power Bank Fly? 2026 ICAO &amp; Airline Recall Checker</title>
-  <meta name="description" content="Instant source-backed power bank flight checker for the March 27, 2026 ICAO rule. Screen 18 recalled models, compare 22 airline limits, and calculate Watt-hours (Wh) on your device.">
+  <meta name="description" content="Instant source-backed power bank flight checker for the March 27, 2026 ICAO rule. Screen {{models}} recalled models, compare {{airlines}} airline limits, and calculate Watt-hours (Wh) on your device.">
   <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
   <meta name="author" content="CabinVolt">
   <meta name="theme-color" content="#050811">
@@ -18,7 +18,7 @@
   <meta property="og:site_name" content="CabinVolt">
   <meta property="og:url" content="https://cabinvolt.shop/">
   <meta property="og:title" content="CabinVolt — Can This Power Bank Fly? 2026 ICAO &amp; Airline Recall Checker">
-  <meta property="og:description" content="Check 18 tracked power bank recalls, 22 airline policies, and 100 Wh / 160 Wh limits under the March 27, 2026 ICAO rule—evaluated privately on your device.">
+  <meta property="og:description" content="Check {{models}} tracked power bank recalls, {{airlines}} airline policies, and 100 Wh / 160 Wh limits under the March 27, 2026 ICAO rule—evaluated privately on your device.">
   <meta property="og:image" content="https://cabinvolt.shop/img/og-cabinvolt.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -27,7 +27,7 @@
   <!-- Twitter / X Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="CabinVolt — Can This Power Bank Fly? 2026 ICAO &amp; Recall Checker">
-  <meta name="twitter:description" content="Screen 18 tracked power bank recalls, compare 22 airline rules (including 1-bank carriers), and calculate Watt-hours instantly.">
+  <meta name="twitter:description" content="Screen {{models}} tracked power bank recalls, compare {{airlines}} airline rules (including 1-bank carriers), and calculate Watt-hours instantly.">
   <meta name="twitter:image" content="https://cabinvolt.shop/img/og-cabinvolt.jpg">
 
   <!-- Structured Data Graph for SEO, AEO & GEO (Google Rich Results + AI Answer Engines) -->
@@ -44,21 +44,21 @@
         "operatingSystem": "All",
         "browserRequirements": "Requires JavaScript",
         "datePublished": "2026-03-27",
-        "dateModified": "2026-11-01",
+        "dateModified": "{{release}}",
         "offers": {
           "@type": "Offer",
           "price": "0",
           "priceCurrency": "USD"
         },
-        "description": "On-device aviation power bank checker evaluating 18 tracked recall models, 22 airline policy records, and ICAO March 27, 2026 watt-hour limits."
+        "description": "On-device aviation power bank checker evaluating {{models}} tracked recall models, {{airlines}} airline policy records, and ICAO March 27, 2026 watt-hour limits."
       },
       {
         "@type": "Dataset",
         "@id": "https://cabinvolt.shop/#dataset",
         "name": "CabinVolt 2026 Power Bank Recall & Airline Policy Snapshot",
-        "description": "Curated snapshot (2026-10-30) covering 18 tracked power bank safety notices, 22 operating airline policies, and 45 cited regulatory and carrier sources.",
-        "version": "2026-10-30",
-        "dateModified": "2026-10-30",
+        "description": "Curated snapshot ({{snapshot}}) covering {{models}} tracked power bank safety notices, {{airlines}} operating airline policies, and {{sources}} cited regulatory and carrier sources.",
+        "version": "{{snapshot}}",
+        "dateModified": "{{snapshot}}",
         "url": "https://cabinvolt.shop/",
         "creator": {
           "@type": "Organization",
@@ -321,9 +321,9 @@
         <span class="text-slate-300 hidden sm:inline">Max 2 power banks in cabin · Recharging power banks in flight prohibited</span>
       </div>
       <div class="flex items-center gap-3 font-mono text-[11px] text-slate-400">
-        <span>Release <strong class="text-slate-200">2026-11-01</strong></span>
+        <span>Release <strong class="text-slate-200">{{release}}</strong></span>
         <span>·</span>
-        <span>Snapshot <strong class="text-slate-200">2026-10-30</strong></span>
+        <span>Snapshot <strong class="text-slate-200">{{snapshot}}</strong></span>
       </div>
     </div>
   </div>
@@ -375,7 +375,7 @@
     <!-- Mobile Nav Drawer -->
     <div id="mobileMenu" class="hidden lg:hidden border-t border-slate-200 dark:border-slate-800 px-4 py-3 space-y-1 bg-white/95 dark:bg-cockpit-900/95">
       <a href="#check" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Instant Check</a>
-      <a href="#airlines" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">22 Airlines &amp; Comparator</a>
+      <a href="#airlines" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">{{airlines}} Airlines &amp; Comparator</a>
       <a href="#recalls" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Recalls &amp; Notices</a>
       <a href="#calculator" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Wh Calculator Lab</a>
       <a href="#rules" class="mobile-nav-link block px-3 py-2 rounded-lg text-sm font-medium hover:bg-slate-100 dark:hover:bg-slate-800">Flying Rules &amp; Checklist</a>
@@ -402,21 +402,21 @@
             </h1>
 
             <p class="text-base sm:text-lg text-slate-600 dark:text-slate-300 leading-relaxed max-w-xl">
-              Check <strong class="text-slate-900 dark:text-white">18 tracked models</strong>, <strong class="text-slate-900 dark:text-white">22 airline policy records</strong>, and watt-hour limits against a dated dataset. Every input is evaluated privately on your device—this is a dated reference check, never flight clearance.
+              Check <strong class="text-slate-900 dark:text-white">{{models}} tracked models</strong>, <strong class="text-slate-900 dark:text-white">{{airlines}} airline policy records</strong>, and watt-hour limits against a dated dataset. Every input is evaluated privately on your device—this is a dated reference check, never flight clearance.
             </p>
 
             <!-- Hero KPI Telemetry Row -->
             <div class="grid grid-cols-3 gap-3 max-w-lg">
               <div class="glass-panel rounded-2xl p-3.5 text-center card-lift">
-                <div class="font-mono text-2xl sm:text-3xl font-extrabold text-sky-500 dark:text-sky-400">18</div>
+                <div class="font-mono text-2xl sm:text-3xl font-extrabold text-sky-500 dark:text-sky-400">{{models}}</div>
                 <div class="text-[11px] sm:text-xs font-medium text-slate-500 dark:text-slate-400 mt-0.5">Tracked Models</div>
               </div>
               <div class="glass-panel rounded-2xl p-3.5 text-center card-lift">
-                <div class="font-mono text-2xl sm:text-3xl font-extrabold text-amber-500 dark:text-amber-400">22</div>
+                <div class="font-mono text-2xl sm:text-3xl font-extrabold text-amber-500 dark:text-amber-400">{{airlines}}</div>
                 <div class="text-[11px] sm:text-xs font-medium text-slate-500 dark:text-slate-400 mt-0.5">Airlines</div>
               </div>
               <div class="glass-panel rounded-2xl p-3.5 text-center card-lift">
-                <div class="font-mono text-2xl sm:text-3xl font-extrabold text-emerald-500 dark:text-emerald-400">45</div>
+                <div class="font-mono text-2xl sm:text-3xl font-extrabold text-emerald-500 dark:text-emerald-400">{{sources}}</div>
                 <div class="text-[11px] sm:text-xs font-medium text-slate-500 dark:text-slate-400 mt-0.5">Cited Sources</div>
               </div>
             </div>
@@ -428,7 +428,7 @@
               </a>
               <a href="#airlines" class="inline-flex items-center gap-2 px-5 py-3.5 rounded-2xl font-semibold text-sm glass-panel hover:border-sky-400/60 transition">
                 <i data-lucide="globe" class="w-4 h-4 text-sky-400"></i>
-                <span>Compare 22 Airlines</span>
+                <span>Compare {{airlines}} Airlines</span>
               </a>
             </div>
           </div>
@@ -607,7 +607,7 @@
             </div>
 
             <div class="flex items-center justify-between text-[11px] font-mono text-slate-500 dark:text-slate-400 pt-1">
-              <span>Dataset snapshot 2026-10-30</span>
+              <span>Dataset snapshot {{snapshot}}</span>
               <span>Evaluated locally · Not flight clearance</span>
             </div>
           </div>
@@ -691,7 +691,7 @@
 
               <div class="p-6 space-y-4">
                 <p id="verdictSummary" class="text-sm text-slate-600 dark:text-slate-300 leading-relaxed">
-                  Enter a power bank model number from its label, choose your operating airline, or add a watt-hour rating to evaluate against the 2026-10-30 dataset snapshot.
+                  Enter a power bank model number from its label, choose your operating airline, or add a watt-hour rating to evaluate against the {{snapshot}} dataset snapshot.
                 </p>
 
                 <!-- 4-Point Priority Breakdown -->
@@ -924,12 +924,12 @@
       </div>
     </section>
 
-    <!-- 22 AIRLINES POLICY MATRIX + CONNECTING-FLIGHT COMPARATOR -->
+    <!-- AIRLINES POLICY MATRIX + CONNECTING-FLIGHT COMPARATOR -->
     <section id="airlines" aria-labelledby="airlines-heading" class="py-12 lg:py-16 scroll-mt-20">
       <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="flex flex-col lg:flex-row lg:items-end justify-between gap-4 mb-6">
           <div>
-            <div class="font-mono text-xs font-bold uppercase tracking-widest text-sky-500 dark:text-sky-400 mb-1.5">22 Tracked Carriers · Snapshot 2026-10-30</div>
+            <div class="font-mono text-xs font-bold uppercase tracking-widest text-sky-500 dark:text-sky-400 mb-1.5">{{airlines}} Tracked Carriers · Snapshot {{snapshot}}</div>
             <h2 id="airlines-heading" class="text-3xl sm:text-4xl font-extrabold tracking-tight">Airline Policy Matrix</h2>
           </div>
           <div class="relative w-full lg:w-80">
@@ -961,7 +961,7 @@
 
         <!-- Filter Pills -->
         <div class="flex flex-wrap gap-2 mb-6">
-          <button type="button" data-airline-filter="all" class="airline-filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-sky-500 text-slate-950 transition">All 22 Airlines</button>
+          <button type="button" data-airline-filter="all" class="airline-filter-btn px-3.5 py-1.5 rounded-full text-xs font-bold bg-sky-500 text-slate-950 transition">All {{airlines}} Airlines</button>
           <button type="button" data-airline-filter="strict1" class="airline-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold glass-panel hover:border-amber-400 transition">Strict 1-Bank Limit</button>
           <button type="button" data-airline-filter="nouse" class="airline-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold glass-panel hover:border-rose-400 transition">Onboard Use Prohibited</button>
           <button type="button" data-airline-filter="advisory" class="airline-filter-btn px-3.5 py-1.5 rounded-full text-xs font-semibold glass-panel hover:border-sky-400 transition">Active Carrier Notices</button>
@@ -1139,7 +1139,7 @@
               <h2 id="sources-heading" class="text-2xl font-extrabold mt-1">Source-Backed Verification</h2>
             </div>
             <div class="font-mono text-xs px-3 py-1.5 rounded-xl bg-slate-200/70 dark:bg-slate-800 text-slate-600 dark:text-slate-300">
-              Snapshot 2026-10-30 · 18 models · 22 airlines · 45 sources
+              Snapshot {{snapshot}} · {{models}} models · {{airlines}} airlines · {{sources}} sources
             </div>
           </div>
 
@@ -1180,7 +1180,7 @@
               class="p-3.5 rounded-2xl bg-slate-100/80 dark:bg-cockpit-900 border border-slate-200 dark:border-slate-800 hover:border-sky-400 transition flex items-start justify-between gap-2">
               <div>
                 <div class="font-bold text-slate-900 dark:text-white">CabinVolt Live Reference</div>
-                <div class="text-slate-500 dark:text-slate-400 mt-0.5">Original 2026-10-30 curated dataset</div>
+                <div class="text-slate-500 dark:text-slate-400 mt-0.5">Curated dataset of {{snapshot}}</div>
               </div>
               <i data-lucide="external-link" class="w-4 h-4 text-sky-500 shrink-0"></i>
             </a>
@@ -1205,10 +1205,10 @@
         <div class="flex items-center gap-2 font-extrabold text-base">
           <i data-lucide="zap" class="w-4 h-4 text-amber-400"></i>
           <span>CabinVolt</span>
-          <span class="font-mono text-xs font-normal text-slate-500">· Release 2026-11-01</span>
+          <span class="font-mono text-xs font-normal text-slate-500">· Release {{release}}</span>
         </div>
         <div class="font-mono text-xs text-slate-500 dark:text-slate-400">
-          Dataset snapshot 2026-10-30 · 18 models · 22 airlines · 45 sources
+          Dataset snapshot {{snapshot}} · {{models}} models · {{airlines}} airlines · {{sources}} sources
         </div>
       </div>
       <p class="text-xs text-slate-500 dark:text-slate-400 leading-relaxed max-w-4xl">
@@ -1231,6 +1231,8 @@
     const AIRLINES = REGISTRY.airlines;
 
     const NOTICES = [
+      { date: '2026-12-24', type: 'carrier', tag: 'Carrier Rule', title: 'Air Seoul: nothing over 100 Wh from 1 January 2027', body: 'Up to two power banks of at most 100 Wh each, in the cabin only. Until 31 December 2026 the airline drew the line at 160 Wh.', testModel: '', testAirline: 'RS', url: 'https://flyairseoul.com/CM/en/noticeContent.do?board_id=notice&seq=11388' },
+      { date: '2026-12-10', type: 'recall', tag: 'CPSC Recall', title: 'HALO Lipstick power banks recalled', body: 'Eight models, HAL-PBK-0060 to 0064 and 0085 to 0087, about 101,270 units. CPSC counts ten reports of overheating or fire. The company replaces them for free.', testModel: 'HAL-PBK-0060', url: 'https://www.cpsc.gov/Recalls/2027/Alliance-Sports-Group-Recalls-HALO-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-or-Burn-Hazards' },
       { date: '2026-10-29', type: 'recall', tag: 'CPSC Recall', title: 'HAIARA W5 PRO recall published', body: 'CPSC notice identifies affected units without a date code, sold by Mitrytech.', testModel: 'HAIARA W5 PRO', url: 'https://www.cpsc.gov/Recalls/2027/HAIARA-Power-Banks-Recalled-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards-Sold-on-Amazon-com-by-Mitrytech' },
       { date: '2026-10-14', type: 'carrier', tag: 'India Route', title: 'India flight restriction: MOBIKINS MK-PB-04', body: 'Carrier reporting cites DGCA AIC 14/2026 for this model on India routes. Primary regulatory applicability has not been independently verified here.', testModel: 'MK-PB-04', url: 'https://www.nepalairlines.com.np/notices/restriction-to-carry-mobikins-mk-pb-04-power-bank-in-india-sector' },
       { date: '2026-10-05', type: 'carrier', tag: 'Carrier Ban', title: 'Sky Angkor names recalled PANTONE PBP-100', body: 'Carrier warns that recalled power banks cannot travel in cabin or hold.', testModel: 'PBP-100', url: 'https://www.skyangkorair.com/en/airport/notice.php?act=view&encData=aWR4PTE2NSZzdGFydD0m' },
@@ -1287,7 +1289,7 @@
       labVolt: 3.7,
       compareLeg1: 'EK',
       compareLeg2: 'LH',
-      lastVerdictCopy: 'CabinVolt Check (Snapshot 2026-10-30): Waiting for input.'
+      lastVerdictCopy: 'CabinVolt Check (Snapshot {{snapshot}}): Waiting for input.'
     };
 
     let toastTimer = null;
@@ -1444,7 +1446,7 @@
       let vBadge = 'WAITING FOR INPUT';
       let vTitle = 'Type a model or pick an airline';
       let vCode = 'STANDBY';
-      let vSummary = 'Enter a power bank model number from its label, choose your operating airline, or add a watt-hour rating to evaluate against the 2026-10-30 dataset snapshot.';
+      let vSummary = 'Enter a power bank model number from its label, choose your operating airline, or add a watt-hour rating to evaluate against the {{snapshot}} dataset snapshot.';
 
       if (!hasAnyInput) {
         tone = 'neutral';
@@ -1467,6 +1469,8 @@
         vCode = wh > 160 ? '> 160 Wh' : `MAX ${carrierOver ? airline.ownMaxWh : 100} Wh`;
         vSummary = wh > 160
           ? 'Power banks above 160 Wh are prohibited in both cabin and checked passenger baggage, with or without airline approval.'
+          : carrierOver && !airline.confirmed
+          ? `Our record for ${airline.name} gives a limit of ${airline.ownMaxWh} Wh per power bank, but we could not check it on the airline's page. Leave the larger one at home or ask ${airline.name}.`
           : carrierOver
           ? `${airline.name} publishes a limit of ${airline.ownMaxExclusive ? 'less than ' : ''}${airline.ownMaxWh} Wh per power bank and has no approval route for larger ones.`
           : 'For flights from 1 January 2027, the IATA Dangerous Goods Regulations forbid passengers from carrying power banks over 100 Wh, in the cabin or in checked bags. Airline approval no longer changes this. Some national rules may still differ, so ask the airline if you think an exception applies.';
@@ -1475,7 +1479,9 @@
         vBadge = 'PRIORITY 02 · CARRIER COUNT LIMIT';
         vTitle = `${state.qty} banks exceeds ${airline ? airline.name : 'ICAO'} limit (${maxAllowed})`;
         vCode = `MAX ${maxAllowed}`;
-        vSummary = airline && airline.maxBanks === 1
+        vSummary = airline && airline.maxBanks === 1 && !airline.confirmed
+          ? `Our record for ${airline.name} says one power bank per passenger, but we could not check it on the airline's page. Take one, or ask ${airline.name}.`
+          : airline && airline.maxBanks === 1
           ? `${airline.name} publishes a stricter 1-bank limit per passenger (stricter than ICAO's 2-bank baseline). Reduce to 1 unit.`
           : `Under the ICAO 27 Mar 2026 rule, passengers are limited to a maximum of 2 power banks in cabin baggage.`;
       } else if (isRouteNotice) {
@@ -1484,6 +1490,12 @@
         vTitle = `${matched.name} — Verify route`;
         vCode = 'CHECK ROUTE';
         vSummary = `${matched.summary} Toggle "Flight touches India route" if traveling to/from India.`;
+      } else if (whApproval && airline && airline.over100) {
+        tone = 'warn';
+        vBadge = 'ASK THE AIRLINE';
+        vTitle = `${wh.toFixed(1)} Wh: ask ${airline.name} first`;
+        vCode = '100–160 Wh';
+        vSummary = airline.over100;
       } else if (whApproval) {
         tone = 'warn';
         vBadge = 'AIRLINE APPROVAL REQUIRED';
@@ -1496,6 +1508,12 @@
         vTitle = `"${state.model.trim().toUpperCase()}" not in ${TRACKED_MODELS.length}-model snapshot`;
         vCode = 'VERIFY';
         vSummary = 'An unmatched model is never treated as cleared. Verify against the manufacturer, CPSC/regulator portals, physical condition, and printed Wh label.';
+      } else if (airline && !airline.confirmed) {
+        tone = 'warn';
+        vBadge = 'AIRLINE LIMITS NOT CHECKED';
+        vTitle = `Ask ${airline.name}: we have not checked its limits`;
+        vCode = 'ASK AIRLINE';
+        vSummary = `${airline.note} ${airline.checked}.`;
       } else {
         tone = 'ok';
         vBadge = 'BASELINE CHECK PASSED · VERIFY LABEL';
@@ -1521,7 +1539,7 @@
       codePill.textContent = vCode;
       summary.textContent = vSummary;
 
-      state.lastVerdictCopy = `CabinVolt Flight Check (Snapshot 2026-10-30)\nStatus: ${vTitle} [${vCode}]\nModel: ${state.model.trim() || 'Not specified'} | Airline: ${airline ? `${airline.name} (${airline.code})` : 'ICAO Baseline'} | Qty: ${state.qty} | Wh: ${wh !== null ? wh.toFixed(1) + ' Wh' : 'Unverified'}\nNote: ${vSummary}\nhttps://cabinvolt.shop/`;
+      state.lastVerdictCopy = `CabinVolt Flight Check (Snapshot {{snapshot}})\nStatus: ${vTitle} [${vCode}]\nModel: ${state.model.trim() || 'Not specified'} | Airline: ${airline ? `${airline.name} (${airline.code})` : 'ICAO Baseline'} | Qty: ${state.qty} | Wh: ${wh !== null ? wh.toFixed(1) + ' Wh' : 'Unverified'}\nNote: ${vSummary}\nhttps://cabinvolt.shop/`;
 
       const recallStatus = isRecallHit
         ? `<span class="text-rose-500 font-bold">MATCH: ${matched.code} (${matched.date})</span>`
@@ -1540,7 +1558,7 @@
         : whProhibited
         ? `<span class="text-rose-500 font-bold">${wh.toFixed(1)} Wh — Over the limit</span>`
         : wh > 100
-        ? `<span class="text-amber-500 font-bold">${wh.toFixed(1)} Wh — Approval needed</span>`
+        ? `<span class="text-amber-500 font-bold">${wh.toFixed(1)} Wh — ${airline && airline.over100 ? 'Ask the airline' : 'Approval needed'}</span>`
         : `<span class="text-emerald-600 dark:text-emerald-400 font-semibold">${wh.toFixed(1)} Wh (${whInfo.source})</span>`;
 
       const onboardStatus = airline
@@ -1576,7 +1594,7 @@
         srcLink.href = matched.sourceUrl;
       } else if (airline) {
         srcBox.classList.remove('hidden');
-        srcText.textContent = `${airline.name} (${airline.code}) · 2026-10-30`;
+        srcText.textContent = `${airline.name} (${airline.code}) · ${airline.checked}`;
         srcLink.href = airline.sourceUrl;
       } else {
         srcBox.classList.add('hidden');
@@ -1588,7 +1606,8 @@
       const a2 = AIRLINES.find(a => a.code === state.compareLeg2) || AIRLINES[1];
       const combinedMax = Math.min(a1.maxBanks, a2.maxBanks);
       const anyProhibited = a1.onboardUse === 'Prohibited' || a2.onboardUse === 'Prohibited';
-      const stricterCarrier = a1.maxBanks < a2.maxBanks ? a1.name : a2.maxBanks < a1.maxBanks ? a2.name : 'Both carriers (ICAO baseline)';
+      const who = a => a.confirmed ? a.name : `${a.name} (limits not checked)`;
+      const stricterCarrier = a1.maxBanks < a2.maxBanks ? who(a1) : a2.maxBanks < a1.maxBanks ? who(a2) : 'Both carriers (ICAO baseline)';
 
       document.getElementById('compareResult').innerHTML = `
         <div class="p-3.5 rounded-2xl bg-slate-100/80 dark:bg-cockpit-900 border border-slate-200 dark:border-slate-800">
@@ -1659,7 +1678,7 @@
       grid.innerHTML = filtered.map(a => {
         const maxPill = a.maxBanks === 1
           ? `<span class="font-mono text-[11px] font-bold px-2 py-0.5 rounded-md bg-amber-500/15 text-amber-600 dark:text-amber-300 border border-amber-500/30">MAX 1 BANK</span>`
-          : `<span class="font-mono text-[11px] font-bold px-2 py-0.5 rounded-md bg-sky-500/10 text-sky-600 dark:text-sky-300 border border-sky-500/20">MAX 2 BANKS</span>`;
+          : `<span class="font-mono text-[11px] font-bold px-2 py-0.5 rounded-md bg-sky-500/10 text-sky-600 dark:text-sky-300 border border-sky-500/20">${a.ownLimit ? 'MAX 2 BANKS' : 'ICAO MAX 2'}</span>`;
 
         const usePill = a.onboardUse === 'Prohibited'
           ? `<span class="text-[11px] font-semibold text-rose-500">No onboard use</span>`
@@ -1677,6 +1696,7 @@
               </div>
               <h3 class="font-bold text-sm text-slate-900 dark:text-white leading-snug">${a.name}</h3>
               <p class="text-xs text-slate-600 dark:text-slate-400 mt-1.5 leading-relaxed">${a.note}</p>
+              <p class="text-[11px] mt-1.5 ${a.confirmed ? 'text-slate-500 dark:text-slate-400' : 'font-semibold text-amber-600 dark:text-amber-300'}">${a.checked}</p>
             </div>
             <div class="pt-2.5 border-t border-slate-200/70 dark:border-slate-800 flex items-center justify-between w-full">
               ${usePill}
@@ -1713,7 +1733,7 @@
         const actionBtn = n.testModel
           ? `<button type="button" data-test-model="${n.testModel}" class="notice-test-btn inline-flex items-center gap-1 text-xs font-bold text-sky-600 dark:text-sky-400 hover:underline">Test ${n.testModel} in Checker →</button>`
           : n.testAirline
-          ? `<button type="button" data-test-airline="${n.testAirline}" class="notice-airline-btn inline-flex items-center gap-1 text-xs font-bold text-sky-600 dark:text-sky-400 hover:underline">Check AEGEAN (${n.testAirline}) →</button>`
+          ? `<button type="button" data-test-airline="${n.testAirline}" class="notice-airline-btn inline-flex items-center gap-1 text-xs font-bold text-sky-600 dark:text-sky-400 hover:underline">Check ${(AIRLINES.find(a => a.code === n.testAirline) || { name: 'airline' }).name} (${n.testAirline}) →</button>`
           : '';
 
         return `
@@ -1756,7 +1776,7 @@
           document.getElementById('airlineSelect').value = code;
           evaluateChecker();
           document.getElementById('check').scrollIntoView({ behavior: 'smooth' });
-          showToast(`Loaded AEGEAN (${code}) into checker`);
+          showToast(`Loaded ${(AIRLINES.find(a => a.code === code) || { name: 'airline' }).name} (${code}) into checker`);
         });
       });
     }

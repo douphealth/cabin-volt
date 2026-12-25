@@ -15,6 +15,7 @@ import { spawnSync } from "node:child_process";
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 import { join, resolve } from "node:path";
 import { tmpdir } from "node:os";
+import { finishPage } from "./home-page-parts.mjs";
 
 const root = resolve(import.meta.dirname, "..");
 const src = join(root, "design", "home.html");
@@ -84,13 +85,10 @@ if (cfg.amazonTag) {
     /rel="/.test(attrs) ? m.replace(/rel="[^"]*"/, 'rel="sponsored nofollow noopener"') : `<a${attrs} rel="sponsored nofollow noopener">`);
 }
 
-// 4. Reserve icon space: Lucide swaps each <i data-lucide> for an <svg> after load. An empty inline <i>
-// has no size, so the header grew when icons appeared and pushed the page down (CLS 0.18-0.26).
-// Tailwind preflight renders the final svg as display:block, so the placeholder mirrors that box.
-if (html.includes("data-lucide")) {
-  html = html.replace("</head>", `<style>i[data-lucide]{display:block;flex-shrink:0}i[data-lucide]:not([class*="w-"]){width:24px;height:24px}</style>
-</head>`);
-}
+// 4. No outside server may hold back the page: write the icon shapes (design/icons.json) into it in place of
+// the Lucide script, and load Google Fonts beside the page. To use a new icon, add its shape from
+// https://unpkg.com/lucide@0.460.0/ to design/icons.json; the licence is in public/licenses/lucide.txt.
+html = finishPage(html, JSON.parse(readFileSync(join(root, "design", "icons.json"), "utf8")));
 
 mkdirSync(join(root, "src", "home"), { recursive: true });
 writeFileSync(join(root, "src", "home", "home.html"), html);

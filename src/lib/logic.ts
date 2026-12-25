@@ -43,6 +43,7 @@ export function evaluateLookup(input: any, registry: any, now: Date = new Date()
   const from = String(input.from || '').toUpperCase(), to = String(input.to || '').toUpperCase(), via = String(input.via || '').toUpperCase();
   const india = [from,to,via].includes('IN');
   const sourceKey = airline?.source;
+  const recallKey = airline?.recallSource ?? sourceKey;
   const countValue = input.quantity === undefined || input.quantity === '' ? 1 : Number(input.quantity);
   const quantity = Number.isInteger(countValue) && countValue >= 1 && countValue <= 10000 ? countValue : null;
   const modelKeys = model?.sources || [];
@@ -92,10 +93,10 @@ export function evaluateLookup(input: any, registry: any, now: Date = new Date()
   } else if (normalize(input.modelText)) add('caution','model-untracked',[],'recall');
   else add('caution','model-missing',[],'recall');
 
-  if (airline && model && (airline.bannedModels || []).includes(model.id)) add('danger','airline-model-ban',[sourceKey],'flight');
+  if (airline && model && (airline.bannedModels || []).includes(model.id)) add('danger','airline-model-ban',[recallKey],'flight');
   else if (airline?.banRecalled && model?.issue === 'recall') {
-    if (reasons.some(r => modelDanger.has(r.code))) add('danger','airline-recalled-ban',[sourceKey],'flight');
-    else add('caution','airline-recall-check',[sourceKey],'flight');
+    if (reasons.some(r => modelDanger.has(r.code))) add('danger','airline-recalled-ban',[recallKey],'flight');
+    else add('caution','airline-recall-check',[recallKey],'flight');
   }
 
   if (meaningful(input.whInput) && typedWh === null) add('caution','wh-invalid',[],'flight');
@@ -108,6 +109,7 @@ export function evaluateLookup(input: any, registry: any, now: Date = new Date()
     else if (airline?.maxWh != null) {
       const exceeds = airline.maxExclusive ? wh >= airline.maxWh : wh > airline.maxWh;
       if (exceeds && airline.large === 'approval' && wh <= 160 && wh > 100) add('caution','airline-approval-required',[sourceKey],'flight');
+      else if (exceeds && airline.large === 'ask' && wh > 100) add('caution','over100-airline-unknown',[sourceKey],'flight');
       else if (exceeds) add('danger','airline-wh-exceeded',[sourceKey],'flight');
       else if (wh > 100 && airline.large === 'approval') add('caution','airline-approval-required',[sourceKey],'flight');
       else add('info','wh-within-stated-limit',[sourceKey],'flight');
@@ -120,10 +122,14 @@ export function evaluateLookup(input: any, registry: any, now: Date = new Date()
     add('danger','quantity-exceeds',airline?.limit != null ? [sourceKey,'icao'] : ['icao'],'flight');
   else add('info','quantity-checked',airline?.limit != null ? [sourceKey] : ['icao'],'flight');
 
+  const checked = airline?.check?.state === 'checked';
   if (!airline) add('caution','airline-missing',['icao'],'flight');
+  else if (airline.check && !checked) add('caution','airline-not-checked',[sourceKey],'flight');
   else if (airline.coverage !== 'full') add('caution','airline-partial',[sourceKey],'flight');
 
-  const snapshot = new Date(`${registry.edition}T00:00:00Z`);
+  // An airline checked before the last release is as old as its own check, not as the release.
+  const day = checked && airline.check.on < registry.edition ? airline.check.on : registry.edition;
+  const snapshot = new Date(`${day}T00:00:00Z`);
   const age = Math.max(0,Math.floor((now.getTime() - snapshot.getTime()) / 86400000));
   if (!Number.isFinite(snapshot.getTime()) || age > 30) add('caution','snapshot-stale',[],'flight',{age});
   reasons.sort((a,b)=>priority[b.level]-priority[a.level]);

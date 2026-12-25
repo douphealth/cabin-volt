@@ -1,9 +1,9 @@
 {
-  "checkedAt": "2026-11-17",
+  "checkedAt": "2026-12-25",
   "records": [
     {
       "id": "iata_dgr68",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-25",
       "httpStatus": 200,
       "status": "reviewed",
       "note": "Checked against the text of the official IATA PDF (68th edition, significant changes, section 2.3.1.4): power banks over 100 Wh are forbidden for passengers and crew.",
@@ -12,7 +12,7 @@
     },
     {
       "id": "iata_dgr68_table",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-25",
       "httpStatus": 200,
       "status": "reviewed",
       "note": "Checked against the text of the official IATA PDF (68th edition, Table 2.3.C): the item is listed as forbidden, not as subject to operator approval.",
@@ -21,22 +21,31 @@
     },
     {
       "id": "icao",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-25",
       "httpStatus": 200,
       "status": "reviewed",
-      "note": "Second-pass retrieval succeeded; passage supports two-bank limit and in-flight recharge prohibition.",
+      "note": "Read again on 25 December 2026: unchanged.",
       "excerpt": "these devices will now be limited to two per passenger, and passengers will be prohibited from recharging them during flights",
       "applicability": "ICAO baseline for power banks; individual airlines may impose stricter limits."
     },
     {
       "id": "faa",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-25",
       "httpStatus": 200,
       "status": "reviewed",
-      "note": "Supporting passage inspected in this audit; not a guarantee of future policy or complete worldwide coverage.",
+      "note": "Read again on 25 December 2026: unchanged. The page says it was last updated on 11 August 2026.",
       "excerpt": "Spare (uninstalled) lithium ion and lithium metal batteries, including power banks and cell phone battery charging cases, must be carried in carry-on baggage only .",
       "applicability": "US FAA reference: cabin carriage, terminal protection, 100 Wh reference and larger-battery approval. Not evidence for an ICAO-wide two-bank limit.",
       "retrievalSha256": "900591d3bd50b9814dd8ebc2e51d42cca5f319fb1dbd9fa7099c7c02aa2e5e20"
+    },
+    {
+      "id": "easa",
+      "checkedAt": "2026-12-25",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 25 December 2026. Spare batteries and power banks belong in carry-on baggage and must be protected one by one.",
+      "excerpt": "spare batteries, including power banks, should not be recharged while on board the aircraft. Additionally, power banks should not be connected or providing power to a device while on board",
+      "applicability": "Advice of the EU aviation safety agency for passengers. The page gives no Wh limit for power banks."
     },
     {
       "id": "cpsc_anker_2025",
@@ -139,6 +148,15 @@
       "applicability": "W5 PRO sold by Mitrytech; date-code condition per notice."
     },
     {
+      "id": "cpsc_halo",
+      "checkedAt": "2026-12-25",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Recall 27131 of 10 December 2026, read in the CPSC recall data. Ten reports of overheating or igniting, four of them with fire, and one minor burn.",
+      "excerpt": "This recall involves the HALO Lipstick Power Banks. … The Halo logo is printed on the front of the power banks and the model on an attached label.",
+      "applicability": "All HALO Lipstick power banks: HAL-PBK-0060, 0061, 0062, 0063, 0064, 0085, 0086 and 0087. About 101,270 units."
+    },
+    {
       "id": "xiaomi_recall",
       "checkedAt": "2026-11-17",
       "httpStatus": 200,
@@ -192,7 +210,8 @@
       "status": "reviewed",
       "note": "Matches registry.",
       "excerpt": "Only 1 power bank per passenger up to 100 Whs. ... Power banks may not be used to charge any personal devices onboard. Charging a power bank using the aircraft's power supply is not permitted.",
-      "applicability": "All Aegean flights (all routes operated by this carrier, per retrieved page)."
+      "applicability": "All Aegean flights (all routes operated by this carrier, per retrieved page).",
+      "notReadAgain": "refuses-automatic-reading"
     },
     {
       "id": "ryanair",
@@ -201,7 +220,8 @@
       "status": "reviewed",
       "note": "Matches registry restricted-use rule.",
       "excerpt": "Power banks are limited to a maximum of 2 per passenger ... Power banks must not be recharged at any time while onboard ... may be used to charge personal electronic devices, except during taxi, take-off, and landing",
-      "applicability": "All Ryanair flights; 100 Wh maximum, no overhead lockers."
+      "applicability": "All Ryanair flights; 100 Wh maximum, no overhead lockers.",
+      "notReadAgain": "refuses-automatic-reading"
     },
     {
       "id": "emirates",
@@ -212,7 +232,8 @@
       "excerpt": "Emirates customers may carry one power bank that is under 100 Watt Hours.",
       "applicability": "Emirates: one bank, strictly under 100 Wh, visible rating, no onboard use or recharge; no overhead storage.",
       "effectiveFrom": "2025-10-01",
-      "retrievalSha256": "7e710a5db550a4fc36323fbfb204f22687304140fbfa18711253d68f0017d7f2"
+      "retrievalSha256": "7e710a5db550a4fc36323fbfb204f22687304140fbfa18711253d68f0017d7f2",
+      "notReadAgain": "refuses-automatic-reading"
     },
     {
       "id": "qatar",
@@ -221,7 +242,8 @@
       "status": "reviewed",
       "note": "Matches; device charging from the bank remains unconfirmed.",
       "excerpt": "Maximum of two power banks permitted per passenger. Power bank capacity ≤100 Watt-hours. ... In-flight charging of power banks is prohibited.",
-      "applicability": "Qatar Airways flights."
+      "applicability": "Qatar Airways flights.",
+      "notReadAgain": "refuses-automatic-reading"
     },
     {
       "id": "ba",
@@ -231,24 +253,25 @@
       "note": "Matches registry.",
       "retrievalSha256": "302ab10f62bfead3c080c86a15134c24363a5af5eb0f74f41fec901533c261c2",
       "excerpt": "Up to 2 power banks per person. Power banks must display capacity rating information. Aircraft seat power supplies are to be used exclusively for charging personal electronic devices (PEDs), not power banks.",
-      "applicability": "British Airways flights."
+      "applicability": "British Airways flights.",
+      "notReadAgain": "refuses-automatic-reading"
     },
     {
       "id": "easyjet",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-25",
       "httpStatus": 200,
       "status": "reviewed",
-      "note": "Limits match. easyJet states approval is automatic up to 160 Wh; the checker still flags over-100 Wh for confirmation as a precaution.",
+      "note": "Read again on 25 December 2026: unchanged. easyJet states approval is automatic up to 160 Wh; the checker still asks you to confirm anything over 100 Wh. From 1 January 2027 the IATA rules allow at most 100 Wh.",
       "retrievalSha256": "2275b5c5dd3f0653a6ab33279783d9b2f6264f59e896b394eccb842363f060b2",
       "excerpt": "Power banks are accepted ... not exceeding 160Wh ... prohibited from use ... Maximum of two power banks permitted per customer. ... easyJet gives automatic ‘operator approval’ for lithium ion batteries up to 160Wh",
       "applicability": "easyJet flights (all routes operated by this carrier, per retrieved page)."
     },
     {
       "id": "scoot",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-25",
       "httpStatus": 200,
       "status": "reviewed",
-      "note": "Matches registry.",
+      "note": "Read again on 25 December 2026: unchanged. From 1 January 2027 the IATA rules allow at most 100 Wh.",
       "excerpt": "maximum of two power banks per passenger ... must not be used or charged onboard ... between 100Wh and 160Wh require prior airline approval.",
       "applicability": "Scoot flights from 15 April 2026.",
       "effectiveFrom": "2026-04-15"
@@ -260,36 +283,55 @@
       "status": "needs-review",
       "note": "Passage confirms 160 Wh per device and no use/charging; two-bank count and approval threshold not found in retrieved text.",
       "excerpt": "Each device must not exceed 160 Wh. ... Must not be used, charged, or recharged during the flight.",
-      "applicability": "IndiGo flights."
+      "applicability": "IndiGo flights.",
+      "notReadAgain": "refuses-automatic-reading"
     },
     {
       "id": "vietnam",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-25",
       "httpStatus": 200,
       "status": "reviewed",
-      "note": "Matches recalled-bank prohibition.",
+      "note": "Read again on 25 December 2026: unchanged. The notice gives no count and no Wh limit.",
       "retrievalSha256": "9db7a373264cbe90dbf2e0099e69b66f1978786335ef1532c71dc5cc27043d8d",
       "excerpt": "power banks recalled due to fire risks are prohibited on Vietnam Airlines flights. ... Affected models include PANTONE PBP-100.",
       "applicability": "Vietnam Airlines flights; capacity/count policy not covered."
     },
     {
       "id": "airseoul",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-25",
       "httpStatus": 200,
       "status": "reviewed",
-      "note": "Matches recalled-bank prohibition.",
+      "note": "Read again on 25 December 2026: unchanged. The limits are in the newer notice of 24 December 2026.",
       "excerpt": "the carriage of all recalled power banks (both in carry-on and checked baggage) is strictly prohibited",
       "applicability": "Air Seoul flights; general limits not covered."
     },
     {
-      "id": "skyangkor",
-      "checkedAt": "2026-11-17",
+      "id": "airseoul_100wh",
+      "checkedAt": "2026-12-25",
       "httpStatus": 200,
       "status": "reviewed",
-      "note": "Supporting passage inspected in this audit; not a guarantee of future policy or complete worldwide coverage.",
+      "note": "New notice of 24 December 2026. It does not say how Air Seoul treats 100–160 Wh before 1 January 2027.",
+      "excerpt": "(Previous) Over 160Wh → (Updated) Over 100Wh … Battery Transport Regulations Effective January 1, 2027 (Per Person)",
+      "applicability": "Air Seoul passengers boarding on or after 1 January 2027: up to 100 Wh, at most two, carry-on only."
+    },
+    {
+      "id": "skyangkor",
+      "checkedAt": "2026-12-25",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read again on 25 December 2026: unchanged. The limits are in the separate notice on carry-on rules.",
       "excerpt": "Representative Model Name: PANTONE PBP-100",
       "applicability": "Carrier recalled-bank prohibition; does not independently verify Korean regulator manufacture-date scope.",
       "retrievalSha256": "fd489bc6ed34cbe2bbbc210ac1fda213361cce742ff91104477cb22ba8a6b4ed"
+    },
+    {
+      "id": "skyangkor_rules",
+      "checkedAt": "2026-12-25",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 25 December 2026 from the picture in the notice of 23 April 2026.",
+      "excerpt": "Max 2 units per person. Please contact your airline for units exceeding 27,000mAh (100Wh). … In-flight charging, usage, and storage in overhead bins are prohibited.",
+      "applicability": "Sky Angkor passengers; the notice is a picture with the rules of the Korean transport ministry."
     },
     {
       "id": "uk_belkin",
@@ -310,10 +352,10 @@
     },
     {
       "id": "uk_caa",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-25",
       "httpStatus": 200,
       "status": "reviewed",
-      "note": "Supporting passage inspected in this audit; not a guarantee of future policy or complete worldwide coverage.",
+      "note": "Read again on 25 December 2026: unchanged.",
       "excerpt": "Must not be recharged on board the aircraft Should not be used to charge other portable electronic devices on board the aircraft Maximum of two power banks per person",
       "applicability": "UK CAA explanation of ICAO passenger/crew provisions; use discouraged differs from recharging prohibited.",
       "effectiveFrom": "2026-03-27",
@@ -326,7 +368,8 @@
       "status": "reviewed",
       "note": "CORRECTED: power banks limited to 100 Wh; the earlier 100–160 Wh approval path applies to devices, not power banks.",
       "excerpt": "Power restriction: max. 100 Wh or 2 g LC per power bank. Item restriction: max. 2 power banks per passenger. Charging and using power banks is prohibited.",
-      "applicability": "Lufthansa flights (all routes operated by this carrier, per retrieved page)."
+      "applicability": "Lufthansa flights (all routes operated by this carrier, per retrieved page).",
+      "notReadAgain": "refuses-automatic-reading"
     },
     {
       "id": "klm26",
@@ -335,7 +378,8 @@
       "status": "reviewed",
       "note": "Matches registry.",
       "excerpt": "Power banks count as spare batteries, and you can bring up to 2. ... between 100 Wh and 160 Wh? You'll need to ask for permission first. ... using or charging it on board is also not allowed.",
-      "applicability": "KLM flights (all routes operated by this carrier, per retrieved page)."
+      "applicability": "KLM flights (all routes operated by this carrier, per retrieved page).",
+      "notReadAgain": "refuses-automatic-reading"
     },
     {
       "id": "sia26",
@@ -345,24 +389,25 @@
       "note": "Supporting passage inspected in this audit; not a guarantee of future policy or complete worldwide coverage.",
       "excerpt": "Each passenger may carry a maximum of two power banks* on board on all SIA flights.",
       "applicability": "Singapore Airlines: two banks; up to 100 Wh without approval, through 160 Wh with approval, no onboard use or recharge.",
-      "retrievalSha256": "eadcad13ae13ef5817b0ea70b347c461920af47ebf566897e92fa2429c2004ea"
+      "retrievalSha256": "eadcad13ae13ef5817b0ea70b347c461920af47ebf566897e92fa2429c2004ea",
+      "notReadAgain": "refuses-automatic-reading"
     },
     {
       "id": "qantas26",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-25",
       "httpStatus": 200,
       "status": "reviewed",
-      "note": "Limits match; over-100 Wh approval still unconfirmed.",
+      "note": "Changed since 17 November 2026: the limit on the page is now 100 Wh, not 160 Wh. The two passages disagree on when the ban on larger ones starts, so for flights before 1 January 2027 the safe answer is to ask Qantas.",
       "retrievalSha256": "303eb9ee2459bbf0bf1acb7306abeedc00842f99b932b657b0a45766ff20a847",
-      "excerpt": "You can carry up to two power banks per person, each not exceeding 160Wh. Power banks cannot be used or charged during the flight",
-      "applicability": "Qantas flights; also bans MK-PB-04 to/from/within India."
+      "excerpt": "Top of the page: From 1 January 2027, power banks and portable charging devices over 100Wh are prohibited. … Section further down: No more than two power banks per passenger, each not exceeding 100Wh. Power banks exceeding 100Wh are not permitted.",
+      "applicability": "Qantas flights; also bans the MOBIKINS MK-PB-04 to, from and within India."
     },
     {
       "id": "etihad26",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-25",
       "httpStatus": 200,
       "status": "reviewed",
-      "note": "Matches registry.",
+      "note": "Read again on 25 December 2026: limits unchanged. The page also names power banks it refuses on flights to or from India and from South Korea.",
       "excerpt": "Only one power bank is allowed per passenger. The watt-hour (Wh) rating must be 100 Wh or less ... Use of power banks on board is strictly prohibited.",
       "applicability": "Etihad flights (all routes operated by this carrier, per retrieved page)."
     },
@@ -371,7 +416,8 @@
       "checkedAt": "2026-11-17",
       "httpStatus": 403,
       "status": "unavailable",
-      "note": "Second attempt blocked (403). Inherited record retained; verify directly."
+      "note": "Second attempt blocked (403). Inherited record retained; verify directly.",
+      "notReadAgain": "refuses-automatic-reading"
     },
     {
       "id": "korean26",
@@ -380,21 +426,24 @@
       "status": "reviewed",
       "note": "Matches registry.",
       "excerpt": "2 per person (Over 100 Wh and up to 160 Wh requires airline approval) ... The use and charging of power banks on board are strictly prohibited.",
-      "applicability": "Korean Air flights (all routes operated by this carrier, per retrieved page)."
+      "applicability": "Korean Air flights (all routes operated by this carrier, per retrieved page).",
+      "notReadAgain": "refuses-automatic-reading"
     },
     {
       "id": "airfrance26",
       "checkedAt": "2026-11-17",
       "httpStatus": null,
       "status": "unavailable",
-      "note": "Second attempt failed (DNS). Inherited record retained; verify directly."
+      "note": "Second attempt failed (DNS). Inherited record retained; verify directly.",
+      "notReadAgain": "refuses-automatic-reading"
     },
     {
       "id": "vueling26",
       "checkedAt": "2026-11-17",
       "httpStatus": 200,
       "status": "needs-review",
-      "note": "Retrieved page links a power-bank article but the limits were not in the retrieved text."
+      "note": "Retrieved page links a power-bank article but the limits were not in the retrieved text.",
+      "notReadAgain": "refuses-automatic-reading"
     },
     {
       "id": "delta26",
@@ -402,21 +451,22 @@
       "httpStatus": 200,
       "status": "needs-review",
       "note": "Retrieved page lacked a clear power-bank passage in extracted text; record remains unconfirmed.",
-      "retrievalSha256": "3e86fb8d85502bd9b192eca97ac3267501eef31abc6d5f511c9cd7f45919edb1"
+      "retrievalSha256": "3e86fb8d85502bd9b192eca97ac3267501eef31abc6d5f511c9cd7f45919edb1",
+      "notReadAgain": "refuses-automatic-reading"
     },
     {
       "id": "turkish26",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-25",
       "httpStatus": 200,
       "status": "needs-review",
-      "note": "Retrieved page covers PEDs and spare batteries generally; no clear power-bank count/limit passage. Record remains unconfirmed."
+      "note": "Tried again on 25 December 2026: the page answered, but its text only appears in a full browser, so no power bank passage could be read. The record stays unconfirmed."
     },
     {
       "id": "cpsc_api",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2026-12-25",
       "httpStatus": 200,
       "status": "reviewed",
-      "note": "Reference page; supports no rule.",
+      "note": "Read on 25 December 2026. Of all recalls CPSC published since 28 October 2026, one new notice is about power banks: HALO Lipstick.",
       "excerpt": "CPSC provides accessibility to recalls via a recall database.",
       "applicability": "Reference only; CabinVolt does not query it live."
     },
@@ -431,5 +481,6 @@
       "applicability": "Reference search portal only; supports no rule."
     }
   ],
-  "secondPass": "2026-11-17"
+  "secondPass": "2026-11-17",
+  "thirdPass": "2026-12-25"
 }

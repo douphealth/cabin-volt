@@ -1,5 +1,6 @@
 import { REG, scopeLabel, yesNo, type Airline, type Model } from "@/lib/registry";
 import { banActiveToday } from "@/lib/rule-dates";
+import { longDate } from "@/lib/evidence";
 import type { QA } from "@/components/Faq";
 
 /** Long-form page copy derived only from registry fields — no invented facts. */
@@ -9,21 +10,25 @@ export const CAPACITIES = [5000, 10000, 20000, 26800, 30000, 40000];
 export const mahToWh = (mah: number) => Math.round((mah * NOMINAL_V) / 100) / 10;
 
 const banks = (n: number) => (n === 1 ? "one power bank" : `${n} power banks`);
-export const verified = (a: Airline) => a.maxWh != null && a.limit != null;
+const recorded = (a: Airline) => a.maxWh != null && a.limit != null;
+/** Only limits that were read on the airline's own page count as verified, see src/lib/evidence.ts. */
+export const verified = (a: Airline) => recorded(a) && a.check.state === "checked";
 
 export const effectiveMaxWh = (a: Airline) => (a.maxWh != null && banActiveToday() ? Math.min(a.maxWh, 100) : a.maxWh);
 export const largeLabel = (a: Airline) => (a.large === "no" ? yesNo("no") : banActiveToday() ? "Above IATA limit" : a.large === "approval" ? "Approval, until 31 Dec 2026" : yesNo(a.large));
 
 export function whVerdict(a: Airline, wh: number): "Allowed" | "Approval, until 31 Dec 2026" | "Above IATA limit" | "Not allowed" | "Check airline" {
-  if (wh > 100 && banActiveToday() && a.large !== "no") return "Above IATA limit";
+  if (wh > 100 && banActiveToday() && (a.large !== "no" || !verified(a))) return "Above IATA limit";
   if (!verified(a)) return "Check airline";
   const max = a.maxWh as number;
   if (wh <= 100 && (a.maxExclusive ? wh < max : wh <= max)) return "Allowed";
   if (wh > 100 && wh <= 160 && a.large === "approval") return "Approval, until 31 Dec 2026";
+  if (wh > 100 && wh <= 160 && a.large === "ask") return "Check airline";
   return "Not allowed";
 }
 
 function useText(a: Airline) {
+  if (a.check.state === "not-checked" && a.use !== "unconfirmed") return `We could not check whether ${a.short} allows charging devices from a power bank in flight, so do not plan on it.`;
   switch (a.use) {
     case "no": return `You cannot charge a phone or other device from a power bank during a ${a.short} flight.`;
     case "yes": return `${a.short} allows using a power bank to charge devices in flight.`;
@@ -32,6 +37,7 @@ function useText(a: Airline) {
   }
 }
 function rechargeText(a: Airline) {
+  if (a.check.state === "not-checked") return `The ICAO rule for all airlines says you may not recharge the power bank itself in flight.`;
   if (a.recharge === "no") return `Recharging the power bank itself from a seat outlet or USB port is not allowed.`;
   if (a.recharge === "yes") return `Recharging the power bank from the seat supply is allowed.`;
   return `Whether you may recharge the power bank from the seat supply is not confirmed in our records.`;
@@ -39,10 +45,14 @@ function rechargeText(a: Airline) {
 function largeText(a: Airline) {
   if (a.large === "approval") return `Power banks rated between 100 and 160 Wh need ${a.short}'s approval for flights until 31 December 2026. From 1 January 2027 the IATA rules forbid power banks above 100 Wh, so do not plan to take one.`;
   if (a.large === "no") return `Power banks above 100 Wh are not accepted.`;
+  if (a.large === "ask") return a.conflict ? a.conflict.text : `For a power bank above 100 Wh on a flight before 1 January 2027, ask ${a.short}. From that date the IATA rules forbid them.`;
   return "";
 }
 
 export function airlineAnswer(a: Airline): string {
+  if (!verified(a) && recorded(a)) {
+    return `Not confirmed. Our record for ${a.name} says ${banks(a.limit as number)} per passenger in cabin baggage, each ${a.maxExclusive ? "under" : "up to"} ${effectiveMaxWh(a)} Wh, but we could not check all of this on the airline's page (last try ${longDate(a.check.on)}). Ask ${a.short} before you fly. From 1 January 2027 the IATA rules forbid power banks above 100 Wh. Power banks are never allowed in checked baggage under ICAO dangerous-goods rules.`;
+  }
   if (!verified(a)) {
     return `We have not verified ${a.name}'s numeric power-bank limits yet${a.banRecalled ? `, but its policy refuses recalled power banks` : ""}. Check the official ${a.short} source linked on this page before you fly. From 1 January 2027 the IATA rules forbid power banks above 100 Wh. Power banks are never allowed in checked baggage under ICAO dangerous-goods rules.`;
   }

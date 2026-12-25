@@ -3,7 +3,7 @@ import { PageHead } from "@/components/Shell";
 import { Faq, type QA } from "@/components/Faq";
 import { AmazonPicks } from "@/components/AmazonPicks";
 import { POWER_BANK_PICKS } from "@/lib/picks";
-import { FAA_URL, IATA_URL, TSA_URL, TABLE_MAH, verdict, whFrom } from "@/lib/flying-rules";
+import { EASA_URL, FAA_URL, IATA_URL, TSA_URL, TABLE_MAH, verdict, whFrom } from "@/lib/flying-rules";
 
 const TITLE = "Can you bring a portable charger on a plane?";
 const DESC = "Yes, in your carry-on only. 100 Wh is the maximum from 1 January 2027; until then 101–160 Wh needs airline approval. Never in checked bags.";
@@ -13,7 +13,7 @@ const FAQ: QA[] = [
   { q: "What size power bank can I take on a plane?", a: "FAA guidance limits lithium-ion batteries to 100 watt-hours each without airline approval. For flights until 31 December 2026, a power bank of 101–160 Wh can travel with airline approval. From 1 January 2027 the IATA rules forbid power banks over 100 Wh." },
   { q: "Is a 20,000 mAh power bank allowed on a plane?", a: `Usually yes. At a typical 3.7 V cell voltage, 20,000 mAh is about ${whFrom(20000)} Wh, under the 100 Wh limit. Check the Wh rating printed on your unit, and your airline's own rules.` },
   { q: "Can I put a power bank in checked luggage?", a: "No. Spare lithium batteries, including power banks and phone chargers, are prohibited in checked bags. If a gate agent checks your carry-on, take the power bank out first." },
-  { q: "Can I use a power bank during the flight?", a: "That depends on the airline. Several airlines now restrict charging from power banks on board, or require them to stay visible. Check your airline's page before you fly." },
+  { q: "Can I use a power bank during the flight?", a: "That depends on the airline. Several airlines now restrict charging from power banks on board, or require them to stay visible. EASA, the aviation safety agency of the EU, says passengers should not recharge a power bank on board and should not use one to power a device. Check your airline's page before you fly." },
 ];
 
 export const Route = createFileRoute("/portable-charger-on-plane")({
@@ -50,7 +50,7 @@ function Page() {
             <li><strong className="text-foreground">Protect the terminals.</strong> Keep each power bank in its own pouch or case so the contacts cannot short against keys or coins.</li>
             <li><strong className="text-foreground">Airlines can be stricter.</strong> Some limit how many power banks you carry or ban charging from them during the flight.</li>
           </ul>
-          <p className="mt-4 text-sm text-muted-foreground">Sources: <a className="text-primary hover:underline" href={TSA_URL} target="_blank" rel="noopener noreferrer">TSA: Power Banks</a> · <a className="text-primary hover:underline" href={FAA_URL} target="_blank" rel="noopener noreferrer">FAA PackSafe: Lithium Batteries</a> · <a className="text-primary hover:underline" href={IATA_URL} target="_blank" rel="noopener noreferrer">IATA: changes for 2027</a>. The final decision rests with security staff and your airline.</p>
+          <p className="mt-4 text-sm text-muted-foreground">Sources: <a className="text-primary hover:underline" href={TSA_URL} target="_blank" rel="noopener noreferrer">TSA: Power Banks</a> · <a className="text-primary hover:underline" href={FAA_URL} target="_blank" rel="noopener noreferrer">FAA PackSafe: Lithium Batteries</a> · <a className="text-primary hover:underline" href={IATA_URL} target="_blank" rel="noopener noreferrer">IATA: changes for 2027</a> · <a className="text-primary hover:underline" href={EASA_URL} target="_blank" rel="noopener noreferrer">EASA: Dangerous goods</a>. The final decision rests with security staff and your airline.</p>
         </div>
         <div>
           <h2 className="font-display text-2xl font-semibold">Common sizes at a glance</h2>

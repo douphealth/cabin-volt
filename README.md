@@ -27,4 +27,4 @@ bunx vitest run
 CabinVolt is a dated reference, not a flight clearance. The operating airline and crew have the final word.
 
 ## Evidence audit
-The source audit distinguishes reviewed passages, retrieved documents awaiting applicability review, and unavailable retrievals. Inherited review dates are preserved, not promoted into new verification dates. See `docs/evidence-audit.md` and the Sources page. The primary DGCA circular, several blocked notices, accountable editor and correction contact remain unresolved; this is not a completed launch certification.
+The source audit distinguishes reviewed passages, retrieved documents awaiting applicability review, and unavailable retrievals. Every airline page shows the day its limits were last read, or says that they are not checked (`src/lib/evidence.ts`). Inherited review dates are preserved, not promoted into new verification dates. See `docs/evidence-audit.md` and the Sources page. The primary DGCA circular, several blocked notices, accountable editor and correction contact remain unresolved; this is not a completed launch certification.
