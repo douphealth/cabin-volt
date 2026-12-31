@@ -49,7 +49,7 @@ export function evaluateLookup(input: any, registry: any, now: Date = new Date()
   const modelKeys = model?.sources || [];
   if (model) {
     if (model.issue === 'regulator-ban') {
-      if (india) add('danger','india-ban',modelKeys,'flight');
+      if (india || airline?.indiaCarrier) add('danger','india-ban',modelKeys,'flight');
       else add('caution','india-ban-other-route',modelKeys,'flight');
     } else if (model.issue === 'recall') {
       switch (model.scope) {
@@ -65,6 +65,13 @@ export function evaluateLookup(input: any, registry: any, now: Date = new Date()
           else add('caution','serial-needed',modelKeys,'recall');
           // A distinct UK/model-level advisory must not be silently cleared by a non-US serial.
           if (model.regionAdvisory) add('caution','region-advisory',[model.regionAdvisory],'recall');
+          break;
+        }
+        // A list or a rule from the notice, for example "ends in a digit or D" (registry field unitRule).
+        case 'serial-pattern': {
+          if (!serial) add('caution','serial-needed',modelKeys,'recall');
+          else if (new RegExp(model.serialPattern).test(serial)) add('danger','serial-affected',modelKeys,'recall');
+          else add('info','serial-not-listed',modelKeys,'recall');
           break;
         }
         case 'manufacture-range': {

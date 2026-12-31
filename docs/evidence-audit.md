@@ -30,6 +30,14 @@ Read again: ICAO, FAA PackSafe, UK CAA, both IATA extracts for 2027, easyJet, Sc
 - **Not read again:** AEGEAN, Ryanair, Emirates, Qatar Airways, British Airways, Lufthansa, KLM, Singapore Airlines, Korean Air, IndiGo, Wizz Air, Air France, Vueling and Delta refuse automatic reading. Their check date stays 17 November 2026 (`notReadAgain` in `src/data/evidence-audit.json`). The Turkish Airlines page answered without readable text.
 - CPSC recall data: of all recalls published since 28 October 2026, HALO Lipstick is the only new one for power banks. Other countries were not searched.
 
+## Fourth pass — 31 December 2026
+
+- Recalls: every power bank recall since 2022 in the public recall data of the US CPSC (saferproducts.gov REST API) was compared with the registry. 21 missing models were added, and `e33a` now names both sellers (Casely and Flaunt). Not added: other countries' recalls (Health Canada, ACCC, EU Safety Gate) and older giveaway items without a model number.
+- Airlines: 20 carriers were added and Delta and Air France were read again. A record is `reviewed` only when the quoted passage was found word for word in the text of the airline's own page. Pages that refuse automatic reading (among them ANA, JAL, United, Southwest, Turkish, Air Canada) were not added.
+- 100 Wh: texts no longer offer airline approval for 100–160 Wh, because the IATA rules forbid larger power banks from 1 January 2027. Where an airline page still described approval on the day it was read, its record says so.
+- National rules: China, South Korea, Japan, Hong Kong, the UK CAA and the TSA were added as sources for `/countries`.
+- Titles and descriptions carry no year, so they stay true without a yearly edit.
+
 ## Inventory (first pass)
 
 | Source | Retrieval | Audit status |

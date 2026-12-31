@@ -10,18 +10,19 @@ const nav = [
   { to: "/models", label: "Recalls" },
   { to: "/calculator", label: "Wh Calculator" },
   { to: "/portable-charger-on-plane", label: "Flying Rules" },
+  { to: "/countries", label: "Countries" },
   { to: "/100wh-power-banks", label: "100 Wh Picks" },
   { to: "/methodology", label: "Method" },
   { to: "/sources", label: "Sources" },
 ] as const;
 
-const pill = "px-3 py-2 rounded-lg text-slate-300 hover:bg-slate-800/70 hover:text-white transition-colors";
+const pill = "flex items-center px-3 py-2 max-xl:min-h-11 rounded-lg text-slate-300 hover:bg-slate-800/70 hover:text-white transition-colors";
 const pillOn = { className: "bg-slate-800/80 text-white" };
 
 /** Logo lock-up copied from the homepage design: gradient-ringed bolt, wordmark, AVIATION tag. */
 function Brand() {
   return (
-    <a href="/" className="group flex shrink-0 items-center gap-2.5">
+    <a href="/" className="group flex min-h-11 shrink-0 items-center gap-2.5">
       <span className="size-9 rounded-xl bg-gradient-to-br from-sky-400 via-sky-500 to-amber-400 p-[1.5px] shadow-lg shadow-sky-500/20">
         <span className="flex size-full items-center justify-center rounded-[10px] bg-background">
           <Zap className="size-5 text-amber-400 transition-transform group-hover:scale-110" aria-hidden="true" />
@@ -52,7 +53,7 @@ export function Shell({ children }: { children: ReactNode }) {
           <div className="flex items-center gap-2">
             <a href="/#check" className="btn-sky hidden px-4 py-2 text-xs sm:inline-flex"><ShieldCheck className="size-4" aria-hidden="true" />Instant Check</a>
             <button type="button" onClick={() => setOpen((o) => !o)} aria-expanded={open} aria-controls="site-menu" aria-label="Toggle menu"
-              className="rounded-xl border border-slate-700/80 bg-slate-900/70 p-2 xl:hidden">
+              className="flex size-11 items-center justify-center rounded-xl border border-slate-700/80 bg-slate-900/70 xl:hidden">
               {open ? <X className="size-5" aria-hidden="true" /> : <Menu className="size-5" aria-hidden="true" />}
             </button>
           </div>
@@ -77,9 +78,10 @@ export function Shell({ children }: { children: ReactNode }) {
             </div>
           </div>
           <p className="max-w-4xl text-xs leading-relaxed text-slate-400">{REG.coverageNote} CabinVolt is a dated reference check, never a flight clearance. The operating airline and crew have the final word.</p>
-          <nav aria-label="Footer" className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-slate-300">
+          <nav aria-label="Footer" className="flex flex-wrap gap-x-5 gap-y-2 text-sm text-slate-300 pointer-coarse:gap-y-0 pointer-coarse:[&_a]:py-3">
             <a href="/" className="hover:text-primary">Home</a>
             {nav.map((n) => <Link key={n.to} to={n.to} className="hover:text-primary">{n.label}</Link>)}
+            <Link to="/power-bank-rules-2027" className="hover:text-primary">Rules 2027</Link>
             <Link to="/privacy" className="hover:text-primary">Privacy</Link>
           </nav>
         </div>

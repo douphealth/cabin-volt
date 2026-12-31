@@ -1,5 +1,4 @@
 import { REG, scopeLabel, yesNo, type Airline, type Model } from "@/lib/registry";
-import { banActiveToday } from "@/lib/rule-dates";
 import { longDate } from "@/lib/evidence";
 import type { QA } from "@/components/Faq";
 
@@ -14,24 +13,23 @@ const recorded = (a: Airline) => a.maxWh != null && a.limit != null;
 /** Only limits that were read on the airline's own page count as verified, see src/lib/evidence.ts. */
 export const verified = (a: Airline) => recorded(a) && a.check.state === "checked";
 
-export const effectiveMaxWh = (a: Airline) => (a.maxWh != null && banActiveToday() ? Math.min(a.maxWh, 100) : a.maxWh);
-export const largeLabel = (a: Airline) => (a.large === "no" ? yesNo("no") : banActiveToday() ? "Above IATA limit" : a.large === "approval" ? "Approval, until 31 Dec 2026" : yesNo(a.large));
+/** From 1 January 2027 the IATA rules forbid more than 100 Wh, whatever an older airline page says. */
+export const effectiveMaxWh = (a: Airline) => (a.maxWh != null ? Math.min(a.maxWh, 100) : a.maxWh);
+export const largeLabel = (a: Airline) => (a.large === "no" ? yesNo("no") : "Above IATA limit");
+const each = (a: Airline) => `${a.maxExclusive ? "under" : "up to"} ${effectiveMaxWh(a)} Wh`;
 
-export function whVerdict(a: Airline, wh: number): "Allowed" | "Approval, until 31 Dec 2026" | "Above IATA limit" | "Not allowed" | "Check airline" {
-  if (wh > 100 && banActiveToday() && (a.large !== "no" || !verified(a))) return "Above IATA limit";
+export function whVerdict(a: Airline, wh: number): "Allowed" | "Above IATA limit" | "Not allowed" | "Check airline" {
+  if (wh > 100 && (a.large !== "no" || !verified(a))) return "Above IATA limit";
   if (!verified(a)) return "Check airline";
   const max = a.maxWh as number;
-  if (wh <= 100 && (a.maxExclusive ? wh < max : wh <= max)) return "Allowed";
-  if (wh > 100 && wh <= 160 && a.large === "approval") return "Approval, until 31 Dec 2026";
-  if (wh > 100 && wh <= 160 && a.large === "ask") return "Check airline";
-  return "Not allowed";
+  return wh <= 100 && (a.maxExclusive ? wh < max : wh <= max) ? "Allowed" : "Not allowed";
 }
 
 function useText(a: Airline) {
   if (a.check.state === "not-checked" && a.use !== "unconfirmed") return `We could not check whether ${a.short} allows charging devices from a power bank in flight, so do not plan on it.`;
   switch (a.use) {
     case "no": return `You cannot charge a phone or other device from a power bank during a ${a.short} flight.`;
-    case "yes": return `${a.short} allows using a power bank to charge devices in flight.`;
+    case "yes": return `${a.short} lets you charge a device from a power bank in flight if the power bank stays within reach and visible.`;
     case "restricted": case "limited": return `${a.short} only allows in-flight use under restrictions set out in its policy, so read the conditions before relying on it.`;
     default: return `Our records do not confirm whether ${a.short} allows charging devices from a power bank in flight, so ask the crew before using one.`;
   }
@@ -43,21 +41,34 @@ function rechargeText(a: Airline) {
   return `Whether you may recharge the power bank from the seat supply is not confirmed in our records.`;
 }
 function largeText(a: Airline) {
-  if (a.large === "approval") return `Power banks rated between 100 and 160 Wh need ${a.short}'s approval for flights until 31 December 2026. From 1 January 2027 the IATA rules forbid power banks above 100 Wh, so do not plan to take one.`;
-  if (a.large === "no") return `Power banks above 100 Wh are not accepted.`;
-  if (a.large === "ask") return a.conflict ? a.conflict.text : `For a power bank above 100 Wh on a flight before 1 January 2027, ask ${a.short}. From that date the IATA rules forbid them.`;
-  return "";
+  if (a.large === "no") return `Power banks ${a.maxExclusive ? "of 100 Wh and more" : "above 100 Wh"} are not accepted.`;
+  if (a.whBasis === "iata") return `${a.short} gives no watt-hour limit for power banks on its page. This is the IATA limit, which forbids more than 100 Wh from 1 January 2027.`;
+  return `From 1 January 2027 the IATA rules forbid power banks above 100 Wh, and an airline's approval no longer changes that.`;
 }
 
 export function airlineAnswer(a: Airline): string {
   if (!verified(a) && recorded(a)) {
-    return `Not confirmed. Our record for ${a.name} says ${banks(a.limit as number)} per passenger in cabin baggage, each ${a.maxExclusive ? "under" : "up to"} ${effectiveMaxWh(a)} Wh, but we could not check all of this on the airline's page (last try ${longDate(a.check.on)}). Ask ${a.short} before you fly. From 1 January 2027 the IATA rules forbid power banks above 100 Wh. Power banks are never allowed in checked baggage under ICAO dangerous-goods rules.`;
+    return `Not confirmed. Our record for ${a.name} says ${banks(a.limit as number)} per passenger in cabin baggage, each ${each(a)}, but we could not check all of this on the airline's page (last try ${longDate(a.check.on)}). Ask ${a.short} before you fly. From 1 January 2027 the IATA rules forbid power banks above 100 Wh. Power banks are never allowed in checked baggage under ICAO dangerous-goods rules.`;
   }
   if (!verified(a)) {
     return `We have not verified ${a.name}'s numeric power-bank limits yet${a.banRecalled ? `, but its policy refuses recalled power banks` : ""}. Check the official ${a.short} source linked on this page before you fly. From 1 January 2027 the IATA rules forbid power banks above 100 Wh. Power banks are never allowed in checked baggage under ICAO dangerous-goods rules.`;
   }
-  return `Yes, with limits. ${a.name} allows ${banks(a.limit as number)} per passenger in cabin baggage, each ${a.maxExclusive ? "under" : "up to"} ${effectiveMaxWh(a)} Wh. ${largeText(a)} ${useText(a)} ${rechargeText(a)} Power banks are never allowed in checked baggage.`.replace(/\s+/g, " ").trim();
+  return `Yes, with limits. ${a.name} allows ${banks(a.limit as number)} per passenger in cabin baggage, each ${each(a)}. ${largeText(a)} ${useText(a)} ${rechargeText(a)} Power banks are never allowed in checked baggage.`.replace(/\s+/g, " ").trim();
 }
+
+/** Cuts at a word, never inside one. */
+export const clip = (text: string, max = 158) => (text.length <= max ? text : `${text.slice(0, max).replace(/[\s,;:.–-]+\S*$/, "")}…`);
+const SUFFIX = " | CabinVolt";
+/** The site name goes at the end only where a search result still shows it. */
+const titled = (text: string) => (text.length + SUFFIX.length <= 65 ? text + SUFFIX : text);
+
+export const airlineTitle = (a: Airline) => titled(`${a.name} power bank rules${verified(a) ? `: max ${a.limit}, ${each(a)}` : ""}`);
+export function airlineDescription(a: Airline): string {
+  if (!verified(a)) return clip(`${a.name} power bank rules: what its page says, what we could not check, and the rule for every airline: at most 2, up to 100 Wh each, cabin only.`);
+  const use = { no: "No use on board.", yes: "Use on board allowed in sight.", restricted: "Use on board with limits.", limited: "Use on board with limits." }[a.use] ?? "Use on board not confirmed.";
+  return clip(`${a.name}: ${banks(a.limit as number)} per passenger, ${each(a)}${a.limit === 1 ? "" : " each"}, cabin only. ${use} Checked on ${longDate(a.check.on)}, with the airline's own page as source.`);
+}
+export const modelTitle = (m: Model) => titled(`${m.brand} ${m.model} ${m.issue === "recall" ? "recall" : "flight ban"}: can it fly?`);
 
 export function airlineStats(a: Airline) {
   const v = REG.airlines.filter(verified);
@@ -99,41 +110,47 @@ const SCOPE_TXT: Record<string, string> = {
   "serial-check": "Only some units are affected, so the serial number on your unit decides whether it is included.",
   "serial-prefix": "Units are identified by the start of their serial number.",
   "batch-check": "Affected units are identified by production batch.",
-  "batch-date": "Affected units are identified by manufacture date.",
+  "serial-pattern": "Only some units are affected. The serial number or date code printed on the unit decides.",
+  "unit-mark": "Only some units are affected. A mark on the unit decides.",
   "manufacture-range": "Affected units fall within a stated manufacture date range.",
-  "no-date-code": "Units without a printed date code are affected.",
-  "seller-us-amazon": "The notice covers units sold through a specific US seller.",
-  "seller-us": "The notice covers units sold through a specific US seller.",
+  "no-date-code": "Units from this seller without a printed date code are affected.",
+  "seller-us-amazon": "The notice covers units sold on Amazon.com in the United States.",
   "route-india": "This is a regulator restriction on certain routes rather than a manufacturer recall.",
 };
-export const scopeText = (m: Model) => SCOPE_TXT[m.scope] ?? `Scope: ${scopeLabel(m.scope)}.`;
+export const scopeText = (m: Model) => [SCOPE_TXT[m.scope] ?? `Scope: ${scopeLabel(m.scope)}.`, m.unitRule].filter(Boolean).join(" ");
 
 export const refusingAirlines = (m: Model) => REG.airlines.filter((a) => a.bannedModels?.includes(m.id) || (a.banRecalled && m.issue === "recall"));
 
 export function modelAnswer(m: Model): string {
   const isRecall = m.issue === "recall";
-  return `${isRecall ? `Do not fly with an affected ${m.brand} ${m.model} ${m.name}.` : `The ${m.brand} ${m.model} ${m.name} is subject to a ${m.issue.replace(/-/g, " ")}.`} ${scopeText(m)} ${m.serialPrefixes?.length ? `Affected serial prefixes: ${m.serialPrefixes.join(", ")}.` : ""} ${isRecall ? "Stop using and charging it until you have confirmed your unit is not included." : ""}`.replace(/\s+/g, " ").trim();
+  const stop = !isRecall ? "" : m.scope === "all" ? "Stop using and charging it." : "Stop using and charging it until you have confirmed your unit is not included.";
+  return `${isRecall ? `Do not fly with an affected ${m.brand} ${m.model}.` : `The ${m.brand} ${m.model} is subject to a ${m.issue.replace(/-/g, " ")}.`} ${scopeText(m)} ${m.serialPrefixes?.length ? `Affected serial prefixes: ${m.serialPrefixes.join(", ")}.` : ""} ${stop}`.replace(/\s+/g, " ").trim();
 }
 
 export function modelSteps(m: Model): string[] {
   return [
-    `Find the model number on the case or under the label and confirm it reads ${m.model}.`,
-    m.serialPrefixes?.length ? `Compare the serial number with the affected prefixes: ${m.serialPrefixes.join(", ")}.` : `Note the serial number, batch code or manufacture date printed on the unit.`,
-    `Check it against ${m.brand}'s official recall instructions${(m as Model & { actionUrl?: string }).actionUrl ? " (linked below)" : ""} and follow their refund or replacement process.`,
+    `Find the model number on the case or under the label and confirm it reads ${[m.model, ...(m.aliases ?? [])].join(" or ")}.`,
+    m.serialPrefixes?.length ? `Compare the serial number with the affected prefixes: ${m.serialPrefixes.join(", ")}.` : m.unitRule ?? (m.scope === "all" ? "You need no serial number: the notice covers every unit." : "Note the serial number, batch code or manufacture date printed on the unit."),
+    `Read the official recall instructions${m.actionUrl ? " (linked below)" : ""} and follow the refund or replacement process.`,
     `Until confirmed, stop charging it and keep it out of both carry-on and checked baggage.`,
-    `Never put a lithium power bank in household waste; take it to a battery recycling point or follow the manufacturer's return steps.`,
+    `Never put it in household waste or in a shop's battery box. Follow the return steps of the notice, or ask your municipal hazardous waste centre whether it takes recalled lithium batteries.`,
   ];
 }
 
 export function modelFaq(m: Model): QA[] {
   const air = refusingAirlines(m);
   const isRecall = m.issue === "recall";
+  if (!isRecall) return [
+    { q: `Can I take the ${m.brand} ${m.model} on a plane?`, a: m.description },
+    { q: `Is the ${m.brand} ${m.model} recalled?`, a: `We know of no recall. The notice is about flights: ${scopeText(m)}` },
+    { q: `Which airlines refuse the ${m.brand} ${m.model}?`, a: air.length ? `In our records: ${air.map((a) => a.name).join(", ")}. The ban applies to every airline on the routes it names.` : `No airline in our records names it, but the ban applies to every airline on the routes it names.` },
+  ];
   return [
-    { q: `Is the ${m.brand} ${m.model} recalled?`, a: isRecall ? `Yes. ${m.description}` : m.description },
-    { q: `Can I take the ${m.brand} ${m.model} on a plane?`, a: isRecall ? `Not if your unit is affected. Airlines and safety regulators treat recalled lithium batteries as unsafe to fly. ${scopeText(m)}` : `${m.description}` },
+    { q: `Is the ${m.brand} ${m.model} recalled?`, a: `Yes. ${m.description}` },
+    { q: `Can I take the ${m.brand} ${m.model} on a plane?`, a: `Not if your unit is affected. Airlines and safety regulators treat recalled lithium batteries as unsafe to fly. ${scopeText(m)}` },
     { q: `How do I check if my ${m.model} is affected?`, a: modelSteps(m).slice(0, 3).join(" ") },
     { q: `Which airlines refuse the ${m.brand} ${m.model}?`, a: air.length ? `In our records: ${air.map((a) => a.name).join(", ")}. Any airline's crew can refuse a battery they consider unsafe.` : `No airline in our records names it specifically, but crews can refuse any battery they consider unsafe, and recalled units should not be flown.` },
-    { q: `What should I do with a recalled ${m.model}?`, a: `Stop using it, follow ${m.brand}'s official refund or replacement process, and recycle it at a battery collection point rather than household waste.` },
+    { q: `What should I do with a recalled ${m.model}?`, a: `Stop using it and follow the official refund or replacement process. Do not put it in household waste. In the US, the CPSC says a recalled battery does not belong in the battery boxes of shops either: ask your municipal hazardous waste centre whether it takes recalled lithium batteries.` },
   ];
 }
 

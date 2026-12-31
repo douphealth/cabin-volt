@@ -430,28 +430,11 @@
       "notReadAgain": "refuses-automatic-reading"
     },
     {
-      "id": "airfrance26",
-      "checkedAt": "2026-11-17",
-      "httpStatus": null,
-      "status": "unavailable",
-      "note": "Second attempt failed (DNS). Inherited record retained; verify directly.",
-      "notReadAgain": "refuses-automatic-reading"
-    },
-    {
       "id": "vueling26",
       "checkedAt": "2026-11-17",
       "httpStatus": 200,
       "status": "needs-review",
       "note": "Retrieved page links a power-bank article but the limits were not in the retrieved text.",
-      "notReadAgain": "refuses-automatic-reading"
-    },
-    {
-      "id": "delta26",
-      "checkedAt": "2026-11-17",
-      "httpStatus": 200,
-      "status": "needs-review",
-      "note": "Retrieved page lacked a clear power-bank passage in extracted text; record remains unconfirmed.",
-      "retrievalSha256": "3e86fb8d85502bd9b192eca97ac3267501eef31abc6d5f511c9cd7f45919edb1",
       "notReadAgain": "refuses-automatic-reading"
     },
     {
@@ -479,8 +462,450 @@
       "retrievalSha256": "3157e59b63cdb236b240ba7eb04af220f1964a345f7f5709930564fcd85211a0",
       "excerpt": "Find recalls, advisories and safety alerts",
       "applicability": "Reference search portal only; supports no rule."
+    },
+    {
+      "id": "cpsc_flaunt",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 in the CPSC's public recall data (saferproducts.gov), which carries the text of this recall notice.",
+      "excerpt": "This recall involves the Flaunt MagSafe Battery Charger power banks with model number E33A.",
+      "applicability": "Units sold in the United States that the notice describes. Other countries can have their own notice for the same model."
+    },
+    {
+      "id": "cpsc_superoffroad",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 in the CPSC's public recall data (saferproducts.gov), which carries the text of this recall notice.",
+      "excerpt": "This recall involves the Super Off-Road 12,000 mAh Solar Wireless Power Bank",
+      "applicability": "Units sold in the United States that the notice describes. Other countries can have their own notice for the same model."
+    },
+    {
+      "id": "cpsc_veektomx",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 in the CPSC's public recall data (saferproducts.gov), which carries the text of this recall notice.",
+      "excerpt": "The recalled power banks have model number \"VT103\" imprinted on the back of the power bank and do NOT contain a serial number on the bottom right corner of the back of the power bank.",
+      "applicability": "Units sold in the United States that the notice describes. Other countries can have their own notice for the same model."
+    },
+    {
+      "id": "cpsc_esr_first",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 in the CPSC's public recall data (saferproducts.gov), which carries the text of this recall notice.",
+      "excerpt": "This recall involves ESR HaloLock wireless power banks with model numbers 2G520, 2G505B and 2G512B.",
+      "applicability": "Units sold in the United States that the notice describes. Other countries can have their own notice for the same model."
+    },
+    {
+      "id": "cpsc_esr",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 in the CPSC's public recall data (saferproducts.gov), which carries the text of this recall notice.",
+      "excerpt": "This recall expansion includes ESR HaloLock wireless power banks with model number 2G505, in addition to models 2G520, 2G505B and 2G512B",
+      "applicability": "Units sold in the United States that the notice describes. Other countries can have their own notice for the same model."
+    },
+    {
+      "id": "cpsc_kogalla",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 in the CPSC's public recall data (saferproducts.gov), which carries the text of this recall notice.",
+      "excerpt": "This recall involves Kogalla-branded power banks, models BP125, BatPak 2F and BatPak 3F.",
+      "applicability": "Units sold in the United States that the notice describes. Other countries can have their own notice for the same model."
+    },
+    {
+      "id": "cpsc_istore",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 in the CPSC's public recall data (saferproducts.gov), which carries the text of this recall notice.",
+      "excerpt": "Only model number IST-09991/W05 power banks are included in the recall.",
+      "applicability": "Units sold in the United States that the notice describes. Other countries can have their own notice for the same model."
+    },
+    {
+      "id": "cpsc_iwalk",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 in the CPSC's public recall data (saferproducts.gov), which carries the text of this recall notice.",
+      "excerpt": "MXB008 GK2309880, GK2309899, GK2310154 ... DBL6000M / DBL6000P GK2309901, GK2309902, GK2309903",
+      "applicability": "Units sold in the United States that the notice describes. Other countries can have their own notice for the same model."
+    },
+    {
+      "id": "cpsc_baseus_65w",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 in the CPSC's public recall data (saferproducts.gov), which carries the text of this recall notice.",
+      "excerpt": "model number BS-30KP365 and a serial number ending in the number 0 through 9 or the letter \"D.\"",
+      "applicability": "Units sold in the United States that the notice describes. Other countries can have their own notice for the same model."
+    },
+    {
+      "id": "cpsc_velvetcaviar",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 in the CPSC's public recall data (saferproducts.gov), which carries the text of this recall notice.",
+      "excerpt": "The PO numbers 1 through 10 (PO-PP001 to PO-PP010) are marked on the back. Power Packs that do not have a PO number are also subject to this recall.",
+      "applicability": "Units sold in the United States that the notice describes. Other countries can have their own notice for the same model."
+    },
+    {
+      "id": "cpsc_belkin_watch",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 in the CPSC's public recall data (saferproducts.gov), which carries the text of this recall notice.",
+      "excerpt": "will be a total of 14 digits, and start with the numbers and letter \"57V\"",
+      "applicability": "Units sold in the United States that the notice describes. Other countries can have their own notice for the same model."
+    },
+    {
+      "id": "cpsc_quadlock",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 in the CPSC's public recall data (saferproducts.gov), which carries the text of this recall notice.",
+      "excerpt": "This recall involves the Quad Lock MAG Battery Pack wireless portable charger.",
+      "applicability": "Units sold in the United States that the notice describes. Other countries can have their own notice for the same model."
+    },
+    {
+      "id": "cpsc_ikea",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 in the CPSC's public recall data (saferproducts.gov), which carries the text of this recall notice.",
+      "excerpt": "has one of the following date codes (YYWW): 2318, 2319, 2322. ... has one of the following date codes (YYWW): 2313, 2316, 2318, 2319.",
+      "applicability": "Units sold in the United States that the notice describes. Other countries can have their own notice for the same model."
+    },
+    {
+      "id": "cpsc_baseus_mag",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 in the CPSC's public recall data (saferproducts.gov), which carries the text of this recall notice.",
+      "excerpt": "This recall involves Baseus power banks with model numbers PPCXM06 and PPCXW06. ... Some power banks were listed on Amazon under the model number PPXCW06.",
+      "applicability": "Units sold in the United States that the notice describes. Other countries can have their own notice for the same model."
+    },
+    {
+      "id": "cpsc_mycharge",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 in the CPSC's public recall data (saferproducts.gov), which carries the text of this recall notice.",
+      "excerpt": "Date codes included in this recall end with 21 or 22, or are one of the following four date codes ending in 23: 0123, 0923, 1523, or 1723.",
+      "applicability": "Units sold in the United States that the notice describes. Other countries can have their own notice for the same model."
+    },
+    {
+      "id": "cpsc_lenovo",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 in the CPSC's public recall data (saferproducts.gov), which carries the text of this recall notice.",
+      "excerpt": "The recalled units have the manufacturing date of 22/01, 22/02, 22/03, 22/04, 22/05 or 22/06.",
+      "applicability": "Units sold in the United States that the notice describes. Other countries can have their own notice for the same model."
+    },
+    {
+      "id": "cpsc_ubio",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 in the CPSC's public recall data (saferproducts.gov), which carries the text of this recall notice.",
+      "excerpt": "The recalled power banks are black and have the model number PWB1071 printed on the back.",
+      "applicability": "Units sold in the United States that the notice describes. Other countries can have their own notice for the same model."
+    },
+    {
+      "id": "cpsc_vrurc",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 in the CPSC's public recall data (saferproducts.gov), which carries the text of this recall notice.",
+      "excerpt": "This recall involves VRURC portable chargers with model number \"OD-B7,\" which have built-in cables and a built-in wall plug.",
+      "applicability": "Units sold in the United States that the notice describes. Other countries can have their own notice for the same model."
+    },
+    {
+      "id": "cpsc_anker_1366",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 in the CPSC's public recall data (saferproducts.gov), which carries the text of this recall notice.",
+      "excerpt": "This recall involves Anker 535 Mobile Power Banks (PowerCore 20k) with model number A1366.",
+      "applicability": "Units sold in the United States that the notice describes. Other countries can have their own notice for the same model."
+    },
+    {
+      "id": "cpsc_hyperjuice",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 in the CPSC's public recall data (saferproducts.gov), which carries the text of this recall notice.",
+      "excerpt": "The battery packs were sold in gray and silver and have the same model number - HJ307.",
+      "applicability": "Units sold in the United States that the notice describes. Other countries can have their own notice for the same model."
+    },
+    {
+      "id": "cpsc_amazonbasics",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 in the CPSC's public recall data (saferproducts.gov), which carries the text of this recall notice.",
+      "excerpt": "Product ID number B00LRK8EVO, B00LRK8HJ8, B00LRK8I7O, B00LRK8IV0, B00LRK8JDC or B00ZQ4JQAA is printed on the back of the unit.",
+      "applicability": "Units sold in the United States that the notice describes. Other countries can have their own notice for the same model."
+    },
+    {
+      "id": "american",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 on the airline's own page.",
+      "excerpt": "Limit 2 portable chargers per passenger while onboard Each charger must not exceed 100 watt hours (Wh) ... Keep portable chargers within reach and visible while in use ... Use in seat power outlets to recharge portable chargers while onboard",
+      "applicability": "American Airlines flights, as described on this page. Partner airlines can have other rules."
+    },
+    {
+      "id": "delta_battery",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 on the airline's own page.",
+      "excerpt": "power banks must not be recharged on board the aircraft or be used to recharge a portable electronic device during taxi, take-off, landing. No more than two power banks may be carried per person, and they may not exceed an aggregate total of 100 Wh each, with no exceptions.",
+      "applicability": "Delta Air Lines flights, as described on this page. Partner airlines can have other rules."
+    },
+    {
+      "id": "airfrance_items",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 on the airline's own page.",
+      "excerpt": "external batteries (power banks) are prohibited in your checked baggage. ... using or charging them on board the aircraft is prohibited. prohibited in the overhead storage bins.",
+      "applicability": "Air France flights, as described on this page. Partner airlines can have other rules."
+    },
+    {
+      "id": "airindia",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 on the airline's own page.",
+      "excerpt": "DGCA has prohibited the MOBIKINS MK-PB-04 power bank from being carried in cabin or checked baggage on any flight to, from, or within India. ... A maximum of 2 power banks per passenger is permitted ... Only power banks up to 100 Wh are allowed ... Use or charging of power banks onboard is not permitted",
+      "applicability": "Air India flights, as described on this page. Partner airlines can have other rules."
+    },
+    {
+      "id": "iberia",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 on the airline's own page.",
+      "excerpt": "Portable chargers (Power Banks): Limited to 2 units per passenger (maximum 100 Wh each). It is forbidden to place them in the overhead lockers and to use them on board.",
+      "applicability": "Iberia flights, as described on this page. Partner airlines can have other rules."
+    },
+    {
+      "id": "finnair",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 on the airline's own page.",
+      "excerpt": "From 24 June 2026, you can carry up to two power banks in your carry-on baggage, and each may have a maximum capacity of 100 watt-hours (Wh). ... You cannot use a power bank to charge your devices on board, and you may not connect one to the aircraft’s power outlet.",
+      "applicability": "Finnair flights, as described on this page. Partner airlines can have other rules."
+    },
+    {
+      "id": "tap",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 on the airline's own page.",
+      "excerpt": "A maximum of two lithium battery power banks per passenger is permitted. Maximum limit of 100 Wh per power bank. They may not be used or charged at any stage of the flight.",
+      "applicability": "TAP Air Portugal flights, as described on this page. Partner airlines can have other rules."
+    },
+    {
+      "id": "flydubai",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 on the airline's own page.",
+      "excerpt": "Only one (1) power bank is permitted per passenger. ... Power banks exceeding 100 Wh or 2 g lithium content, as applicable, are strictly prohibited. ... the MOBIKINS MK-PB-04 power bank is prohibited in hand baggage, checked baggage and cargo on all flydubai flights to and from India.",
+      "applicability": "flydubai flights, as described on this page. Partner airlines can have other rules."
+    },
+    {
+      "id": "ethiopian",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 on the airline's own page.",
+      "excerpt": "Lithium-ion: not exceeding an aggregate of 100 Wh ... Only 2 per person Must not be recharged or use to recharge other device on board the aircraft. Power bank exceeding 100Wh is not accepted",
+      "applicability": "Ethiopian Airlines flights, as described on this page. Partner airlines can have other rules."
+    },
+    {
+      "id": "egyptair",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 on the airline's own page.",
+      "excerpt": "Each passenger is allowed to carry one power bank with a capacity of 100 watts in their personal bags on the plane without using or charging it on board. ... Boarding any power bank that does not have capacity and type information written on it will be prohibited.",
+      "applicability": "EGYPTAIR flights, as described on this page. Partner airlines can have other rules."
+    },
+    {
+      "id": "latam",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 on the airline's own page.",
+      "excerpt": "llevar cómo máximo 2 unidades de hasta 100 Wh cada una por pasajero, únicamente en tu equipaje de mano. ... está prohibido su uso como fuente de energía para cualquier otro dispositivo mientras estés a bordo.",
+      "applicability": "LATAM Airlines flights, as described on this page. Partner airlines can have other rules."
+    },
+    {
+      "id": "saa",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 on the airline's own page.",
+      "excerpt": "The power bank may not exceed a maximum capacity of 100 Wh ... Limit power banks to a maximum of two ... Do not use them to power other devices during taxi, take-off or landing",
+      "applicability": "South African Airways flights, as described on this page. Partner airlines can have other rules."
+    },
+    {
+      "id": "malaysia",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 on the airline's own page.",
+      "excerpt": "Each passenger may carry a maximum of two (2) power banks . The charging or use of power banks is strictly prohibited throughout the flight. ... Up to 100 Wh: Permitted (maximum of two power banks per passenger)",
+      "applicability": "Malaysia Airlines flights, as described on this page. Partner airlines can have other rules."
+    },
+    {
+      "id": "airmauritius",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 on the airline's own page.",
+      "excerpt": "Only one power bank not exceeding 100 Wh is allowed per passenger and must not be used or charged on board. Storage in overhead compartment is strictly forbidden.",
+      "applicability": "Air Mauritius flights, as described on this page. Partner airlines can have other rules."
+    },
+    {
+      "id": "eva",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 on the airline's own page.",
+      "excerpt": "Each person is allowed to carry a maximum of 2 power banks on board, in carry-on baggage only. Requests to carry more will not be approved. Effective from January 1, 2027, each power bank must not exceed 100Wh / 2g. ... Power banks are prohibited from being carried if they are not clearly marked with specifications or values.",
+      "applicability": "EVA Air flights, as described on this page. Partner airlines can have other rules."
+    },
+    {
+      "id": "chinaairlines",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 on the airline's own page.",
+      "excerpt": "Power Banks ≦ 100Wh 101 - 160Wh > 160Wh Requires Operator Approval No Not allowed on board as baggage Not allowed on board as baggage Allowed in Carry-on Baggage Yes Not allowed on board as baggage Not allowed on board as baggage",
+      "applicability": "China Airlines flights, as described on this page. Partner airlines can have other rules."
+    },
+    {
+      "id": "airnz",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 on the airline's own page.",
+      "excerpt": "You can include up to 2 power banks that don't exceed 100Wh each in your 20 loose battery limit, if they meet our requirements ... cannot be recharged using inflight power while onboard cannot be used to power other portable electronic devices during taxi, take-off and landing",
+      "applicability": "Air New Zealand flights, as described on this page. Partner airlines can have other rules."
+    },
+    {
+      "id": "virginatlantic",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 on the airline's own page.",
+      "excerpt": "Power banks cannot be plugged into the In Seat Power Supply at ANY time onboard Power banks cannot be used onboard to charge other electronic devices ... Max 2 power banks per passenger",
+      "applicability": "Virgin Atlantic flights, as described on this page. Partner airlines can have other rules."
+    },
+    {
+      "id": "virginaustralia",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 on the airline's own page.",
+      "excerpt": "From 1 January 2027, Power banks must be 100Wh or less. You can carry up to two power banks per person ... Not use power banks on board the aircraft to charge another device; Not charge power banks on board the aircraft;",
+      "applicability": "Virgin Australia flights, as described on this page. Partner airlines can have other rules."
+    },
+    {
+      "id": "jetstar",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 on the airline's own page.",
+      "excerpt": "From 1 January 2027, Power banks and portable charging devices over 100Wh are prohibited on Jetstar Airways (JQ) and Jetstar Japan (GK) flights. ... a maximum of two power banks per passenger may be carried, each not exceeding 100Wh. The onboard use and charging of these devices is not permitted.",
+      "applicability": "Jetstar flights, as described on this page. Partner airlines can have other rules."
+    },
+    {
+      "id": "jetblue",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 on the airline's own page.",
+      "excerpt": "No more than two power banks allowed per customer Power banks are not permitted in checked baggage or overhead compartments Power banks must not be charged using in seat power during flight Power banks should not be used to charge or power other devices during flight",
+      "applicability": "JetBlue flights, as described on this page. Partner airlines can have other rules."
+    },
+    {
+      "id": "cathay",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026 on the airline's own page.",
+      "excerpt": "Each passenger may carry a maximum of two lithium battery power banks. Under Hong Kong law, passengers are prohibited from: Charging power banks via in-seat power sources Using power banks to charge or power their personal electronic devices",
+      "applicability": "Cathay Pacific flights, as described on this page. Partner airlines can have other rules."
+    },
+    {
+      "id": "china_3c",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026.",
+      "excerpt": "prohibiting passengers from carrying power banks without a 3C label, with unclear 3C labeling, or belonging to recalled models or batches on domestic flights effective today (June 28)",
+      "applicability": "Domestic flights in China, by notice of the Civil Aviation Administration of China. The city government reports the notice; it is not the notice itself."
+    },
+    {
+      "id": "korea_2026",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026.",
+      "excerpt": "Charging a power bank using the plane's power outlet or using it to charge another electronic device during the flight will be strictly prohibited.",
+      "applicability": "Flights under South Korean rules, as announced by the Ministry of Land, Infrastructure and Transport on the government's own news site."
+    },
+    {
+      "id": "japan_2026",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026.",
+      "excerpt": "A maximum limit 2 power banks (each ≤160Wh) in carry‑on will be implemented • Charging power banks onboard aircrafts no longer permitted • Using power banks to charge devices onboard aircrafts no longer permitted",
+      "applicability": "Flights under Japanese rules, as published by the national tourism organization for visitors."
+    },
+    {
+      "id": "hongkong_2025",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026.",
+      "excerpt": "local airlines should not allow their passengers to use power banks to charge other portable electronic devices and/or recharge power banks during flight. Stowage of power banks in the overhead compartments is also prohibited",
+      "applicability": "Airlines based in Hong Kong."
+    },
+    {
+      "id": "caa_2026",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026.",
+      "excerpt": "Must not be recharged on board the aircraft Should not be used to charge other portable electronic devices on board the aircraft Maximum of two power banks per person",
+      "applicability": "Passengers and crew on UK operators. The page still describes operator approval for 100–160 Wh."
+    },
+    {
+      "id": "tsa",
+      "checkedAt": "2026-12-31",
+      "httpStatus": 200,
+      "status": "reviewed",
+      "note": "Read on 31 December 2026.",
+      "excerpt": "Portable chargers or power banks containing a lithium ion battery must be packed in carry-on bags.",
+      "applicability": "Security screening at airports in the United States."
     }
   ],
   "secondPass": "2026-11-17",
-  "thirdPass": "2026-12-25"
+  "thirdPass": "2026-12-25",
+  "fourthPass": "2026-12-31"
 }

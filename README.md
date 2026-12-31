@@ -1,6 +1,6 @@
 # CabinVolt — Can this power bank fly?
 
-A fast, private power bank checker for air travel. It checks one unit against curated official recalls, 22 airline policies and the ICAO rule in force since 27 March 2026 (no more than 2 power banks, no recharging them in flight). Every verdict links to the official page it comes from.
+A fast, private power bank checker for air travel. It checks one unit against curated official recalls, the policies of 42 airlines, the ICAO rule in force since 27 March 2026 (no more than 2 power banks, no recharging them in flight) and the IATA limit of 100 Wh from 1 January 2027. Every verdict links to the official page it comes from.
 
 ## Features
 - **Instant checker** – local evaluation against a dated dataset, not a live recall service. Results retain explicit uncertainty and linked evidence.

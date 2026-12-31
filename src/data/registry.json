@@ -1,5 +1,5 @@
 {
-  "edition": "2026-12-25",
+  "edition": "2026-12-31",
   "coverageNote": "Curated model notices and dated airline records, not a live global recall service. Some airline limits are not checked; each airline page says so and shows its check date. No match is not clearance.",
   "sources": {
     "iata_dgr68": {
@@ -315,21 +315,9 @@
       "type": "airline",
       "independentlyReviewed": "2026-11-01"
     },
-    "airfrance26": {
-      "name": "Air France — Restricted lithium batteries",
-      "url": "https://russia.airfrance.com/en/information/bagages/popin_produits-interdits-et-reglementes/produits-interdits-et-reglementes-3",
-      "type": "airline",
-      "independentlyReviewed": "2026-11-01"
-    },
     "vueling26": {
       "name": "Vueling — Items allowed as hand luggage",
       "url": "https://help.vueling.com/hc/en-gb/articles/20955280277521-Items-allowed-as-hand-luggage",
-      "type": "airline",
-      "independentlyReviewed": "2026-11-01"
-    },
-    "delta26": {
-      "name": "Delta Air Lines — Lithium battery restrictions",
-      "url": "https://www.delta.com/content/www/en_US/traveling-with-us/baggage/before-your-trip/restricted-items.html",
       "type": "airline",
       "independentlyReviewed": "2026-11-01"
     },
@@ -350,6 +338,300 @@
       "url": "https://recalls-rappels.canada.ca/en",
       "type": "regulator",
       "independentlyReviewed": "2026-11-01"
+    },
+    "cpsc_flaunt": {
+      "name": "US CPSC — Flaunt MagSafe battery charger E33A",
+      "url": "https://www.cpsc.gov/Recalls/2026/Flaunt-Recalls-Magsafe-Battery-Chargers-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards",
+      "date": "2026-07-09",
+      "type": "regulator"
+    },
+    "cpsc_superoffroad": {
+      "name": "US CPSC — Super Off-Road 12,000 mAh solar power bank",
+      "url": "https://www.cpsc.gov/Recalls/2026/Super-Off-Road-Solar-Power-Banks-Recalled-Due-to-Overheating-Imported-by-Spector-Co",
+      "date": "2026-06-25",
+      "type": "regulator"
+    },
+    "cpsc_veektomx": {
+      "name": "US CPSC — VEEKTOMX VT103 without a serial number",
+      "url": "https://www.cpsc.gov/Recalls/2026/Shenzhen-Baihang-Recalls-VEEKTOMX-Mini-Power-Banks-Due-to-Fire-and-Burn-Hazards-Sold-on-Amazon",
+      "date": "2026-04-09",
+      "type": "regulator"
+    },
+    "cpsc_esr_first": {
+      "name": "US CPSC — ESR HaloLock 2G520, 2G505B, 2G512B",
+      "url": "https://www.cpsc.gov/Recalls/2025/ESR-HaloLock-Wireless-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Distributed-by-Waymeet",
+      "date": "2025-08-14",
+      "type": "regulator"
+    },
+    "cpsc_esr": {
+      "name": "US CPSC — ESR HaloLock 2G505 added to the recall",
+      "url": "https://www.cpsc.gov/Recalls/2026/ESR-HaloLock-Wireless-Power-Banks-Recall-Expanded-to-Include-Additional-Model-Due-to-Fire-and-Burn-Hazards-Distributed-by-Waymeet",
+      "date": "2025-10-09",
+      "type": "regulator"
+    },
+    "cpsc_kogalla": {
+      "name": "US CPSC — Kogalla BP125, BatPak 2F, BatPak 3F",
+      "url": "https://www.cpsc.gov/Recalls/2026/Zyntony-Recalls-Kogalla-Power-Banks-Due-to-Fire-and-Burn-Hazards-Sold-on-Kogalla-com",
+      "date": "2025-10-02",
+      "type": "regulator"
+    },
+    "cpsc_istore": {
+      "name": "US CPSC — iStore IST-09991/W05",
+      "url": "https://www.cpsc.gov/Recalls/2025/iStore-Magnetic-Wireless-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Imported-by-Tomauri",
+      "date": "2025-07-17",
+      "type": "regulator"
+    },
+    "cpsc_iwalk": {
+      "name": "US CPSC — iWALK MXB008, DBL6000M, DBL6000P",
+      "url": "https://www.cpsc.gov/Recalls/2025/iWALK-Magnetic-Wireless-Power-Banks-Recalled-Due-to-Fire-and-Burn-Hazards-Manufactured-by-U2O-Global",
+      "date": "2025-05-29",
+      "type": "regulator"
+    },
+    "cpsc_baseus_65w": {
+      "name": "US CPSC — Baseus BS-30KP365",
+      "url": "https://www.cpsc.gov/Recalls/2025/Baseus-Portable-Chargers-Recalled-Due-to-Fire-Hazard-Sold-on-Amazon-com-by-Shenzhen-Baseus-Technology",
+      "date": "2025-05-01",
+      "type": "regulator"
+    },
+    "cpsc_velvetcaviar": {
+      "name": "US CPSC — Velvet Caviar ZHX-PB21",
+      "url": "https://www.cpsc.gov/Recalls/2025/VC-Group-Recalls-Wireless-Portable-Power-Banks-with-Lithium-Ion-Batteries-Due-to-Fire-and-Burn-Hazards",
+      "date": "2025-03-20",
+      "type": "regulator"
+    },
+    "cpsc_belkin_watch": {
+      "name": "US CPSC — Belkin BPD005",
+      "url": "https://www.cpsc.gov/Recalls/2025/Belkin-Recalls-Portable-Wireless-Battery-Chargers-for-Smart-Watches-Due-to-Fire-Hazard",
+      "date": "2024-12-05",
+      "type": "regulator"
+    },
+    "cpsc_quadlock": {
+      "name": "US CPSC — Quad Lock MAG Battery Pack",
+      "url": "https://www.cpsc.gov/Recalls/2025/Quad-Lock-MAG-Battery-Pack-Recalled-Due-to-Fire-Hazard-Imported-by-Quad-Lock",
+      "date": "2024-11-07",
+      "type": "regulator"
+    },
+    "cpsc_ikea": {
+      "name": "US CPSC — IKEA VARMFRONT E2037, E2038",
+      "url": "https://www.cpsc.gov/Recalls/2024/IKEA-Recalls-VARMFRONT-Power-Banks-Due-to-Fire-Hazard",
+      "date": "2024-08-15",
+      "type": "regulator"
+    },
+    "cpsc_baseus_mag": {
+      "name": "US CPSC — Baseus PPCXM06, PPCXW06",
+      "url": "https://www.cpsc.gov/Recalls/2024/Baseus-Magnetic-Wireless-Charging-Power-Banks-Recalled-Due-to-Fire-Hazard-Imported-by-Shenzhen-Baseus-Technology",
+      "date": "2024-06-27",
+      "type": "regulator"
+    },
+    "cpsc_mycharge": {
+      "name": "US CPSC — myCharge POWER HUB AO10FK-A, -B, -C",
+      "url": "https://www.cpsc.gov/Recalls/2024/myCharge-Recalls-POWER-HUB-All-In-One-Portable-Chargers-Due-to-Fire-and-Burn-Hazards-Sold-Exclusively-at-Costco",
+      "date": "2024-06-20",
+      "type": "regulator"
+    },
+    "cpsc_lenovo": {
+      "name": "US CPSC — Lenovo PBLG2W",
+      "url": "https://www.cpsc.gov/Recalls/2024/Lenovo-Recalls-USB-C-Laptop-Power-Banks-Due-to-Fire-Hazard",
+      "date": "2023-11-22",
+      "type": "regulator"
+    },
+    "cpsc_ubio": {
+      "name": "US CPSC — Ubio Labs PWB1071",
+      "url": "https://www.cpsc.gov/Recalls/2023/Costco-Recalls-Ubio-Labs-Power-Banks-Due-to-Fire-Hazard-Caught-Fire-on-Commercial-Flight-Recall-Alert",
+      "date": "2023-08-17",
+      "type": "regulator"
+    },
+    "cpsc_vrurc": {
+      "name": "US CPSC — VRURC OD-B7",
+      "url": "https://www.cpsc.gov/Recalls/2023/VRURC-Portable-Chargers-Recalled-Due-to-Fire-Hazard-Sold-Exclusively-on-Amazon-com-by-VRURC-Caught-Fire-on-Commercial-Flight",
+      "date": "2023-07-06",
+      "type": "regulator"
+    },
+    "cpsc_anker_1366": {
+      "name": "US CPSC — Anker 535 A1366",
+      "url": "https://www.cpsc.gov/Recalls/2023/Fantasia-Trading-Recalls-Anker-Power-Banks-Due-to-Fire-Hazard",
+      "date": "2023-03-09",
+      "type": "regulator"
+    },
+    "cpsc_hyperjuice": {
+      "name": "US CPSC — HyperJuice HJ307",
+      "url": "https://www.cpsc.gov/Recalls/2022/Hyper-Products-Recalls-HyperJuice-USB-C-Battery-Packs-Due-to-Fire-Hazard",
+      "date": "2022-09-29",
+      "type": "regulator"
+    },
+    "cpsc_amazonbasics": {
+      "name": "US CPSC — AmazonBasics portable power banks",
+      "url": "https://www.cpsc.gov/Recalls/2018/Amazon-Recalls-Portable-Power-Banks-Due-to-Fire-and-Chemical-Burn-Hazards-Recall-Alert",
+      "date": "2018-03-13",
+      "type": "regulator"
+    },
+    "american": {
+      "name": "American Airlines — Restricted items",
+      "url": "https://www.aa.com/pubcontent/en_US/travel-info/baggage/restricted-items.html",
+      "date": null,
+      "type": "airline"
+    },
+    "delta_battery": {
+      "name": "Delta Air Lines — Battery or fuel powered items",
+      "url": "https://www.delta.com/us/en/baggage/prohibited-or-restricted-items/battery-or-fuel-powered",
+      "date": null,
+      "type": "airline"
+    },
+    "airfrance_items": {
+      "name": "Air France — Prohibited and regulated items",
+      "url": "https://wwws.airfrance.us/information/bagages/produits-interdits-et-reglementes",
+      "date": null,
+      "type": "airline"
+    },
+    "airindia": {
+      "name": "Air India — Restricted baggage, power banks",
+      "url": "https://www.airindia.com/in/en/travel-information/baggage-guidelines/restricted-baggage.html",
+      "date": null,
+      "type": "airline"
+    },
+    "iberia": {
+      "name": "Iberia — Hand luggage, power banks",
+      "url": "https://www.iberia.com/gb/luggage/hand-luggage/",
+      "date": null,
+      "type": "airline"
+    },
+    "finnair": {
+      "name": "Finnair — How to pack power banks",
+      "url": "https://www.finnair.com/no-no/bluewings/travel-experience/how-to-pack-your-electronic-devices-for-your-flight-4137782",
+      "date": null,
+      "type": "airline"
+    },
+    "tap": {
+      "name": "TAP Air Portugal — Dangerous items, power banks",
+      "url": "https://www.flytap.com/en-ar/information/baggage/dangerous-items",
+      "date": null,
+      "type": "airline"
+    },
+    "flydubai": {
+      "name": "flydubai — Dangerous goods, power banks",
+      "url": "https://www.flydubai.com/en/flying-with-us/baggage/dangerous-goods/",
+      "date": null,
+      "type": "airline"
+    },
+    "ethiopian": {
+      "name": "Ethiopian Airlines — Restricted items, power banks",
+      "url": "https://www.ethiopianairlines.com/ie/information/baggage-information/restricted-items/restricted-items",
+      "date": null,
+      "type": "airline"
+    },
+    "egyptair": {
+      "name": "EGYPTAIR — Restricted items, power banks",
+      "url": "https://www.egyptair.com/en/fly/baggage/Pages/restricted-items.aspx",
+      "date": null,
+      "type": "airline"
+    },
+    "latam": {
+      "name": "LATAM Airlines — Artículos restringidos, powerbanks",
+      "url": "https://www.latamairlines.com/es/es/central-ajuda/perguntas/equipaje/articulos-restringidos/restringidos-cabina",
+      "date": null,
+      "type": "airline"
+    },
+    "saa": {
+      "name": "South African Airways — Restricted items, power banks",
+      "url": "https://www.flysaa.com/manage-fly/baggage/restricted-items",
+      "date": null,
+      "type": "airline"
+    },
+    "malaysia": {
+      "name": "Malaysia Airlines — Additional restrictions, power banks",
+      "url": "https://www.malaysiaairlines.com/hq/en/travel-info/baggage/additional-restrictions.html",
+      "date": null,
+      "type": "airline"
+    },
+    "airmauritius": {
+      "name": "Air Mauritius — Dangerous goods, power banks",
+      "url": "https://my.airmauritius.com/en/before-you-fly/baggage/dangerous-goods",
+      "date": null,
+      "type": "airline"
+    },
+    "eva": {
+      "name": "EVA Air — Baggage restrictions, power banks",
+      "url": "https://www.evaair.com/en-global/fly-prepare/baggage/additional-baggage-information/restrictions/",
+      "date": null,
+      "type": "airline"
+    },
+    "chinaairlines": {
+      "name": "China Airlines — Dangerous goods, lithium batteries",
+      "url": "https://www.china-airlines.com/us/en/prepare-for-the-fly/information/baggage/dangerous-goods?tab=LithiumBatteries",
+      "date": null,
+      "type": "airline"
+    },
+    "airnz": {
+      "name": "Air New Zealand — Batteries and power banks",
+      "url": "https://www.airnewzealand.com/travelling-with-batteries-and-devices-on-planes",
+      "date": null,
+      "type": "airline"
+    },
+    "virginatlantic": {
+      "name": "Virgin Atlantic — Personal electronic devices, power banks",
+      "url": "https://www.virginatlantic.com/en-US/policies/personal-electronic-devices",
+      "date": null,
+      "type": "airline"
+    },
+    "virginaustralia": {
+      "name": "Virgin Australia — Batteries and power banks",
+      "url": "https://www.virginaustralia.com/us/en/travel-info/baggage/batteries/",
+      "date": null,
+      "type": "airline"
+    },
+    "jetstar": {
+      "name": "Jetstar — Dangerous goods, power banks",
+      "url": "https://www.jetstar.com/sg/en/help/dangerous-goods",
+      "date": null,
+      "type": "airline"
+    },
+    "jetblue": {
+      "name": "JetBlue — Batteries, power banks",
+      "url": "https://www.jetblue.com/help/batteries",
+      "date": null,
+      "type": "airline"
+    },
+    "cathay": {
+      "name": "Cathay Pacific — Travelling with power banks",
+      "url": "https://www.cathaypacific.com/cx/en_US/baggage/controlled-and-banned-items/lithium-batteries.html",
+      "date": null,
+      "type": "airline"
+    },
+    "china_3c": {
+      "name": "Beijing Municipal Government — China's 3C rule for power banks on domestic flights",
+      "url": "https://english.beijing.gov.cn/latest/news/202506/t20250628_4131163.html",
+      "date": "2025-06-28",
+      "type": "regulator"
+    },
+    "korea_2026": {
+      "name": "Korea.net — South Korea's power bank limits from 20 April 2026",
+      "url": "https://www.korea.net/NewsFocus/policies/view?articleId=290372",
+      "date": "2026-04-08",
+      "type": "regulator"
+    },
+    "japan_2026": {
+      "name": "Japan National Tourism Organization — Power bank rules from 24 April 2026",
+      "url": "https://www.japan.travel/en/ca/news/new-carry-on-power-bank-regulations-are-coming-into-effect-from-apr-24-2026-jst/",
+      "date": null,
+      "type": "regulator"
+    },
+    "hongkong_2025": {
+      "name": "Hong Kong Civil Aviation Department — Power banks on local airlines from 7 April 2025",
+      "url": "https://www.info.gov.hk/gia/general/202503/24/P2025032400518.htm",
+      "date": "2025-03-24",
+      "type": "regulator"
+    },
+    "caa_2026": {
+      "name": "UK Civil Aviation Authority — Power bank rules from 27 March 2026",
+      "url": "https://www.caa.co.uk/commercial-industry/airlines/dangerous-goods/changes-to-rules-on-the-carriage-of-lithium-cellsbatteries-and-power-banks/",
+      "date": "2026-03-27",
+      "type": "regulator"
+    },
+    "tsa": {
+      "name": "TSA — Power banks",
+      "url": "https://www.tsa.gov/travel/security-screening/whatcanibring/items/power-banks",
+      "date": null,
+      "type": "regulator"
     }
   },
   "models": [
@@ -554,17 +836,20 @@
       "id": "e33a",
       "brand": "Casely",
       "model": "E33A",
-      "name": "Wireless portable power bank",
-      "aliases": [],
+      "name": "Wireless portable power bank, also sold by Flaunt",
+      "aliases": [
+        "Flaunt E33A"
+      ],
       "issue": "recall",
       "scope": "all",
-      "date": "2026-04-16",
-      "description": "US CPSC reannounced the Casely E33A recall in April 2026, following an earlier 2025 recall.",
-      "descriptionEl": "Η CPSC επανέλαβε την ανάκληση του Casely E33A τον Απρίλιο 2026.",
+      "date": "2026-07-09",
+      "description": "Two US CPSC recalls cover model E33A: Casely (April 2025, repeated in April 2026 after a death) and the Flaunt MagSafe battery charger (July 2026). Every unit is covered.",
       "sources": [
-        "cpsc_casely"
+        "cpsc_casely",
+        "cpsc_flaunt"
       ],
-      "actionUrl": "https://www.cpsc.gov/Recalls/2026/Casely-Reannounces-Recall-of-Wireless-Portable-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards-One-Fatality-Reported-After-2025-Recall"
+      "actionUrl": "https://www.cpsc.gov/Recalls/2026/Casely-Reannounces-Recall-of-Wireless-Portable-Power-Banks-Due-to-Risk-of-Serious-Injury-or-Death-from-Fire-and-Burn-Hazards-One-Fatality-Reported-After-2025-Recall",
+      "nominalWh": 18.5
     },
     {
       "id": "w1056",
@@ -695,14 +980,427 @@
       "issue": "regulator-ban",
       "scope": "route-india",
       "date": "2026-09-29",
-      "description": "Nepal Airlines publishes an India-sector restriction for MOBIKINS MK-PB-04 citing DGCA AIC 14/2026. The primary DGCA circular has not been independently reviewed here; confirm applicability with your operating carrier.",
-      "descriptionEl": "Η Nepal Airlines δημοσιεύει περιορισμό για το MOBIKINS MK-PB-04 σε δρομολόγια Ινδίας, επικαλούμενη την DGCA AIC 14/2026. Η πρωτογενής εγκύκλιος δεν έχει επαληθευτεί ανεξάρτητα εδώ· επιβεβαιώστε με την αεροπορική σας.",
+      "description": "India's aviation authority (DGCA) has banned this model in cabin and checked baggage on every flight to, from or within India. Air India, flydubai and EGYPTAIR say so on their own pages. We have not read the DGCA circular itself.",
+      "descriptionEl": "Η αρχή πολιτικής αεροπορίας της Ινδίας (DGCA) έχει απαγορεύσει αυτό το μοντέλο σε καμπίνα και αποσκευές σε κάθε πτήση από, προς ή εντός Ινδίας. Το γράφουν η Air India, η flydubai και η EGYPTAIR στις σελίδες τους. Δεν έχουμε διαβάσει την ίδια την εγκύκλιο της DGCA.",
       "sources": [
+        "airindia",
         "airindia_mobikins",
         "nepal_mobikins"
       ],
       "actionUrl": "https://www.nepalairlines.com.np/notices/restriction-to-carry-mobikins-mk-pb-04-power-bank-in-india-sector",
       "evidenceStatus": "secondary-regulatory-report"
+    },
+    {
+      "aliases": [
+        "Super Off-Road Solar"
+      ],
+      "issue": "recall",
+      "id": "superoffroad",
+      "brand": "Spector & Co.",
+      "model": "Super Off-Road",
+      "name": "12,000 mAh solar wireless power bank",
+      "scope": "all",
+      "date": "2026-06-25",
+      "nominalWh": 44.4,
+      "description": "US CPSC recall of the Super Off-Road 12,000 mAh solar wireless power bank, about 7,400 units in the US and 4,964 in Canada, because the battery can overheat and swell. The notice gives no model number: look for the name.",
+      "sources": [
+        "cpsc_superoffroad"
+      ],
+      "actionUrl": "https://www.spectorandco.com/us/our-company/recall"
+    },
+    {
+      "aliases": [],
+      "issue": "recall",
+      "id": "vt103",
+      "brand": "VEEKTOMX",
+      "model": "VT103",
+      "name": "Mini portable charger",
+      "scope": "unit-mark",
+      "unitRule": "Recalled units have no serial number on the bottom right corner of the back.",
+      "date": "2026-04-09",
+      "description": "US CPSC recall of about 8,000 VEEKTOMX VT103 mini power banks sold on Amazon after three reports of fire. Only units without a serial number on the back are covered.",
+      "sources": [
+        "cpsc_veektomx"
+      ],
+      "actionUrl": "https://veektomx.com/"
+    },
+    {
+      "aliases": [
+        "2G520",
+        "2G505B",
+        "2G512B"
+      ],
+      "issue": "recall",
+      "id": "esr2g505",
+      "brand": "ESR",
+      "model": "2G505",
+      "name": "HaloLock wireless power bank",
+      "scope": "all",
+      "date": "2025-10-09",
+      "description": "US CPSC recall of the ESR HaloLock wireless power banks 2G505, 2G520, 2G505B and 2G512B, about 43,500 units in the US. The firm has 20 reports of the battery catching fire and exploding. The model number is printed on the right side.",
+      "sources": [
+        "cpsc_esr",
+        "cpsc_esr_first"
+      ],
+      "actionUrl": "https://www.esrtech.com/pages/recall"
+    },
+    {
+      "aliases": [
+        "BatPak 2F",
+        "BatPak 3F"
+      ],
+      "issue": "recall",
+      "id": "bp125",
+      "brand": "Kogalla",
+      "model": "BP125",
+      "name": "BatPak USB power bank",
+      "scope": "all",
+      "date": "2025-10-02",
+      "description": "US CPSC recall of about 2,400 Kogalla power banks, models BP125, BatPak 2F and BatPak 3F, also sold with Kogalla trail lights. The battery can overheat and catch fire even when not in use.",
+      "sources": [
+        "cpsc_kogalla"
+      ],
+      "actionUrl": "https://rtn.kogalla.com/pages/kogalla-recalls-batpak1-batpak-2f-batpak-3f"
+    },
+    {
+      "aliases": [
+        "IST-09991/W05"
+      ],
+      "issue": "recall",
+      "id": "ist09991",
+      "brand": "iStore",
+      "model": "IST-09991",
+      "name": "Magnetic wireless power bank 5000 mAh",
+      "scope": "all",
+      "date": "2025-07-17",
+      "nominalWh": 18.5,
+      "description": "US CPSC recall of the iStore magnetic wireless power bank IST-09991/W05, about 8,520 units in the US and 6,400 in Canada, after reports of overheating and exploding while charging.",
+      "sources": [
+        "cpsc_istore"
+      ],
+      "actionUrl": "https://istore.co/pages/battery-recall"
+    },
+    {
+      "aliases": [],
+      "issue": "recall",
+      "brand": "iWALK",
+      "scope": "serial-pattern",
+      "date": "2025-05-29",
+      "sources": [
+        "cpsc_iwalk"
+      ],
+      "actionUrl": "https://www.iwalk.net/recall.html",
+      "id": "mxb008",
+      "model": "MXB008",
+      "name": "Magnetic wireless power bank",
+      "unitRule": "The notice names 12 serial numbers, printed on the back.",
+      "serialPattern": "^(GK2309880|GK2309899|GK2310154|GK2310155|GK2310157|GK2310160|GK2310346|GK2311108|GK2311109|GK2311110|GK2311315|GK2311396)$",
+      "serialList": [
+        "GK2309880",
+        "GK2309899",
+        "GK2310154",
+        "GK2310155",
+        "GK2310157",
+        "GK2310160",
+        "GK2310346",
+        "GK2311108",
+        "GK2311109",
+        "GK2311110",
+        "GK2311315",
+        "GK2311396"
+      ],
+      "description": "US CPSC recall of iWALK magnetic wireless power banks, about 27,500 units with the DBL6000M and DBL6000P, after 15 reports of fire and 10 burn injuries. Only the serial numbers named in the notice are covered."
+    },
+    {
+      "aliases": [
+        "DBL6000P"
+      ],
+      "issue": "recall",
+      "brand": "iWALK",
+      "scope": "serial-pattern",
+      "date": "2025-05-29",
+      "sources": [
+        "cpsc_iwalk"
+      ],
+      "actionUrl": "https://www.iwalk.net/recall.html",
+      "id": "dbl6000m",
+      "model": "DBL6000M",
+      "name": "Magnetic wireless power bank with ring holder",
+      "unitRule": "The notice names 21 serial numbers, printed on the back.",
+      "serialPattern": "^(GK2309901|GK2309902|GK2309903|GK2310005|GK2310006|GK2310163|GK2310165|GK2311388|GK2312035|GK2312036|GK2312282|GK2312461|GK2312462|GK2312737|GK2312770|GK2401164|GK2401564|GK2403407|GK23081458|GK23081460|GK23081462)$",
+      "serialList": [
+        "GK2309901",
+        "GK2309902",
+        "GK2309903",
+        "GK2310005",
+        "GK2310006",
+        "GK2310163",
+        "GK2310165",
+        "GK2311388",
+        "GK2312035",
+        "GK2312036",
+        "GK2312282",
+        "GK2312461",
+        "GK2312462",
+        "GK2312737",
+        "GK2312770",
+        "GK2401164",
+        "GK2401564",
+        "GK2403407",
+        "GK23081458",
+        "GK23081460",
+        "GK23081462"
+      ],
+      "description": "US CPSC recall of the iWALK magnetic wireless power banks DBL6000M and DBL6000P, about 27,500 units with the MXB008, after 15 reports of fire and 10 burn injuries. Only the serial numbers named in the notice are covered."
+    },
+    {
+      "aliases": [],
+      "issue": "recall",
+      "id": "bs30kp365",
+      "brand": "Baseus",
+      "model": "BS-30KP365",
+      "name": "65W 30000mAh portable charger",
+      "scope": "serial-pattern",
+      "unitRule": "Recalled serial numbers end in a digit or the letter D. The replacement ends in A.",
+      "serialPattern": "[0-9D]$",
+      "date": "2025-05-01",
+      "nominalWh": 111,
+      "description": "US CPSC recall of about 55,380 Baseus 65W 30000mAh portable chargers sold on Amazon, after 72 reports of bulging and four of fire. At 3.7 V, 30,000 mAh is 111 Wh, which is over the 100 Wh flight limit as well.",
+      "sources": [
+        "cpsc_baseus_65w"
+      ],
+      "actionUrl": "https://www.baseus.com/pages/recall_select_BS-30KP365"
+    },
+    {
+      "aliases": [],
+      "issue": "recall",
+      "id": "zhxpb21",
+      "brand": "Velvet Caviar",
+      "model": "ZHX-PB21",
+      "name": "MagSafe wireless power pack 5,000 mAh",
+      "scope": "serial-pattern",
+      "unitRule": "Recalled units are marked PO-PP001 to PO-PP010 on the back, or have no PO number at all.",
+      "serialPattern": "^POPP0(0[1-9]|10)$",
+      "date": "2025-03-20",
+      "nominalWh": 18.5,
+      "description": "US CPSC recall of about 89,500 Velvet Caviar MagSafe power packs ZHX-PB21 by VC Group, after 19 reports of overheating or fire and 10 minor injuries.",
+      "sources": [
+        "cpsc_velvetcaviar"
+      ],
+      "actionUrl": "https://velvetcaviar.com/pages/magsafe-battery-pack-recall"
+    },
+    {
+      "aliases": [],
+      "issue": "recall",
+      "id": "bpd005",
+      "brand": "Belkin",
+      "model": "BPD005",
+      "name": "BoostCharge Pro watch charger power bank 10K",
+      "scope": "serial-prefix",
+      "serialPrefixes": [
+        "57V"
+      ],
+      "serialLength": 14,
+      "date": "2024-12-05",
+      "nominalWh": 37,
+      "description": "US CPSC recall of the Belkin BoostCharge Pro 10K power bank with a fast wireless charger for smart watches, about 4,000 units, after a report of a house fire. Recalled serial numbers have 14 characters and start with 57V.",
+      "sources": [
+        "cpsc_belkin_watch"
+      ],
+      "actionUrl": "https://www.belkin.com/bpd005recall"
+    },
+    {
+      "aliases": [
+        "Quad Lock MAG"
+      ],
+      "issue": "recall",
+      "id": "quadlockmag",
+      "brand": "Quad Lock",
+      "model": "MAG Battery Pack",
+      "name": "Wireless portable charger",
+      "scope": "all",
+      "date": "2024-11-07",
+      "description": "US CPSC recall of the Quad Lock MAG Battery Pack, about 13,700 units in the US, after 39 US reports of fire, smoking, melting or swelling. The notice names no serial numbers, so confirm a unit bought later with Quad Lock.",
+      "sources": [
+        "cpsc_quadlock"
+      ],
+      "actionUrl": "https://www.quadlockcase.net/recall"
+    },
+    {
+      "aliases": [],
+      "issue": "recall",
+      "brand": "IKEA",
+      "scope": "serial-pattern",
+      "date": "2024-08-15",
+      "sources": [
+        "cpsc_ikea"
+      ],
+      "actionUrl": "https://www.ikea.com/us/en/customer-service/product-support/recalls",
+      "id": "e2037",
+      "model": "E2037",
+      "name": "VARMFRONT power bank, one USB-A port",
+      "unitRule": "Recalled date codes on the back: 2318, 2319 or 2322.",
+      "serialPattern": "^(2318|2319|2322)$",
+      "description": "US CPSC recall of the blue IKEA VARMFRONT power banks because of a fire hazard. For model E2037 it covers the date codes 2318, 2319 and 2322. IKEA gives a replacement or a full refund without a receipt."
+    },
+    {
+      "aliases": [],
+      "issue": "recall",
+      "brand": "IKEA",
+      "scope": "serial-pattern",
+      "date": "2024-08-15",
+      "sources": [
+        "cpsc_ikea"
+      ],
+      "actionUrl": "https://www.ikea.com/us/en/customer-service/product-support/recalls",
+      "id": "e2038",
+      "model": "E2038",
+      "name": "VARMFRONT power bank, two USB-A ports",
+      "unitRule": "Recalled date codes on the back: 2313, 2316, 2318 or 2319.",
+      "serialPattern": "^(2313|2316|2318|2319)$",
+      "description": "US CPSC recall of the blue IKEA VARMFRONT power banks because of a fire hazard. For model E2038 it covers the date codes 2313, 2316, 2318 and 2319. IKEA gives a replacement or a full refund without a receipt."
+    },
+    {
+      "aliases": [
+        "PPCXW06",
+        "PPXCW06"
+      ],
+      "issue": "recall",
+      "id": "ppcxm06",
+      "brand": "Baseus",
+      "model": "PPCXM06",
+      "name": "20W magnetic wireless power bank",
+      "scope": "all",
+      "date": "2024-06-27",
+      "description": "US CPSC recall of about 132,000 Baseus magnetic wireless power banks PPCXM06 and PPCXW06, after 39 reports of fire and 13 burn injuries. Amazon also listed them as PPXCW06.",
+      "sources": [
+        "cpsc_baseus_mag"
+      ],
+      "actionUrl": "https://baseuspowerbankrecall.expertinquiry.com"
+    },
+    {
+      "aliases": [
+        "AO10FK-B",
+        "AO10FK-C",
+        "AO10FK"
+      ],
+      "issue": "recall",
+      "id": "ao10fk",
+      "brand": "myCharge",
+      "model": "AO10FK-A",
+      "name": "POWER HUB All-In-One 10,000 mAh",
+      "scope": "serial-pattern",
+      "unitRule": "The date code is on the wall prong. Recalled codes end in 21 or 22, or are 0123, 0923, 1523 or 1723.",
+      "serialPattern": "^([0-9]{2}(21|22)|(01|09|15|17)23)$",
+      "date": "2024-06-20",
+      "nominalWh": 37,
+      "description": "US CPSC recall of about 567,000 myCharge POWER HUB All-In-One portable chargers sold at Costco, models AO10FK-A, AO10FK-B and AO10FK-C, after 120 reports of overheating.",
+      "sources": [
+        "cpsc_mycharge"
+      ],
+      "actionUrl": "https://mycharge.com/pages/power-hub-all-in-one-recall"
+    },
+    {
+      "aliases": [
+        "40ALLG2WWW"
+      ],
+      "issue": "recall",
+      "id": "pblg2w",
+      "brand": "Lenovo",
+      "model": "PBLG2W",
+      "name": "USB-C laptop power bank 20,000 mAh",
+      "scope": "manufacture-range",
+      "start": "2022-01",
+      "end": "2022-06",
+      "date": "2023-11-22",
+      "nominalWh": 74,
+      "description": "US CPSC recall of the Lenovo USB-C laptop power bank PBLG2W (part number 40ALLG2WWW) made from January to June 2022, about 2,850 units in the US. The label shows the date as year/month, for example 22/03.",
+      "sources": [
+        "cpsc_lenovo"
+      ],
+      "actionUrl": "https://support.lenovo.com/solutions/HT515669"
+    },
+    {
+      "aliases": [],
+      "issue": "recall",
+      "id": "pwb1071",
+      "brand": "Ubio Labs",
+      "model": "PWB1071",
+      "name": "Power bank sold at Costco",
+      "scope": "all",
+      "date": "2023-08-17",
+      "description": "US CPSC recall of about 350,000 Ubio Labs power banks PWB1071 sold at Costco. One caught fire on a commercial flight. Ubio Labs no longer operates; Costco gives a full refund.",
+      "sources": [
+        "cpsc_ubio"
+      ],
+      "actionUrl": "https://www.costco.com/recalls.html"
+    },
+    {
+      "aliases": [],
+      "issue": "recall",
+      "id": "odb7",
+      "brand": "VRURC",
+      "model": "OD-B7",
+      "name": "Portable charger with cables and wall plug",
+      "scope": "all",
+      "date": "2023-07-06",
+      "description": "US CPSC recall of about 190,000 VRURC portable chargers OD-B7 sold on Amazon. One caught fire on a commercial flight and four flight attendants were taken to hospital for smoke inhalation.",
+      "sources": [
+        "cpsc_vrurc"
+      ],
+      "actionUrl": "https://www.vrurcpower.com/pages/safety-recall"
+    },
+    {
+      "aliases": [],
+      "issue": "recall",
+      "id": "a1366",
+      "brand": "Anker",
+      "model": "A1366",
+      "name": "535 Power Bank (PowerCore 20K)",
+      "scope": "all",
+      "date": "2023-03-09",
+      "nominalWh": 74,
+      "description": "US CPSC recall of about 42,000 Anker 535 power banks A1366, after 10 reports of overheating. The model number is on the back.",
+      "sources": [
+        "cpsc_anker_1366"
+      ],
+      "actionUrl": "https://www.anker.com/a1366-recall"
+    },
+    {
+      "aliases": [],
+      "issue": "recall",
+      "id": "hj307",
+      "brand": "HyperJuice",
+      "model": "HJ307",
+      "name": "130W USB-C battery pack",
+      "scope": "all",
+      "date": "2022-09-29",
+      "description": "US CPSC recall of about 13,700 HyperJuice 130W USB-C battery packs HJ307 by Hyper Products, after two reports of overheating with smoke and melting.",
+      "sources": [
+        "cpsc_hyperjuice"
+      ],
+      "actionUrl": "https://www.hypershop.com/pages/notices-and-recalls"
+    },
+    {
+      "aliases": [
+        "B00LRK8HJ8",
+        "B00LRK8I7O",
+        "B00LRK8IV0",
+        "B00LRK8JDC",
+        "B00ZQ4JQAA"
+      ],
+      "issue": "recall",
+      "id": "b00lrk8evo",
+      "brand": "AmazonBasics",
+      "model": "B00LRK8EVO",
+      "name": "Portable power banks, six versions",
+      "scope": "all",
+      "date": "2018-03-13",
+      "description": "US CPSC recall of about 260,000 AmazonBasics power banks in six versions from 2,000 to 16,100 mAh, after 53 reports of overheating. The product ID, for example B00LRK8EVO, is printed on the back.",
+      "sources": [
+        "cpsc_amazonbasics"
+      ],
+      "actionUrl": "https://amazonpowerbank.expertinquiry.com/"
     }
   ],
   "airlines": [
@@ -800,8 +1498,8 @@
       "recharge": "no",
       "coverage": "partial",
       "source": "easyjet",
-      "note": "100 Wh maximum from 1 January 2027 under the IATA rules; approval for 100–160 Wh applies only until 31 December 2026. Two power banks at most, each up to 160 Wh. For capacity over 100 Wh, confirm airline approval before travel; power bank use onboard is prohibited.",
-      "noteEl": "Έως 100 Wh από 1 Ιανουαρίου 2027 με τους κανόνες της IATA· η έγκριση για 100–160 Wh ισχύει μόνο έως 31 Δεκεμβρίου 2026. Έως δύο power banks των 160 Wh. Για πάνω από 100 Wh επιβεβαιώστε έγκριση πριν από την πτήση. Απαγορεύεται η χρήση onboard."
+      "note": "Two power banks at most, each up to 100 Wh: from 1 January 2027 the IATA rules forbid larger ones. easyJet's page, read on 25 December 2026, still accepted up to 160 Wh. Cabin only, and no use on board.",
+      "noteEl": "Έως δύο power banks, το καθένα έως 100 Wh: από 1 Ιανουαρίου 2027 οι κανόνες της IATA απαγορεύουν τα μεγαλύτερα. Μόνο στην καμπίνα, χωρίς χρήση κατά την πτήση."
     },
     {
       "id": "scoot",
@@ -816,8 +1514,8 @@
       "recharge": "no",
       "coverage": "full",
       "source": "scoot",
-      "note": "100 Wh maximum from 1 January 2027 under the IATA rules; approval for 100–160 Wh applies only until 31 December 2026. Two power banks at most. Up to 100 Wh without approval; over 100 through 160 Wh only with carrier approval. Neither use nor charging onboard.",
-      "noteEl": "Έως 100 Wh από 1 Ιανουαρίου 2027 με τους κανόνες της IATA· η έγκριση για 100–160 Wh ισχύει μόνο έως 31 Δεκεμβρίου 2026. Έως δύο power banks. Έως 100 Wh χωρίς έγκριση, πάνω από 100 έως 160 Wh με έγκριση. Απαγορεύεται χρήση και φόρτιση onboard."
+      "note": "Two power banks at most, each up to 100 Wh: from 1 January 2027 the IATA rules forbid larger ones. Scoot's advisory of April 2026 still described approval for 100–160 Wh. No use and no charging on board.",
+      "noteEl": "Έως δύο power banks, το καθένα έως 100 Wh: από 1 Ιανουαρίου 2027 οι κανόνες της IATA απαγορεύουν τα μεγαλύτερα. Χωρίς χρήση ή φόρτιση κατά την πτήση."
     },
     {
       "id": "indigo",
@@ -834,7 +1532,8 @@
       "source": "indigo",
       "homeNote": "India routes: see the MOBIKINS MK-PB-04 notice.",
       "note": "Partly checked. IndiGo's page gives at most 160 Wh per power bank and no use or charging in flight. We could not confirm how many you may carry or how approval works, so ask IndiGo. From 1 January 2027 the IATA rules allow at most 100 Wh.",
-      "noteEl": "Ελέγχθηκε μόνο ένα μέρος. Η σελίδα της IndiGo δίνει έως 160 Wh ανά power bank και όχι χρήση ή φόρτιση εν πτήσει. Δεν επιβεβαιώσαμε πόσα επιτρέπονται ούτε πώς δίνεται η έγκριση, οπότε ρώτησε την IndiGo. Από 1 Ιανουαρίου 2027 οι κανόνες της IATA επιτρέπουν έως 100 Wh."
+      "noteEl": "Ελέγχθηκε μόνο ένα μέρος. Η σελίδα της IndiGo δίνει έως 160 Wh ανά power bank και όχι χρήση ή φόρτιση εν πτήσει. Δεν επιβεβαιώσαμε πόσα επιτρέπονται ούτε πώς δίνεται η έγκριση, οπότε ρώτησε την IndiGo. Από 1 Ιανουαρίου 2027 οι κανόνες της IATA επιτρέπουν έως 100 Wh.",
+      "indiaCarrier": true
     },
     {
       "id": "vietnam",
@@ -874,8 +1573,8 @@
       ],
       "source": "airseoul_100wh",
       "homeNote": "Refuses recalled power banks and names PANTONE PBP-100 (3 October 2026).",
-      "note": "From 1 January 2027: up to two power banks of at most 100 Wh each, in the cabin only. Until then Air Seoul refuses those over 160 Wh, so ask it about anything between 100 and 160 Wh. It also refuses recalled power banks and names PANTONE PBP-100.",
-      "noteEl": "Από 1 Ιανουαρίου 2027: έως δύο power banks των 100 Wh το πολύ, μόνο στην καμπίνα. Έως τότε η Air Seoul αρνείται όσα ξεπερνούν τα 160 Wh· για 100 έως 160 Wh ρώτησε την εταιρεία. Αρνείται επίσης ανακληθέντα power banks, ονομαστικά το PANTONE PBP-100.",
+      "note": "Up to two power banks of at most 100 Wh each from 1 January 2027, in the cabin only. Air Seoul also refuses recalled power banks and names PANTONE PBP-100.",
+      "noteEl": "Από 1 Ιανουαρίου 2027 έως δύο power banks, το καθένα έως 100 Wh, μόνο στην καμπίνα. Αρνείται επίσης power banks που έχουν ανακληθεί, όπως το PANTONE PBP-100.",
       "recallSource": "airseoul"
     },
     {
@@ -929,8 +1628,8 @@
       "recharge": "no",
       "coverage": "full",
       "source": "klm26",
-      "note": "100 Wh maximum from 1 January 2027 under the IATA rules; approval for 100–160 Wh applies only until 31 December 2026. Up to two power banks in cabin baggage. Above 100 through 160 Wh requires airline approval; no onboard use or charging, and do not use overhead bins.",
-      "noteEl": "Έως 100 Wh από 1 Ιανουαρίου 2027 με τους κανόνες της IATA· η έγκριση για 100–160 Wh ισχύει μόνο έως 31 Δεκεμβρίου 2026. Έως δύο power banks στην καμπίνα. Πάνω από 100 έως 160 Wh με έγκριση. Απαγορεύεται χρήση και φόρτιση εν πτήσει ή αποθήκευση στο ντουλάπι."
+      "note": "Two power banks at most, each up to 100 Wh: from 1 January 2027 the IATA rules forbid larger ones. KLM's page, read on 17 November 2026, still described permission for 100–160 Wh. Cabin only, not in the overhead bins. No use and no charging on board.",
+      "noteEl": "Έως δύο power banks, το καθένα έως 100 Wh: από 1 Ιανουαρίου 2027 οι κανόνες της IATA απαγορεύουν τα μεγαλύτερα. Όχι στα ντουλάπια, χωρίς χρήση ή φόρτιση κατά την πτήση."
     },
     {
       "id": "singapore",
@@ -945,8 +1644,8 @@
       "recharge": "no",
       "coverage": "full",
       "source": "sia26",
-      "note": "100 Wh maximum from 1 January 2027 under the IATA rules; approval for 100–160 Wh applies only until 31 December 2026. Up to two power banks. Up to 100 Wh without approval; above 100 through 160 Wh requires approval. No onboard use or charging.",
-      "noteEl": "Έως 100 Wh από 1 Ιανουαρίου 2027 με τους κανόνες της IATA· η έγκριση για 100–160 Wh ισχύει μόνο έως 31 Δεκεμβρίου 2026. Έως δύο power banks: 100 Wh χωρίς έγκριση· πάνω από 100 έως 160 Wh μόνο με έγκριση. Όχι χρήση ή φόρτιση εν πτήσει."
+      "note": "Two power banks at most, each up to 100 Wh: from 1 January 2027 the IATA rules forbid larger ones. The airline's page, read on 17 November 2026, still described approval for 100–160 Wh. No use and no charging on board.",
+      "noteEl": "Έως δύο power banks, το καθένα έως 100 Wh: από 1 Ιανουαρίου 2027 οι κανόνες της IATA απαγορεύουν τα μεγαλύτερα. Χωρίς χρήση ή φόρτιση κατά την πτήση."
     },
     {
       "id": "qantas",
@@ -956,27 +1655,13 @@
       "limit": 2,
       "maxWh": 100,
       "maxExclusive": false,
-      "large": "ask",
+      "large": "no",
       "use": "no",
       "recharge": "no",
       "coverage": "partial",
       "source": "qantas26",
-      "note": "Two power banks at most, each up to 100 Wh, in the cabin only. Do not use or charge them on board. For flights before 1 January 2027, Qantas says two different things about power banks over 100 Wh: ask Qantas before you take one. From that date they are not allowed.",
-      "noteEl": "Έως δύο power banks, έως 100 Wh το καθένα, μόνο στην καμπίνα. Όχι χρήση ή φόρτιση εν πτήσει. Για πτήσεις πριν από την 1 Ιανουαρίου 2027 η Qantas γράφει δύο διαφορετικά πράγματα για power banks πάνω από 100 Wh: ρώτησε την Qantas πριν πάρεις ένα. Από εκείνη την ημέρα δεν επιτρέπονται.",
-      "homeNote": "Qantas says two different things about larger ones before 1 January 2027, so ask Qantas.",
-      "conflict": {
-        "text": "Qantas contradicts itself on power banks over 100 Wh. The notice at the top of its page says they are prohibited from 1 January 2027. The section further down says they are not permitted and gives no date. For a flight before 1 January 2027, ask Qantas. For a flight from that date on, both places say no.",
-        "places": [
-          {
-            "label": "Notice at the top of the Qantas page: prohibited from 1 January 2027",
-            "url": "https://www.qantas.com/en-us/baggage/dangerous-goods/spare-batteries-and-powerbanks"
-          },
-          {
-            "label": "Section “Power bank - not exceeding 100Wh”: over 100 Wh not permitted",
-            "url": "https://www.qantas.com/en-us/baggage/dangerous-goods/spare-batteries-and-powerbanks#power-bank-not-exceeding-100Wh"
-          }
-        ]
-      }
+      "note": "Two power banks at most, each up to 100 Wh, in the cabin only. Larger ones are prohibited from 1 January 2027. No use and no charging on board.",
+      "noteEl": "Έως δύο power banks, το καθένα έως 100 Wh, μόνο στην καμπίνα. Τα μεγαλύτερα απαγορεύονται από 1 Ιανουαρίου 2027. Χωρίς χρήση ή φόρτιση κατά την πτήση."
     },
     {
       "id": "etihad",
@@ -1024,8 +1709,8 @@
       "recharge": "no",
       "coverage": "partial",
       "source": "korean26",
-      "note": "100 Wh maximum from 1 January 2027 under the IATA rules; approval for 100–160 Wh applies only until 31 December 2026. Two power banks max; 100–160 Wh requires approval. Carry-on only, protect terminals, and keep accessible. Verify route departure-specific restrictions.",
-      "noteEl": "Έως 100 Wh από 1 Ιανουαρίου 2027 με τους κανόνες της IATA· η έγκριση για 100–160 Wh ισχύει μόνο έως 31 Δεκεμβρίου 2026. Έως δύο power banks· 100–160 Wh μόνο με έγκριση. Μόνο χειραποσκευή. Ελέγξτε κανόνες αεροδρομίου αναχώρησης."
+      "note": "Two power banks at most, each up to 100 Wh: from 1 January 2027 the IATA rules forbid larger ones. The airline's page, read on 17 November 2026, still described approval for 100–160 Wh. Carry-on only, terminals protected, within reach. No use and no charging on board.",
+      "noteEl": "Έως δύο power banks, το καθένα έως 100 Wh: από 1 Ιανουαρίου 2027 οι κανόνες της IATA απαγορεύουν τα μεγαλύτερα. Μόνο στην καμπίνα, χωρίς χρήση ή φόρτιση κατά την πτήση."
     },
     {
       "id": "airfrance",
@@ -1033,14 +1718,14 @@
       "short": "Air France",
       "iata": "AF",
       "limit": 2,
-      "maxWh": 160,
+      "maxWh": 100,
       "maxExclusive": false,
-      "large": "approval",
-      "use": "unconfirmed",
-      "recharge": "unconfirmed",
+      "large": "ask",
+      "use": "no",
+      "recharge": "no",
       "coverage": "partial",
-      "source": "airfrance26",
-      "note": "Not checked. Our older record says power banks of 100–160 Wh need approval before the flight. We could not read Air France's page, so ask Air France. From 1 January 2027 the IATA rules allow at most 100 Wh.",
+      "source": "airfrance_items",
+      "note": "Power banks in the cabin only, close to you and never in the overhead bins. No use and no charging on board. The page gives no number for power banks up to 100 Wh, so the ICAO maximum of two applies. Its two-item allowance for 100–160 Wh is overtaken by the IATA limit of 100 Wh from 1 January 2027.",
       "noteEl": "Δεν ελέγχθηκε. Η παλιότερη εγγραφή μας λέει ότι power banks 100–160 Wh θέλουν έγκριση πριν από την πτήση. Δεν μπορέσαμε να διαβάσουμε τη σελίδα της Air France, οπότε ρώτησέ την. Από 1 Ιανουαρίου 2027 οι κανόνες της IATA επιτρέπουν έως 100 Wh."
     },
     {
@@ -1062,17 +1747,17 @@
     {
       "id": "delta",
       "name": "Delta Air Lines",
-      "short": "Delta Air Lines",
+      "short": "Delta",
       "iata": "DL",
-      "limit": null,
-      "maxWh": null,
+      "limit": 2,
+      "maxWh": 100,
       "maxExclusive": false,
-      "large": "unknown",
-      "use": "unconfirmed",
-      "recharge": "unconfirmed",
-      "coverage": "link-only",
-      "source": "delta26",
-      "note": "Official Delta guidance restricts spare lithium batteries to carry-on and bans damaged or recalled batteries. Exact 2026 power-bank quantities not independently verified here.",
+      "large": "no",
+      "use": "restricted",
+      "recharge": "no",
+      "coverage": "full",
+      "source": "delta_battery",
+      "note": "Two power banks per person, each up to 100 Wh, with no exceptions. Cabin only and not in the overhead bin. Do not charge a device from it during taxi, take-off and landing, and never recharge the power bank itself on board.",
       "noteEl": "Οι εφεδρικές μπαταρίες επιτρέπονται μόνο στην καμπίνα· απαγορεύονται ανακληθείσες. Δεν έχει επιβεβαιωθεί εδώ αριθμητικό όριο."
     },
     {
@@ -1090,9 +1775,339 @@
       "source": "turkish26",
       "note": "Official Turkish Airlines restrictions page covers lithium batteries. Confirm exact power-bank limits directly before travel; this record does not certify them.",
       "noteEl": "Η επίσημη σελίδα περιλαμβάνει μπαταρίες λιθίου. Επιβεβαιώστε τα ειδικά όρια power bank απευθείας από την εταιρεία."
+    },
+    {
+      "id": "american",
+      "name": "American Airlines",
+      "short": "American",
+      "iata": "AA",
+      "limit": 2,
+      "maxWh": 100,
+      "maxExclusive": false,
+      "large": "no",
+      "use": "yes",
+      "recharge": "no",
+      "coverage": "full",
+      "source": "american",
+      "note": "Two portable chargers per passenger, each up to 100 Wh, in the cabin only. You may use one if it stays within reach and visible. Do not recharge it from the seat outlet and do not put it in the overhead bin."
+    },
+    {
+      "id": "airindia",
+      "name": "Air India",
+      "short": "Air India",
+      "iata": "AI",
+      "limit": 2,
+      "maxWh": 100,
+      "maxExclusive": false,
+      "large": "no",
+      "use": "no",
+      "recharge": "no",
+      "coverage": "full",
+      "source": "airindia",
+      "indiaCarrier": true,
+      "bannedModels": [
+        "mkpb04"
+      ],
+      "homeNote": "Refuses the MOBIKINS MK-PB-04 on every flight to, from or within India.",
+      "note": "Two power banks per passenger, each up to 100 Wh, in hand baggage only and not in the overhead bins. No use and no charging on board. The MOBIKINS MK-PB-04 is refused on every flight to, from or within India."
+    },
+    {
+      "id": "iberia",
+      "name": "Iberia",
+      "short": "Iberia",
+      "iata": "IB",
+      "limit": 2,
+      "maxWh": 100,
+      "maxExclusive": false,
+      "large": "no",
+      "use": "no",
+      "recharge": "unconfirmed",
+      "coverage": "partial",
+      "source": "iberia",
+      "note": "Two power banks per passenger, each up to 100 Wh, in the cabin only. Not in the overhead lockers and not for use on board. The page does not mention recharging them; the ICAO rule forbids that on every airline."
+    },
+    {
+      "id": "finnair",
+      "name": "Finnair",
+      "short": "Finnair",
+      "iata": "AY",
+      "limit": 2,
+      "maxWh": 100,
+      "maxExclusive": false,
+      "large": "no",
+      "use": "no",
+      "recharge": "no",
+      "coverage": "full",
+      "source": "finnair",
+      "note": "Up to two power banks, each up to 100 Wh, since 24 June 2026. Cabin only, visible and within reach, not in the overhead bin. No use and no charging from the moment you board until you leave the aircraft."
+    },
+    {
+      "id": "tap",
+      "name": "TAP Air Portugal",
+      "short": "TAP",
+      "iata": "TP",
+      "limit": 2,
+      "maxWh": 100,
+      "maxExclusive": false,
+      "large": "no",
+      "use": "no",
+      "recharge": "no",
+      "coverage": "full",
+      "source": "tap",
+      "note": "Two power banks per passenger, each up to 100 Wh, in hand luggage only. No use and no charging at any stage of the flight. Keep them under the seat in front or in the seat pocket."
+    },
+    {
+      "id": "flydubai",
+      "name": "flydubai",
+      "short": "flydubai",
+      "iata": "FZ",
+      "limit": 1,
+      "maxWh": 100,
+      "maxExclusive": false,
+      "large": "no",
+      "use": "no",
+      "recharge": "no",
+      "coverage": "full",
+      "source": "flydubai",
+      "homeNote": "Refuses the MOBIKINS MK-PB-04 on flights to and from India.",
+      "note": "One power bank per passenger, up to 100 Wh, with the Wh rating marked on it. Switched off, in hand baggage only and not in the overhead lockers. No use and no charging on board. The MOBIKINS MK-PB-04 is refused on flights to and from India."
+    },
+    {
+      "id": "ethiopian",
+      "name": "Ethiopian Airlines",
+      "short": "Ethiopian",
+      "iata": "ET",
+      "limit": 2,
+      "maxWh": 100,
+      "maxExclusive": false,
+      "large": "no",
+      "use": "no",
+      "recharge": "no",
+      "coverage": "partial",
+      "source": "ethiopian",
+      "homeNote": "Its page speaks of an aggregate of 100 Wh, which may mean both power banks together.",
+      "note": "Two power banks per person, none over 100 Wh, in the cabin only. The page speaks of an aggregate of 100 Wh, which may mean both together, so ask Ethiopian if you carry two large ones. No use and no charging on board."
+    },
+    {
+      "id": "egyptair",
+      "name": "EGYPTAIR",
+      "short": "EGYPTAIR",
+      "iata": "MS",
+      "limit": 1,
+      "maxWh": 100,
+      "maxExclusive": false,
+      "large": "no",
+      "use": "no",
+      "recharge": "no",
+      "coverage": "full",
+      "source": "egyptair",
+      "bannedModels": [
+        "a1257",
+        "a1647",
+        "a1652",
+        "a1689"
+      ],
+      "homeNote": "Refuses the Anker models A1257, A1647, A1652 and A1689, and power banks with no printed capacity.",
+      "note": "One power bank per passenger, up to 100 Wh, with its capacity printed on it. Cabin only, in the seat pocket or under the seat. No use and no charging on board. EGYPTAIR refuses the Anker models A1257, A1647, A1652 and A1689 in the cabin and in the hold, and the MOBIKINS MK-PB-04 on flights to, from or within India."
+    },
+    {
+      "id": "latam",
+      "name": "LATAM Airlines",
+      "short": "LATAM",
+      "iata": "LA",
+      "limit": 2,
+      "maxWh": 100,
+      "maxExclusive": false,
+      "large": "no",
+      "use": "no",
+      "recharge": "no",
+      "coverage": "full",
+      "source": "latam",
+      "note": "Two power banks per passenger, each up to 100 Wh, in hand luggage only. During the whole flight they stay in the seat pocket. No use and no charging on board. Read on LATAM's page in Spanish."
+    },
+    {
+      "id": "saa",
+      "name": "South African Airways",
+      "short": "SAA",
+      "iata": "SA",
+      "limit": 2,
+      "maxWh": 100,
+      "maxExclusive": false,
+      "large": "no",
+      "use": "restricted",
+      "recharge": "no",
+      "coverage": "full",
+      "source": "saa",
+      "note": "Two power banks at most, each up to 100 Wh, in the cabin only. Do not power a device from it during taxi, take-off or landing, and do not recharge the power bank from the seat supply."
+    },
+    {
+      "id": "malaysia",
+      "name": "Malaysia Airlines",
+      "short": "Malaysia Airlines",
+      "iata": "MH",
+      "limit": 2,
+      "maxWh": 160,
+      "maxExclusive": false,
+      "large": "approval",
+      "use": "no",
+      "recharge": "no",
+      "coverage": "full",
+      "source": "malaysia",
+      "note": "Two power banks per passenger, each up to 100 Wh: from 1 January 2027 the IATA rules forbid larger ones. The airline's page, read on 31 December 2026, still described approval for 100–160 Wh. Cabin only. No use and no charging on board."
+    },
+    {
+      "id": "airmauritius",
+      "name": "Air Mauritius",
+      "short": "Air Mauritius",
+      "iata": "MK",
+      "limit": 1,
+      "maxWh": 100,
+      "maxExclusive": false,
+      "large": "no",
+      "use": "no",
+      "recharge": "no",
+      "coverage": "full",
+      "source": "airmauritius",
+      "note": "One power bank per passenger, up to 100 Wh, in the cabin only. No use and no charging on board. Never in the overhead compartment."
+    },
+    {
+      "id": "eva",
+      "name": "EVA Air",
+      "short": "EVA Air",
+      "iata": "BR",
+      "limit": 2,
+      "maxWh": 100,
+      "maxExclusive": false,
+      "large": "no",
+      "use": "no",
+      "recharge": "no",
+      "coverage": "full",
+      "banRecalled": true,
+      "source": "eva",
+      "homeNote": "Refuses recalled power banks and power banks without a readable rating.",
+      "note": "Two power banks per person, each up to 100 Wh from 1 January 2027, in the cabin only and not in the overhead bins. No use and no charging on board. EVA Air refuses power banks without a readable rating and batteries recalled by their maker."
+    },
+    {
+      "id": "chinaairlines",
+      "name": "China Airlines",
+      "short": "China Airlines",
+      "iata": "CI",
+      "limit": 2,
+      "maxWh": 100,
+      "maxExclusive": false,
+      "large": "no",
+      "use": "unconfirmed",
+      "recharge": "unconfirmed",
+      "coverage": "partial",
+      "source": "chinaairlines",
+      "note": "Two power banks per person, each up to 100 Wh, in carry-on baggage only. Above 100 Wh they are not allowed as baggage at all. We found no rule on this page about using one in flight, so ask the crew."
+    },
+    {
+      "id": "airnz",
+      "name": "Air New Zealand",
+      "short": "Air New Zealand",
+      "iata": "NZ",
+      "limit": 2,
+      "maxWh": 100,
+      "maxExclusive": false,
+      "large": "no",
+      "use": "restricted",
+      "recharge": "no",
+      "coverage": "full",
+      "source": "airnz",
+      "note": "Two power banks, each up to 100 Wh, in the cabin only and not in the overhead lockers. Do not power a device from it during taxi, take-off and landing, and do not recharge the power bank on board."
+    },
+    {
+      "id": "virginatlantic",
+      "name": "Virgin Atlantic",
+      "short": "Virgin Atlantic",
+      "iata": "VS",
+      "limit": 2,
+      "maxWh": 160,
+      "maxExclusive": false,
+      "large": "approval",
+      "use": "no",
+      "recharge": "no",
+      "coverage": "full",
+      "source": "virginatlantic",
+      "note": "Two power banks per passenger, each up to 100 Wh: from 1 January 2027 the IATA rules forbid larger ones. The airline's page, read on 31 December 2026, still described approval for 100–160 Wh. Cabin only, not in the overhead lockers. No use and no charging on board."
+    },
+    {
+      "id": "virginaustralia",
+      "name": "Virgin Australia",
+      "short": "Virgin Australia",
+      "iata": "VA",
+      "limit": 2,
+      "maxWh": 100,
+      "maxExclusive": false,
+      "large": "no",
+      "use": "no",
+      "recharge": "no",
+      "coverage": "full",
+      "banRecalled": true,
+      "source": "virginaustralia",
+      "homeNote": "Refuses power banks that are unlabelled, damaged or subject to a recall.",
+      "note": "Two power banks per person, each up to 100 Wh from 1 January 2027, in the cabin only and not in the overhead lockers. No use and no charging on board. Virgin Australia refuses power banks that are unlabelled, damaged or subject to a product recall."
+    },
+    {
+      "id": "jetstar",
+      "name": "Jetstar",
+      "short": "Jetstar",
+      "iata": "JQ",
+      "limit": 2,
+      "maxWh": 100,
+      "maxExclusive": false,
+      "large": "no",
+      "use": "no",
+      "recharge": "no",
+      "coverage": "full",
+      "source": "jetstar",
+      "note": "Two power banks per passenger, each up to 100 Wh, in carry-on baggage only and within reach. Larger ones are prohibited on Jetstar Airways and Jetstar Japan from 1 January 2027. No use and no charging on board."
+    },
+    {
+      "id": "jetblue",
+      "name": "JetBlue",
+      "short": "JetBlue",
+      "iata": "B6",
+      "limit": 2,
+      "maxWh": 100,
+      "maxExclusive": false,
+      "large": "unknown",
+      "use": "no",
+      "recharge": "no",
+      "coverage": "partial",
+      "whBasis": "iata",
+      "source": "jetblue",
+      "note": "Two power banks per customer, in the cabin only and not in the overhead compartments. JetBlue says you must not recharge them from the seat and should not use them to power other devices. Its power bank section gives no Wh limit, so the IATA limit of 100 Wh is shown here."
+    },
+    {
+      "id": "cathay",
+      "name": "Cathay Pacific",
+      "short": "Cathay Pacific",
+      "iata": "CX",
+      "limit": 2,
+      "maxWh": 100,
+      "maxExclusive": false,
+      "large": "unknown",
+      "use": "no",
+      "recharge": "no",
+      "coverage": "partial",
+      "whBasis": "iata",
+      "source": "cathay",
+      "note": "Two power banks per passenger, under the seat in front of you and never in the overhead compartments. Hong Kong law forbids using or charging them on board. The power bank section gives no Wh limit, so the IATA limit of 100 Wh is shown here."
     }
   ],
   "updates": [
+    {
+      "date": "2027-01-01",
+      "title": "IATA: nothing over 100 Wh from 1 January 2027",
+      "description": "The 68th edition of the IATA Dangerous Goods Regulations forbids power banks over 100 Wh for passengers and crew, with or without airline approval. No airline may allow more than two.",
+      "source": "iata_dgr68",
+      "model": null,
+      "kind": "carrier",
+      "tag": "IATA Rule",
+      "airline": null
+    },
     {
       "date": "2026-12-24",
       "title": "Air Seoul: nothing over 100 Wh from 1 January 2027",
@@ -1100,7 +2115,10 @@
       "description": "Up to two power banks of at most 100 Wh each, in the cabin only. Until 31 December 2026 the airline drew the line at 160 Wh.",
       "descriptionEl": "Έως δύο power banks των 100 Wh το πολύ, μόνο στην καμπίνα. Έως 31 Δεκεμβρίου 2026 το όριο ήταν τα 160 Wh.",
       "source": "airseoul_100wh",
-      "model": null
+      "model": null,
+      "kind": "carrier",
+      "tag": "Carrier Rule",
+      "airline": "airseoul"
     },
     {
       "date": "2026-12-10",
@@ -1109,7 +2127,10 @@
       "description": "Eight models, HAL-PBK-0060 to 0064 and 0085 to 0087, about 101,270 units. CPSC counts ten reports of overheating or fire. The company replaces them for free.",
       "descriptionEl": "Οκτώ μοντέλα, HAL-PBK-0060 έως 0064 και 0085 έως 0087, περίπου 101.270 συσκευές. Η CPSC μετρά δέκα αναφορές για υπερθέρμανση ή φωτιά. Η εταιρεία τα αντικαθιστά δωρεάν.",
       "source": "cpsc_halo",
-      "model": "halpbk0060"
+      "model": "halpbk0060",
+      "kind": "recall",
+      "tag": "CPSC Recall",
+      "airline": null
     },
     {
       "date": "2026-10-29",
@@ -1118,7 +2139,10 @@
       "description": "CPSC notice identifies affected units without a date code, sold by Mitrytech.",
       "descriptionEl": "Η CPSC προσδιορίζει συσκευές χωρίς κωδικό ημερομηνίας από Mitrytech.",
       "source": "cpsc_haiara",
-      "model": "w5pro"
+      "model": "w5pro",
+      "kind": "recall",
+      "tag": "CPSC Recall",
+      "airline": null
     },
     {
       "date": "2026-10-14",
@@ -1126,8 +2150,11 @@
       "titleEl": "Απαγόρευση Ινδίας: MOBIKINS MK-PB-04",
       "description": "Carrier reporting cites DGCA AIC 14/2026 for this model on India routes. Primary regulatory applicability has not been independently verified here.",
       "descriptionEl": "Η εγκύκλιος DGCA AIC 14/2026 απαγορεύει το μοντέλο σε δρομολόγια Ινδίας.",
-      "source": "airindia_mobikins",
-      "model": "mkpb04"
+      "source": "airindia",
+      "model": "mkpb04",
+      "kind": "carrier",
+      "tag": "India Route",
+      "airline": null
     },
     {
       "date": "2026-10-05",
@@ -1136,7 +2163,10 @@
       "description": "Carrier warns that recalled power banks cannot travel in cabin or hold.",
       "descriptionEl": "Η εταιρεία απαγορεύει μεταφορά ανακληθέντων power banks.",
       "source": "skyangkor",
-      "model": "pbp100"
+      "model": "pbp100",
+      "kind": "carrier",
+      "tag": "Carrier Ban",
+      "airline": null
     },
     {
       "date": "2026-10-03",
@@ -1145,7 +2175,10 @@
       "description": "Carrier notice names PANTONE PBP-100 as a principal affected model.",
       "descriptionEl": "Η ανακοίνωση αναφέρει συγκεκριμένα το PANTONE PBP-100.",
       "source": "airseoul",
-      "model": "pbp100"
+      "model": "pbp100",
+      "kind": "carrier",
+      "tag": "Carrier Ban",
+      "airline": null
     },
     {
       "date": "2026-09-24",
@@ -1154,7 +2187,10 @@
       "description": "CPSC lists explosion and fire hazards for this model.",
       "descriptionEl": "Η CPSC αναφέρει κίνδυνο έκρηξης και φωτιάς.",
       "source": "cpsc_newdery",
-      "model": "zhxpb22"
+      "model": "zhxpb22",
+      "kind": "recall",
+      "tag": "CPSC Recall",
+      "airline": null
     },
     {
       "date": "2026-09-08",
@@ -1163,12 +2199,65 @@
       "description": "AEGEAN reports enhanced checks for power banks inside checked baggage from 8 September.",
       "descriptionEl": "Η AEGEAN ενημερώνει για αυξημένους ελέγχους σε παραδοτέες αποσκευές από 8/9.",
       "source": "aegean",
-      "model": null
+      "model": null,
+      "kind": "airport",
+      "tag": "Airport Screening",
+      "airline": "aegean"
+    },
+    {
+      "date": "2026-07-09",
+      "title": "Flaunt MagSafe battery charger E33A recalled",
+      "description": "Five reports of overheating and fire, two with burns. It has the same model number, E33A, as the recalled Casely power bank.",
+      "source": "cpsc_flaunt",
+      "model": "e33a",
+      "kind": "recall",
+      "tag": "CPSC Recall",
+      "airline": null
+    },
+    {
+      "date": "2026-06-25",
+      "title": "Super Off-Road solar power bank recalled",
+      "description": "The battery of this 12,000 mAh power bank can overheat and swell. The importer Spector & Co. gives a full refund.",
+      "source": "cpsc_superoffroad",
+      "model": "superoffroad",
+      "kind": "recall",
+      "tag": "CPSC Recall",
+      "airline": null
+    },
+    {
+      "date": "2026-04-09",
+      "title": "VEEKTOMX VT103 recall",
+      "description": "Units without a serial number on the back are covered. CPSC lists three reports of fire.",
+      "source": "cpsc_veektomx",
+      "model": "vt103",
+      "kind": "recall",
+      "tag": "CPSC Recall",
+      "airline": null
+    },
+    {
+      "date": "2025-11-13",
+      "title": "Belkin BPB002 & PB0003 recall",
+      "description": "Power banks recalled for fire and burn hazards. For the BPB002, serial numbers of 14 characters that start with 35S are affected.",
+      "source": "cpsc_belkin",
+      "model": "bpb002",
+      "kind": "recall",
+      "tag": "CPSC / Global",
+      "airline": null
+    },
+    {
+      "date": "2025-06-12",
+      "title": "Anker PowerCore 10000 (A1263) recall",
+      "description": "More than 1.1 million units in the US, because of fire and burn hazards. Check your serial number with Anker.",
+      "source": "cpsc_anker_1263",
+      "model": "a1263",
+      "kind": "recall",
+      "tag": "CPSC Recall",
+      "airline": null
     }
   ],
   "provenance": {
-    "snapshotAsOf": "2026-12-25",
-    "lastManualReview": "2026-12-25",
+    "snapshotAsOf": "2026-12-31",
+    "lastManualReview": "2026-12-31",
     "continuousMonitoring": false,
     "authorityOrder": [
       "regulator",
@@ -1177,14 +2266,14 @@
       "news"
     ],
     "limitations": [
-      "Partial model coverage",
+      "Recalls: every US CPSC power bank recall with a model number or product name since 2022, and selected older and foreign ones. Other countries are not searched systematically",
       "Manufacturer serial/batch decisions require their own official checker",
       "Some airline policies have partial coverage, and some airline sites refuse automatic reading",
       "No automatic data updates from regulators or airlines"
     ],
-    "release": "2026-12-25",
+    "release": "2026-12-31",
     "cpsc_api": "No live CPSC lookup is implemented in this app.",
-    "airline_reviews": "Seven airlines were read again on 2026-12-25. The other records keep the date of their last real check, see evidence-audit.json."
+    "airline_reviews": "Twenty-two airline pages were read for the first time, or again, on 2026-12-31. The other records keep the date of their last real check, see evidence-audit.json."
   },
   "dataModes": {
     "curatedRegistry": "static source-reviewed records",
