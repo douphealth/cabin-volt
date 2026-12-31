@@ -18,7 +18,7 @@ const FAQ: QA[] = [
   { q: "How many mAh is 100Wh?", a: `About ${mahFor(100).toLocaleString("en")} mAh at a 3.7 V cell voltage, or about ${mahFor(100, 3.6).toLocaleString("en")} mAh at 3.6 V. Divide 100,000 by the cell voltage to work it out.` },
   { q: "Can I take a 100Wh power bank on a plane?", a: "Yes, in carry-on. A power bank of up to 100 Wh needs no airline approval on most airlines, but some ask for less than 100 Wh. From 1 January 2027 the IATA rules forbid anything larger. Power banks are not allowed in checked luggage." },
   { q: "Is a 27,000 mAh power bank under 100Wh?", a: `At 3.7 V, 27,000 mAh is about ${whFrom(27000)} Wh, just under 100 Wh. Many makers stop at 26,800 mAh or 25,600 mAh to stay clearly under the limit.` },
-  { q: "Why are so many power banks rated 99Wh?", a: "Because 100 Wh is the line in the flight rules. Until 31 December 2026 a larger power bank needs airline approval, and from 1 January 2027 it is not allowed. A 99 Wh power bank stays under the line." },
+  { q: "Why are so many power banks rated 99Wh?", a: "Because 100 Wh is the line in the flight rules: from 1 January 2027 the IATA rules forbid anything larger. A 99 Wh power bank stays under the line, also on airlines that ask for less than 100 Wh." },
 ];
 
 export const Route = createFileRoute("/100wh-power-banks")({
@@ -38,7 +38,7 @@ function Page() {
       <section className="mx-auto max-w-6xl px-5 grid gap-8 md:grid-cols-2">
         <div>
           <h2 className="font-display text-2xl font-semibold">Why 100Wh matters</h2>
-          <p className="mt-3 text-muted-foreground leading-relaxed">Aviation rules measure batteries in watt-hours, not mAh, because watt-hours reflect the stored energy whatever the cell voltage. Up to 100 Wh needs no airline approval on most airlines. Until 31 December 2026, 101–160 Wh can travel with airline approval. From 1 January 2027 the IATA rules forbid power banks over 100 Wh.</p>
+          <p className="mt-3 text-muted-foreground leading-relaxed">Aviation rules measure batteries in watt-hours, not mAh, because watt-hours reflect the stored energy whatever the cell voltage. Up to 100 Wh needs no airline approval on most airlines. From 1 January 2027 the IATA rules forbid power banks over 100 Wh. The airline approval that 101–160 Wh needed before no longer helps. <Link to="/power-bank-rules-2027" className="text-primary hover:underline">What changed →</Link></p>
           <p className="mt-3 text-muted-foreground leading-relaxed">That is why so many large power banks are rated 99 Wh, or sold as 25,600 mAh or 26,800 mAh: they are built to sit just under the line.</p>
           <p className="mt-3 text-sm text-muted-foreground">Source: <a className="text-primary hover:underline" href={FAA_URL} target="_blank" rel="noopener noreferrer">FAA PackSafe: Lithium Batteries</a> · <a className="text-primary hover:underline" href={IATA_URL} target="_blank" rel="noopener noreferrer">IATA: changes for 2027</a>.</p>
         </div>

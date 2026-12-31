@@ -7,8 +7,8 @@ import { Button } from "@/components/ui/button";
 
 export const Route = createFileRoute("/airlines/")({
   head: () => ({ meta: [
-    { title: "Airline power bank rules compared (2026) | CabinVolt" },
-    { name: "description", content: `Compare power bank count, watt-hour limits and onboard use across ${REG.airlines.length} dated airline records, with explicit coverage gaps.` },
+    { title: "Airline power bank rules compared | CabinVolt" },
+    { name: "description", content: `How many power banks ${REG.airlines.length} airlines allow, how large they may be and whether you may use one on board. Each record shows the day it was checked.` },
     { property: "og:title", content: "Airline power bank rules compared" },
     { property: "og:description", content: `Count, Wh limits and onboard use across ${REG.airlines.length} airline records.` },
     { property: "og:type", content: "website" }, { name: "twitter:card", content: "summary_large_image" },
@@ -31,7 +31,7 @@ function Airlines() {
         <div className="flex flex-wrap gap-3 mb-5">
           <input aria-label="Search airline or IATA" value={q} onChange={(e) => setQ(e.target.value)} placeholder="Search airline or IATA…" className="flex-1 min-w-48 rounded-xl border bg-background/60 px-4 py-2.5 outline-none focus:border-primary" />
           {(["name", "limit", "maxWh"] as Key[]).map((k) => <Button key={k} variant={sort === k ? "default" : "outline"} aria-pressed={sort === k} onClick={() => setSort(k)}>{k === "name" ? "A–Z" : k === "limit" ? "Count" : "Max Wh"}</Button>)}
-          <label className="flex items-center gap-2 text-sm text-muted-foreground"><input type="checkbox" checked={noUse} onChange={(e) => setNoUse(e.target.checked)} className="accent-primary" />Documented onboard use (conditions apply)</label>
+          <label className="flex items-center gap-2 text-sm text-muted-foreground pointer-coarse:min-h-11"><input type="checkbox" checked={noUse} onChange={(e) => setNoUse(e.target.checked)} className="accent-primary" />Documented onboard use (conditions apply)</label>
         </div>
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4">
           {rows.map((a) => (

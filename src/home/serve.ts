@@ -3,10 +3,8 @@
 // "Explore" block that links every page in seoPages(): it is the homepage's path to the rest
 // of the site for both visitors and search engines.
 import raw from "./home.html?raw";
-import { fillHome } from "./data";
+import { esc, fillHome } from "./data";
 import { SEO, seoPages } from "@/seo.config";
-
-const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 
 function exploreBlock(): string {
   const groups = new Map<string, { path: string; title: string }[]>();

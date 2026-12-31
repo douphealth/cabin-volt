@@ -14,12 +14,11 @@ const set = (id: string, value: string, type = "input") => {
   el.value = value;
   el.dispatchEvent(new Event(type, { bubbles: true }));
 };
-const check = (model: string, airline = "", wh = "", serial = "", date = "") => {
+const check = (model: string, airline = "", wh = "", serial = "") => {
   set("modelInput", model);
   set("airlineSelect", airline, "change");
   set("whDirectInput", wh);
   set("serialInput", serial);
-  set("flightDateInput", date, "change");
   return { title: text("verdictTitle"), summary: text("verdictSummary"), pill: text("verdictCodePill"), link: document.getElementById("verdictSourceLink").href as string };
 };
 
@@ -44,7 +43,7 @@ describe("homepage checker", () => {
     expect(check("BPB002", "", "", "35S1").summary).toContain("14 characters");
   });
   it.each(REG.airlines.map((a) => [a.name, a] as const))("gives the registry limits of %s", (_, a) => {
-    const over = check("", a.iata, "130", "", "2027-06-01");
+    const over = check("", a.iata, "130");
     expect(over.title).toContain("over the limit");
     if (a.large === "no" && a.maxWh) expect(check("", a.iata, String(a.maxWh + 1)).pill).toBe(`MAX ${a.maxWh} Wh`);
     expect(check("", a.iata, String(a.maxExclusive ? 100 : 101)).title).not.toContain("Within");

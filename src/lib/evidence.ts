@@ -15,6 +15,8 @@ export type EvidenceRecord = {
 };
 
 export const evidenceAudit = audit as { checkedAt: string; records: EvidenceRecord[] };
+/** Day of the newest check of any record. */
+export const lastCheck = evidenceAudit.records.reduce((day, r) => (r.checkedAt > day ? r.checkedAt : day), "");
 export const evidenceFor = (id: string) => evidenceAudit.records.find((record) => record.id === id);
 export const evidenceLabel = (id: string) => {
   const record = evidenceFor(id);

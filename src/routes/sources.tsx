@@ -1,7 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { REG } from "@/lib/registry";
 import { PageHead } from "@/components/Shell";
-import { evidenceFor, evidenceLabel, evidenceAudit, longDate } from "@/lib/evidence";
+import { evidenceFor, evidenceLabel, lastCheck, longDate } from "@/lib/evidence";
 
 export const Route = createFileRoute("/sources")({
   head: () => ({ meta: [
@@ -14,7 +14,7 @@ export const Route = createFileRoute("/sources")({
     const groups = Object.entries(REG.sources).reduce<Record<string, [string, (typeof REG.sources)[string]][]>>((g, e) => ((g[e[1].type] ??= []).push(e), g), {});
     return (
       <>
-        <PageHead eyebrow="Sources" title={`${Object.keys(REG.sources).length} cited source records.`}>Regulators, manufacturers, carriers and secondary reporting. Last round of checks: {longDate(evidenceAudit.checkedAt)}. Each record shows its own date, because some sites refuse automatic reading. Re-check applicable sources before travel.</PageHead>
+        <PageHead eyebrow="Sources" title={`${Object.keys(REG.sources).length} cited source records.`}>Regulators, manufacturers, carriers and secondary reporting. Last round of checks: {longDate(lastCheck)}. Each record shows its own date, because some sites refuse automatic reading. Re-check applicable sources before travel.</PageHead>
         <section className="mx-auto max-w-6xl px-5 space-y-10">
           {Object.entries(groups).map(([type, list]) => (
             <div key={type}><p className="eyebrow mb-3">{type} · {list.length}</p>

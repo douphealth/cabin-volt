@@ -37,6 +37,6 @@ describe("evidence integrity", () => {
   });
   it("keeps blocked sources explicitly unverified", () => {
     expect(evidenceFor("wizz26")?.status).toBe("unavailable");
-    expect(evidenceFor("airfrance26")?.status).toBe("unavailable");
+    expect(evidenceFor("turkish26")?.status).toBe("needs-review");
   });
 });

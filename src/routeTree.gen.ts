@@ -12,9 +12,11 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as R100whPowerBanksRouteImport } from './routes/100wh-power-banks'
 import { Route as CalculatorRouteImport } from './routes/calculator'
+import { Route as CountriesRouteImport } from './routes/countries'
 import { Route as LlmsDottxtRouteImport } from './routes/llms[.]txt'
 import { Route as MethodologyRouteImport } from './routes/methodology'
 import { Route as PortableChargerOnPlaneRouteImport } from './routes/portable-charger-on-plane'
+import { Route as PowerBankRules2027RouteImport } from './routes/power-bank-rules-2027'
 import { Route as PrivacyRouteImport } from './routes/privacy'
 import { Route as SitemapDotxmlRouteImport } from './routes/sitemap[.]xml'
 import { Route as SourcesRouteImport } from './routes/sources'
@@ -38,6 +40,11 @@ const CalculatorRoute = CalculatorRouteImport.update({
   path: '/calculator',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CountriesRoute = CountriesRouteImport.update({
+  id: '/countries',
+  path: '/countries',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const LlmsDottxtRoute = LlmsDottxtRouteImport.update({
   id: '/llms.txt',
   path: '/llms.txt',
@@ -51,6 +58,11 @@ const MethodologyRoute = MethodologyRouteImport.update({
 const PortableChargerOnPlaneRoute = PortableChargerOnPlaneRouteImport.update({
   id: '/portable-charger-on-plane',
   path: '/portable-charger-on-plane',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const PowerBankRules2027Route = PowerBankRules2027RouteImport.update({
+  id: '/power-bank-rules-2027',
+  path: '/power-bank-rules-2027',
   getParentRoute: () => rootRouteImport,
 } as any)
 const PrivacyRoute = PrivacyRouteImport.update({
@@ -93,9 +105,11 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/100wh-power-banks': typeof R100whPowerBanksRoute
   '/calculator': typeof CalculatorRoute
+  '/countries': typeof CountriesRoute
   '/llms.txt': typeof LlmsDottxtRoute
   '/methodology': typeof MethodologyRoute
   '/portable-charger-on-plane': typeof PortableChargerOnPlaneRoute
+  '/power-bank-rules-2027': typeof PowerBankRules2027Route
   '/privacy': typeof PrivacyRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sources': typeof SourcesRoute
@@ -108,9 +122,11 @@ export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/100wh-power-banks': typeof R100whPowerBanksRoute
   '/calculator': typeof CalculatorRoute
+  '/countries': typeof CountriesRoute
   '/llms.txt': typeof LlmsDottxtRoute
   '/methodology': typeof MethodologyRoute
   '/portable-charger-on-plane': typeof PortableChargerOnPlaneRoute
+  '/power-bank-rules-2027': typeof PowerBankRules2027Route
   '/privacy': typeof PrivacyRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sources': typeof SourcesRoute
@@ -124,9 +140,11 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/100wh-power-banks': typeof R100whPowerBanksRoute
   '/calculator': typeof CalculatorRoute
+  '/countries': typeof CountriesRoute
   '/llms.txt': typeof LlmsDottxtRoute
   '/methodology': typeof MethodologyRoute
   '/portable-charger-on-plane': typeof PortableChargerOnPlaneRoute
+  '/power-bank-rules-2027': typeof PowerBankRules2027Route
   '/privacy': typeof PrivacyRoute
   '/sitemap.xml': typeof SitemapDotxmlRoute
   '/sources': typeof SourcesRoute
@@ -141,9 +159,11 @@ export interface FileRouteTypes {
     | '/'
     | '/100wh-power-banks'
     | '/calculator'
+    | '/countries'
     | '/llms.txt'
     | '/methodology'
     | '/portable-charger-on-plane'
+    | '/power-bank-rules-2027'
     | '/privacy'
     | '/sitemap.xml'
     | '/sources'
@@ -156,9 +176,11 @@ export interface FileRouteTypes {
     | '/'
     | '/100wh-power-banks'
     | '/calculator'
+    | '/countries'
     | '/llms.txt'
     | '/methodology'
     | '/portable-charger-on-plane'
+    | '/power-bank-rules-2027'
     | '/privacy'
     | '/sitemap.xml'
     | '/sources'
@@ -171,9 +193,11 @@ export interface FileRouteTypes {
     | '/'
     | '/100wh-power-banks'
     | '/calculator'
+    | '/countries'
     | '/llms.txt'
     | '/methodology'
     | '/portable-charger-on-plane'
+    | '/power-bank-rules-2027'
     | '/privacy'
     | '/sitemap.xml'
     | '/sources'
@@ -187,9 +211,11 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   R100whPowerBanksRoute: typeof R100whPowerBanksRoute
   CalculatorRoute: typeof CalculatorRoute
+  CountriesRoute: typeof CountriesRoute
   LlmsDottxtRoute: typeof LlmsDottxtRoute
   MethodologyRoute: typeof MethodologyRoute
   PortableChargerOnPlaneRoute: typeof PortableChargerOnPlaneRoute
+  PowerBankRules2027Route: typeof PowerBankRules2027Route
   PrivacyRoute: typeof PrivacyRoute
   SitemapDotxmlRoute: typeof SitemapDotxmlRoute
   SourcesRoute: typeof SourcesRoute
@@ -222,6 +248,13 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CalculatorRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/countries': {
+      id: '/countries'
+      path: '/countries'
+      fullPath: '/countries'
+      preLoaderRoute: typeof CountriesRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/llms.txt': {
       id: '/llms.txt'
       path: '/llms.txt'
@@ -241,6 +274,13 @@ declare module '@tanstack/react-router' {
       path: '/portable-charger-on-plane'
       fullPath: '/portable-charger-on-plane'
       preLoaderRoute: typeof PortableChargerOnPlaneRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/power-bank-rules-2027': {
+      id: '/power-bank-rules-2027'
+      path: '/power-bank-rules-2027'
+      fullPath: '/power-bank-rules-2027'
+      preLoaderRoute: typeof PowerBankRules2027RouteImport
       parentRoute: typeof rootRouteImport
     }
     '/privacy': {
@@ -299,9 +339,11 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   R100whPowerBanksRoute: R100whPowerBanksRoute,
   CalculatorRoute: CalculatorRoute,
+  CountriesRoute: CountriesRoute,
   LlmsDottxtRoute: LlmsDottxtRoute,
   MethodologyRoute: MethodologyRoute,
   PortableChargerOnPlaneRoute: PortableChargerOnPlaneRoute,
+  PowerBankRules2027Route: PowerBankRules2027Route,
   PrivacyRoute: PrivacyRoute,
   SitemapDotxmlRoute: SitemapDotxmlRoute,
   SourcesRoute: SourcesRoute,

@@ -7,7 +7,6 @@ import shapes from "../../design/icons.json";
 import licence from "../../public/licenses/lucide.txt?raw";
 // @ts-expect-error plain script without types
 import { finishPage } from "../../scripts/home-page-parts.mjs";
-import { homeData } from "@/home/data";
 import { homePage } from "@/home/serve";
 import { airlineAnswer, airlineFaq, verified, whVerdict } from "@/lib/content";
 import { evidenceAudit, evidenceFor, longDate } from "@/lib/evidence";
@@ -17,8 +16,8 @@ import { REG, type Airline } from "@/lib/registry";
 const html = homePage();
 const { document, Event } = new JSDOM(html, { runScripts: "dangerously", url: "https://cabinvolt.shop/" }).window;
 const airline = (id: string) => REG.airlines.find((a) => a.id === id)!;
-const verdict = (code: string, wh: string, date: string) => {
-  for (const [id, value, type] of [["airlineSelect", code, "change"], ["whDirectInput", wh, "input"], ["flightDateInput", date, "change"]]) {
+const verdict = (code: string, wh: string) => {
+  for (const [id, value, type] of [["airlineSelect", code, "change"], ["whDirectInput", wh, "input"]]) {
     const el = document.getElementById(id);
     el.value = value;
     el.dispatchEvent(new Event(type, { bubbles: true }));
@@ -71,7 +70,7 @@ describe("check date of every airline", () => {
     if (record.notReadAgain) expect(record.checkedAt < evidenceAudit.checkedAt).toBe(true);
   });
   it.each(REG.airlines.filter((a) => a.check.state !== "checked").map((a) => [a.name, a] as const))("never presents the limits of %s as checked", (_, a) => {
-    const [badge, title, , source] = verdict(a.iata, "50", "");
+    const [badge, title, , source] = verdict(a.iata, "50");
     expect(badge).toBe("AIRLINE LIMITS NOT CHECKED");
     expect(title).toBe(`Ask ${a.name}: we have not checked its limits`);
     expect(source).toContain("Limits not checked");
@@ -88,20 +87,12 @@ describe("check date of every airline", () => {
 });
 
 describe("rules read on 25 December 2026", () => {
-  it("shows both Qantas passages and sends the visitor to Qantas", () => {
+  it("gives the Qantas limit as its page states it for 2027", () => {
     const q = airline("qantas");
-    expect([q.limit, q.maxWh, q.large]).toEqual([2, 100, "ask"]);
-    expect(q.conflict!.places).toHaveLength(2);
-    expect(new Set(q.conflict!.places.map((p) => p.url)).size).toBe(2);
-    for (const p of q.conflict!.places) expect(p.url.startsWith(REG.sources[q.source]!.url)).toBe(true);
-    expect(airlineAnswer(q)).toContain("Qantas contradicts itself");
-    expect(airlineAnswer(q)).toContain("ask Qantas");
-    const over = homeData().airlines.find((a) => a.code === "QF")!;
-    expect(over.over100).toBe(q.conflict!.text);
-    expect(over.note).toContain("ask Qantas");
-    expect(verdict("QF", "130", "2027-02-01")[1]).toContain("over the limit");
+    expect([q.limit, q.maxWh, q.large]).toEqual([2, 100, "no"]);
+    expect(verdict("QF", "130")[1]).toContain("over the limit");
   });
-  it.each(["qantas", "airseoul", "skyangkor"])("does not clear 130 Wh on %s before 2027", (id) => {
+  it.each(["airseoul", "skyangkor"])("does not clear 130 Wh on %s before 2027", (id) => {
     const r = evaluateLookup({ airlineId: id, whInput: "130", flightDate: "2026-12-29" }, REG, new Date("2026-12-25T00:00:00Z"));
     expect(r.reasons.some((x: { code: string }) => x.code === "over100-airline-unknown")).toBe(true);
     expect(r.severity).not.toBe("info");

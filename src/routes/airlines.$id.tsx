@@ -4,16 +4,16 @@ import { moreAirlines } from "@/lib/related";
 import { evidenceAudit, evidenceFor, longDate } from "@/lib/evidence";
 import { PageHead } from "@/components/Shell";
 import { Faq, Block } from "@/components/Faq";
-import { airlineAnswer, airlineFaq, airlineStats, peers, CAPACITIES, effectiveMaxWh, largeLabel, mahToWh, whVerdict, verdictClass, verified } from "@/lib/content";
+import { airlineAnswer, airlineDescription, airlineFaq, airlineStats, airlineTitle, peers, CAPACITIES, effectiveMaxWh, largeLabel, mahToWh, whVerdict, verdictClass, verified } from "@/lib/content";
 import { AmazonPicks } from "@/components/AmazonPicks";
 import { POWER_BANK_PICKS } from "@/lib/picks";
 
 export const Route = createFileRoute("/airlines/$id")({
   loader: ({ params }) => { const a = REG.airlines.find((x) => x.id === params.id); if (!a) throw notFound(); return a; },
   head: ({ loaderData: a }) => ({ meta: a ? [
-    { title: `${a.name} power bank rules 2026 | CabinVolt` },
-    { name: "description", content: `${a.name} power bank rules: ${a.note}`.slice(0, 158) },
-    { property: "og:title", content: `${a.name} power bank rules` }, { property: "og:description", content: a.note },
+    { title: airlineTitle(a) },
+    { name: "description", content: airlineDescription(a) },
+    { property: "og:title", content: `${a.name} power bank rules` }, { property: "og:description", content: airlineDescription(a) },
     { property: "og:type", content: "article" }, { name: "twitter:card", content: "summary_large_image" },
   ] : [{ title: "Airline not found | CabinVolt" }, { name: "robots", content: "noindex" }] }),
   component: Page,
@@ -31,10 +31,10 @@ function Page() {
   const unchecked = a.check.state === "not-checked" && a.limit != null;
   return (
     <>
-      <PageHead eyebrow={`${a.iata} · ${a.check.state === "not-checked" ? "limits not checked" : `${a.coverage} coverage`}`} title={a.name}>{a.note}</PageHead>
+      <PageHead eyebrow={`${a.iata} · ${a.check.state === "not-checked" ? "limits not checked" : `${a.coverage} coverage`}`} title={`${a.name} power bank rules`}>{a.note}</PageHead>
       <section className="mx-auto max-w-6xl px-5 grid lg:grid-cols-[2fr_1fr] gap-6">
         <div className="grid sm:grid-cols-2 gap-3">
-          {facts.map(([k, v]) => <div key={k as string} className="panel p-5"><div className="font-mono text-[11px] uppercase text-muted-foreground">{k}</div><div className="font-display text-2xl font-semibold mt-1">{v}</div>{unchecked && k !== "Recalled units" && <div className="text-xs text-caution mt-1">Not checked</div>}</div>)}
+          {facts.map(([k, v]) => <div key={k as string} className="panel p-5"><div className="font-mono text-[11px] uppercase text-muted-foreground">{k}</div><div className="font-display text-2xl font-semibold mt-1">{v}</div>{k === "Max per bank" && a.whBasis === "iata" && <div className="text-xs text-muted-foreground mt-1">IATA limit. The airline's page gives none.</div>}{unchecked && k !== "Recalled units" && <div className="text-xs text-caution mt-1">Not checked</div>}</div>)}
         </div>
         <aside className="panel p-6 h-fit">
           <p className="eyebrow">Source</p>
@@ -43,13 +43,12 @@ function Page() {
           <p className={`text-sm mt-3 ${checked ? "text-muted-foreground" : "text-caution"}`}>{a.check.label}</p>
           {evidence?.notReadAgain && <p className="text-xs text-muted-foreground mt-1">Not read again on {longDate(evidenceAudit.checkedAt)}, because this airline's site refuses automatic reading. Look at the page yourself before you fly.</p>}
           {banned.length > 0 && <><p className="eyebrow mt-6">Named banned models</p><div className="flex flex-wrap gap-2 mt-2">{banned.map((m) => <Link key={m.id} to="/models/$id" params={{ id: m.id }} className="font-mono text-xs border rounded-full px-2.5 py-1 hover:border-danger">{m.model}</Link>)}</div></>}
-          <a href="/#check" className="mt-6 inline-block rounded-full bg-primary text-primary-foreground px-5 py-2 font-medium">Check my power bank →</a>
+          <a href={`/#a=${a.iata}`} className="mt-6 inline-flex min-h-11 items-center rounded-full bg-primary text-primary-foreground px-5 py-2 font-medium">Check my power bank on {a.short} →</a>
         </aside>
       </section>
       <Block title={`Can I bring a power bank on ${a.short}?`}>
         <p className="text-foreground text-lg">{airlineAnswer(a)}</p>
-        {a.conflict && <ul className="list-disc pl-5 space-y-2">{a.conflict.places.map((p) => <li key={p.url}><a href={p.url} target="_blank" rel="noreferrer" className="text-primary hover:underline">{p.label} ↗</a></li>)}</ul>}
-        {verified(a) && (() => { const s = airlineStats(a); return <p>Among the {s.total} airlines with verified limits in CabinVolt, {s.oneBank} cap passengers at one power bank{s.isOneBank ? ` (${a.short} is one of them)` : ""}, {s.noUse} ban in-flight use, and {s.approval} published an approval route for 100–160 Wh units in 2026. From 1 January 2027 the IATA rules forbid power banks over 100 Wh.</p>; })()}
+        {verified(a) && (() => { const s = airlineStats(a); return <p>Among the {s.total} airlines with verified limits in CabinVolt, {s.oneBank} cap passengers at one power bank{s.isOneBank ? ` (${a.short} is one of them)` : ""}, {s.noUse} ban in-flight use, and {s.approval} described an approval route for 100–160 Wh in 2026. From 1 January 2027 the IATA rules forbid power banks over 100 Wh. <Link to="/power-bank-rules-2027" className="text-primary hover:underline">What changed →</Link></p>; })()}
       </Block>
       <Block title={`Which power bank sizes are allowed on ${a.short}?`}>
         <p>Watt-hours (Wh) decide what flies, not mAh. Convert with mAh × {"3.7"} V ÷ 1000, or read the Wh value printed on the label, which always takes precedence.</p>
@@ -63,7 +62,7 @@ function Page() {
         <p><Link to="/airlines" className="text-primary">See all {REG.airlines.length} airlines →</Link></p>
       </Block>
       <Block title="Before you fly: a 4-step check">
-        <ol className="list-decimal pl-5 space-y-2"><li>Find the Wh rating on the power bank label (or convert from mAh).</li><li>Confirm it is within {a.short}'s limit and you are within the per-passenger count.</li><li>Check the model is not on a recall list with the <a href="/#check" className="text-primary hover:underline">CabinVolt checker</a>.</li><li>Pack it in your carry-on, terminals covered, never in checked baggage.</li></ol>
+        <ol className="list-decimal pl-5 space-y-2"><li>Find the Wh rating on the power bank label (or convert from mAh).</li><li>Confirm it is within {a.short}'s limit and you are within the per-passenger count.</li><li>Check the model is not on a recall list with the <a href={`/#a=${a.iata}`} className="text-primary hover:underline">CabinVolt checker</a>.</li><li>Pack it in your carry-on, terminals covered, never in checked baggage.</li></ol>
       </Block>
       <AmazonPicks title={verified(a) ? `Power banks that fit ${a.short}'s cabin rules` : "Power banks under the common 100 Wh limit"} intro="Every option below is under 100 Wh. Always confirm the Wh printed on the exact unit you buy." picks={POWER_BANK_PICKS} />
       <Faq items={airlineFaq(a)} />
