@@ -114,3 +114,28 @@ describe("rules read on 25 December 2026", () => {
     for (const a of REG.airlines as Airline[]) if (a.recallSource) expect(REG.sources[a.recallSource]).toBeDefined();
   });
 });
+
+describe("rules read on 1 January 2027", () => {
+  it.each([["singapore", "SQ", "no"], ["vueling", "VY", "no"], ["indigo", "6E", "ask"]])("gives the limits of %s as its own page states them", (id, code, large) => {
+    const a = airline(id);
+    expect([a.limit, a.maxWh, a.large, a.use, a.recharge, a.check.label]).toEqual([2, 100, large, "no", "no", "Checked 1 January 2027"]);
+    expect(verdict(code, "130")[1]).toContain("over the limit");
+    expect(verdict(code, "74")[0]).not.toBe("AIRLINE LIMITS NOT CHECKED");
+  });
+  it("does not clear 130 Wh on IndiGo, whose page describes no approval", () => {
+    const r = evaluateLookup({ airlineId: "indigo", whInput: "130", flightDate: "2026-12-31" }, REG, new Date("2026-12-31T00:00:00Z"));
+    expect(r.reasons.some((x: { code: string }) => x.code === "over100-airline-unknown")).toBe(true);
+    expect(r.severity).not.toBe("info");
+  });
+  it("gives no retrieval hash to a page that was opened in a browser", () => {
+    for (const id of ["klm", "indigo", "emirates", "ba"]) {
+      const record = evidenceFor(airline(id).source)!;
+      expect([record.checkedAt, record.note.includes("Opened in a browser"), "retrievalSha256" in record], id).toEqual(["2027-01-01", true, false]);
+    }
+  });
+  it("keeps the old date where the page could not be read", () => {
+    const kept = evidenceAudit.records.filter((x) => x.notReadAgain);
+    expect(kept.map((x) => x.id).sort()).toEqual(["aegean", "korean26", "lufthansa26", "qatar", "wizz26"]);
+    for (const x of kept) expect(x.checkedAt, x.id).toBe("2026-11-17");
+  });
+});

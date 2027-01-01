@@ -1,5 +1,5 @@
 {
-  "edition": "2026-12-31",
+  "edition": "2027-01-01",
   "coverageNote": "Curated model notices and dated airline records, not a live global recall service. Some airline limits are not checked; each airline page says so and shows its check date. No match is not clearance.",
   "sources": {
     "iata_dgr68": {
@@ -289,7 +289,7 @@
       "url": "https://www.singaporeair.com/en_UK/ie/faq/onboard-experience/safety-regulations/",
       "type": "airline",
       "independentlyReviewed": "2026-11-01",
-      "date": "2026-04-06"
+      "date": null
     },
     "qantas26": {
       "name": "Qantas — Spare batteries and power banks",
@@ -316,10 +316,10 @@
       "independentlyReviewed": "2026-11-01"
     },
     "vueling26": {
-      "name": "Vueling — Items allowed as hand luggage",
-      "url": "https://help.vueling.com/hc/en-gb/articles/20955280277521-Items-allowed-as-hand-luggage",
-      "type": "airline",
-      "independentlyReviewed": "2026-11-01"
+      "name": "Vueling — Portable batteries (Power Banks)",
+      "url": "https://help.vueling.com/hc/en-gb/articles/49897017809425-Portable-batteries-Power-Banks",
+      "date": null,
+      "type": "airline"
     },
     "turkish26": {
       "name": "Turkish Airlines — Travel restrictions",
@@ -1482,8 +1482,8 @@
       "recharge": "no",
       "coverage": "partial",
       "source": "ba",
-      "note": "At most two power banks, each no more than 100 Wh, and capacity must be visibly marked. Do not charge the bank from the aircraft seat power supply.",
-      "noteEl": "Έως δύο power banks των 100 Wh το καθένα, με εμφανή ένδειξη χωρητικότητας. Απαγορεύεται η φόρτισή τους από την παροχή του αεροσκάφους."
+      "note": "At most two power banks, each no more than 100 Wh, and capacity must be visibly marked. Keep them in the seat pocket or in a bag under the seat in front. Do not charge the bank from the aircraft seat power supply.",
+      "noteEl": "Έως δύο power banks των 100 Wh το καθένα, με εμφανή ένδειξη χωρητικότητας. Στη θήκη του καθίσματος ή σε τσάντα κάτω από το μπροστινό κάθισμα. Απαγορεύεται η φόρτισή τους από την παροχή του αεροσκάφους."
     },
     {
       "id": "easyjet",
@@ -1523,16 +1523,16 @@
       "short": "IndiGo",
       "iata": "6E",
       "limit": 2,
-      "maxWh": 160,
+      "maxWh": 100,
       "maxExclusive": false,
-      "large": "approval",
+      "large": "ask",
       "use": "no",
       "recharge": "no",
       "coverage": "partial",
       "source": "indigo",
       "homeNote": "India routes: see the MOBIKINS MK-PB-04 notice.",
-      "note": "Partly checked. IndiGo's page gives at most 160 Wh per power bank and no use or charging in flight. We could not confirm how many you may carry or how approval works, so ask IndiGo. From 1 January 2027 the IATA rules allow at most 100 Wh.",
-      "noteEl": "Ελέγχθηκε μόνο ένα μέρος. Η σελίδα της IndiGo δίνει έως 160 Wh ανά power bank και όχι χρήση ή φόρτιση εν πτήσει. Δεν επιβεβαιώσαμε πόσα επιτρέπονται ούτε πώς δίνεται η έγκριση, οπότε ρώτησε την IndiGo. Από 1 Ιανουαρίου 2027 οι κανόνες της IATA επιτρέπουν έως 100 Wh.",
+      "note": "Up to two power banks, in hand baggage only and within reach. No use and no charging during the flight. IndiGo's page gives at most 160 Wh for each and describes no approval, but from 1 January 2027 the IATA rules allow at most 100 Wh.",
+      "noteEl": "Έως δύο power banks, μόνο σε χειραποσκευή και σε σημείο που τα φτάνεις. Χωρίς χρήση ή φόρτιση κατά την πτήση. Η σελίδα της IndiGo δίνει έως 160 Wh για το καθένα και δεν περιγράφει έγκριση, αλλά από 1 Ιανουαρίου 2027 οι κανόνες της IATA επιτρέπουν έως 100 Wh.",
       "indiaCarrier": true
     },
     {
@@ -1628,7 +1628,7 @@
       "recharge": "no",
       "coverage": "full",
       "source": "klm26",
-      "note": "Two power banks at most, each up to 100 Wh: from 1 January 2027 the IATA rules forbid larger ones. KLM's page, read on 17 November 2026, still described permission for 100–160 Wh. Cabin only, not in the overhead bins. No use and no charging on board.",
+      "note": "Two power banks at most, each up to 100 Wh: from 1 January 2027 the IATA rules forbid larger ones. KLM's page, read on 1 January 2027, still described permission for 100–160 Wh. Cabin only, not in the overhead bins. No use and no charging on board.",
       "noteEl": "Έως δύο power banks, το καθένα έως 100 Wh: από 1 Ιανουαρίου 2027 οι κανόνες της IATA απαγορεύουν τα μεγαλύτερα. Όχι στα ντουλάπια, χωρίς χρήση ή φόρτιση κατά την πτήση."
     },
     {
@@ -1637,15 +1637,15 @@
       "short": "Singapore Airlines",
       "iata": "SQ",
       "limit": 2,
-      "maxWh": 160,
+      "maxWh": 100,
       "maxExclusive": false,
-      "large": "approval",
+      "large": "no",
       "use": "no",
       "recharge": "no",
       "coverage": "full",
       "source": "sia26",
-      "note": "Two power banks at most, each up to 100 Wh: from 1 January 2027 the IATA rules forbid larger ones. The airline's page, read on 17 November 2026, still described approval for 100–160 Wh. No use and no charging on board.",
-      "noteEl": "Έως δύο power banks, το καθένα έως 100 Wh: από 1 Ιανουαρίου 2027 οι κανόνες της IATA απαγορεύουν τα μεγαλύτερα. Χωρίς χρήση ή φόρτιση κατά την πτήση."
+      "note": "Up to two power banks, each up to 100 Wh. Larger ones are not allowed on board. Cabin only: in the seat-back pocket or under the seat in front, not in the overhead compartments. No use and no charging during the flight.",
+      "noteEl": "Έως δύο power banks, το καθένα έως 100 Wh. Τα μεγαλύτερα δεν επιτρέπονται. Μόνο στην καμπίνα: στη θήκη του μπροστινού καθίσματος ή κάτω από αυτό, όχι στα ντουλάπια. Χωρίς χρήση ή φόρτιση κατά την πτήση."
     },
     {
       "id": "qantas",
@@ -1733,16 +1733,16 @@
       "name": "Vueling",
       "short": "Vueling",
       "iata": "VY",
-      "limit": null,
-      "maxWh": null,
+      "limit": 2,
+      "maxWh": 100,
       "maxExclusive": false,
-      "large": "unknown",
-      "use": "unconfirmed",
-      "recharge": "unconfirmed",
-      "coverage": "link-only",
+      "large": "no",
+      "use": "no",
+      "recharge": "no",
+      "coverage": "full",
       "source": "vueling26",
-      "note": "Official Vueling page allows a power bank in cabin baggage and prohibits charging batteries on board; detailed Wh and count limits not confirmed here.",
-      "noteEl": "Η Vueling επιτρέπει power bank στην καμπίνα και απαγορεύει φόρτιση μπαταριών onboard. Τα όρια Wh/τεμαχίων δεν έχουν επιβεβαιωθεί."
+      "note": "Up to two power banks, each up to 100 Wh. Cabin only, protected against short circuits, kept visible on board and never in the overhead compartments. No use and no charging during the flight. Damaged or modified ones are not allowed.",
+      "noteEl": "Έως δύο power banks, το καθένα έως 100 Wh. Μόνο στην καμπίνα, με προστασία από βραχυκύκλωμα, σε ορατό σημείο και ποτέ στα ντουλάπια. Χωρίς χρήση ή φόρτιση κατά την πτήση. Όχι όσα είναι φθαρμένα ή τροποποιημένα."
     },
     {
       "id": "delta",
@@ -2256,8 +2256,8 @@
     }
   ],
   "provenance": {
-    "snapshotAsOf": "2026-12-31",
-    "lastManualReview": "2026-12-31",
+    "snapshotAsOf": "2027-01-01",
+    "lastManualReview": "2027-01-01",
     "continuousMonitoring": false,
     "authorityOrder": [
       "regulator",
@@ -2271,9 +2271,9 @@
       "Some airline policies have partial coverage, and some airline sites refuse automatic reading",
       "No automatic data updates from regulators or airlines"
     ],
-    "release": "2026-12-31",
+    "release": "2027-01-01",
     "cpsc_api": "No live CPSC lookup is implemented in this app.",
-    "airline_reviews": "Twenty-two airline pages were read for the first time, or again, on 2026-12-31. The other records keep the date of their last real check, see evidence-audit.json."
+    "airline_reviews": "Twenty-two airline pages were read for the first time, or again, on 2026-12-31, and seven on 2027-01-01, four of these in a browser. The other records keep the date of their last real check, see evidence-audit.json."
   },
   "dataModes": {
     "curatedRegistry": "static source-reviewed records",

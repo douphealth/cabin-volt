@@ -1,5 +1,5 @@
 {
-  "checkedAt": "2026-12-25",
+  "checkedAt": "2027-01-01",
   "records": [
     {
       "id": "iata_dgr68",
@@ -215,25 +215,22 @@
     },
     {
       "id": "ryanair",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2027-01-01",
       "httpStatus": 200,
       "status": "reviewed",
-      "note": "Matches registry restricted-use rule.",
+      "note": "Read again on 1 January 2027: unchanged.",
       "excerpt": "Power banks are limited to a maximum of 2 per passenger ... Power banks must not be recharged at any time while onboard ... may be used to charge personal electronic devices, except during taxi, take-off, and landing",
-      "applicability": "All Ryanair flights; 100 Wh maximum, no overhead lockers.",
-      "notReadAgain": "refuses-automatic-reading"
+      "applicability": "All Ryanair flights; 100 Wh maximum, no overhead lockers."
     },
     {
       "id": "emirates",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2027-01-01",
       "httpStatus": 200,
       "status": "reviewed",
-      "note": "Supporting passage inspected in this audit; not a guarantee of future policy or complete worldwide coverage.",
+      "note": "Opened in a browser on 1 January 2027: unchanged.",
       "excerpt": "Emirates customers may carry one power bank that is under 100 Watt Hours.",
       "applicability": "Emirates: one bank, strictly under 100 Wh, visible rating, no onboard use or recharge; no overhead storage.",
-      "effectiveFrom": "2025-10-01",
-      "retrievalSha256": "7e710a5db550a4fc36323fbfb204f22687304140fbfa18711253d68f0017d7f2",
-      "notReadAgain": "refuses-automatic-reading"
+      "effectiveFrom": "2025-10-01"
     },
     {
       "id": "qatar",
@@ -247,14 +244,12 @@
     },
     {
       "id": "ba",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2027-01-01",
       "httpStatus": 200,
       "status": "reviewed",
-      "note": "Matches registry.",
-      "retrievalSha256": "302ab10f62bfead3c080c86a15134c24363a5af5eb0f74f41fec901533c261c2",
-      "excerpt": "Up to 2 power banks per person. Power banks must display capacity rating information. Aircraft seat power supplies are to be used exclusively for charging personal electronic devices (PEDs), not power banks.",
-      "applicability": "British Airways flights.",
-      "notReadAgain": "refuses-automatic-reading"
+      "note": "Opened in a browser on 1 January 2027: unchanged, and the page also says where to keep a power bank. Its approval for 100–160 Wh is for rechargeable batteries, not for power banks.",
+      "excerpt": "Up to 2 power banks per person. Power banks must display capacity rating information. Aircraft seat power supplies are to be used exclusively for charging personal electronic devices (PEDs), not power banks. ... must be stored either in the seat pocket or in a bag placed under the seat in front ... Power banks must not exceed 100Wh",
+      "applicability": "British Airways flights."
     },
     {
       "id": "easyjet",
@@ -278,13 +273,12 @@
     },
     {
       "id": "indigo",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2027-01-01",
       "httpStatus": 200,
-      "status": "needs-review",
-      "note": "Passage confirms 160 Wh per device and no use/charging; two-bank count and approval threshold not found in retrieved text.",
-      "excerpt": "Each device must not exceed 160 Wh. ... Must not be used, charged, or recharged during the flight.",
-      "applicability": "IndiGo flights.",
-      "notReadAgain": "refuses-automatic-reading"
+      "status": "reviewed",
+      "note": "Opened in a browser on 1 January 2027: the limit of two is now confirmed. The page describes no approval for 100–160 Wh. From 1 January 2027 the IATA rules allow at most 100 Wh.",
+      "excerpt": "Must be carried in hand baggage only and kept within reach. Must not be used, charged, or recharged during the flight. Maximum of two (2) devices per passenger. Each device must not exceed 160 Wh.",
+      "applicability": "IndiGo flights, as described on this page."
     },
     {
       "id": "vietnam",
@@ -373,24 +367,22 @@
     },
     {
       "id": "klm26",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2027-01-01",
       "httpStatus": 200,
       "status": "reviewed",
-      "note": "Matches registry.",
-      "excerpt": "Power banks count as spare batteries, and you can bring up to 2. ... between 100 Wh and 160 Wh? You'll need to ask for permission first. ... using or charging it on board is also not allowed.",
-      "applicability": "KLM flights (all routes operated by this carrier, per retrieved page).",
-      "notReadAgain": "refuses-automatic-reading"
+      "note": "Opened in a browser on 1 January 2027, on klm.gr, where klm.com sends visitors from Greece: unchanged. The page still describes permission for 100–160 Wh. From 1 January 2027 the IATA rules allow at most 100 Wh.",
+      "excerpt": "Power banks count as spare batteries, and you can bring up to 2. ... Got a battery between 100 Wh and 160 Wh? You'll need to ask for permission first. ... It's not allowed to put it in the overhead bin, and using or charging it on board is also not allowed.",
+      "applicability": "KLM flights (all routes operated by this carrier, per retrieved page)."
     },
     {
       "id": "sia26",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2027-01-01",
       "httpStatus": 200,
       "status": "reviewed",
-      "note": "Supporting passage inspected in this audit; not a guarantee of future policy or complete worldwide coverage.",
-      "excerpt": "Each passenger may carry a maximum of two power banks* on board on all SIA flights.",
-      "applicability": "Singapore Airlines: two banks; up to 100 Wh without approval, through 160 Wh with approval, no onboard use or recharge.",
-      "retrievalSha256": "eadcad13ae13ef5817b0ea70b347c461920af47ebf566897e92fa2429c2004ea",
-      "notReadAgain": "refuses-automatic-reading"
+      "note": "Read again on 1 January 2027. CHANGED: the page no longer describes approval for 100–160 Wh. Power banks above 100 Wh are not allowed on board.",
+      "excerpt": "The use of power banks is also prohibited during the flight. ... Each passenger may carry a maximum of two power banks* on board their flights. ... Power banks must be carried in cabin baggage and are not permitted in checked baggage. ... Power banks above 100Wh are not allowed on board.",
+      "applicability": "Singapore Airlines flights: two banks, each up to 100 Wh, no onboard use or recharge, no overhead storage.",
+      "retrievalSha256": "c36418d1f8cf4cd04e0b56ce32ab6fda63dc57d876d180ec12efcd337c2602dd"
     },
     {
       "id": "qantas26",
@@ -431,11 +423,12 @@
     },
     {
       "id": "vueling26",
-      "checkedAt": "2026-11-17",
+      "checkedAt": "2027-01-01",
       "httpStatus": 200,
-      "status": "needs-review",
-      "note": "Retrieved page links a power-bank article but the limits were not in the retrieved text.",
-      "notReadAgain": "refuses-automatic-reading"
+      "status": "reviewed",
+      "note": "Read on 1 January 2027 on the airline's own page.",
+      "excerpt": "Maximum of 2 devices per passenger ... Each battery must have a capacity of 100 Wh or less ... They must always travel with you in the cabin and never in checked baggage ... Once on board, they must be kept in a visible place and never in the overhead compartments ... They cannot be charged or used to charge other devices during the flight",
+      "applicability": "Vueling flights, as described on this page. Partner airlines can have other rules."
     },
     {
       "id": "turkish26",
@@ -907,5 +900,6 @@
   ],
   "secondPass": "2026-11-17",
   "thirdPass": "2026-12-25",
-  "fourthPass": "2026-12-31"
+  "fourthPass": "2026-12-31",
+  "fifthPass": "2027-01-01"
 }
