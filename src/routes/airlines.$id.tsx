@@ -48,7 +48,7 @@ function Page() {
       </section>
       <Block title={`Can I bring a power bank on ${a.short}?`}>
         <p className="text-foreground text-lg">{airlineAnswer(a)}</p>
-        {verified(a) && (() => { const s = airlineStats(a); return <p>Among the {s.total} airlines with verified limits in CabinVolt, {s.oneBank} cap passengers at one power bank{s.isOneBank ? ` (${a.short} is one of them)` : ""}, {s.noUse} ban in-flight use, and {s.approval} described an approval route for 100–160 Wh in 2026. From 1 January 2027 the IATA rules forbid power banks over 100 Wh. <Link to="/power-bank-rules-2027" className="text-primary hover:underline">What changed →</Link></p>; })()}
+        {verified(a) && (() => { const s = airlineStats(a); return <p>Among the {s.total} airlines with verified limits in CabinVolt, {s.oneBank} cap passengers at one power bank{s.isOneBank ? ` (${a.short} is one of them)` : ""}, {s.noUse} ban in-flight use, and {s.approval} still described an approval route for 100–160 Wh when we last read their page. From 1 January 2027 the IATA rules forbid power banks over 100 Wh. <Link to="/power-bank-rules-2027" className="text-primary hover:underline">What changed →</Link></p>; })()}
       </Block>
       <Block title={`Which power bank sizes are allowed on ${a.short}?`}>
         <p>Watt-hours (Wh) decide what flies, not mAh. Convert with mAh × {"3.7"} V ÷ 1000, or read the Wh value printed on the label, which always takes precedence.</p>

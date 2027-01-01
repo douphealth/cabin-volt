@@ -38,6 +38,16 @@ Read again: ICAO, FAA PackSafe, UK CAA, both IATA extracts for 2027, easyJet, Sc
 - National rules: China, South Korea, Japan, Hong Kong, the UK CAA and the TSA were added as sources for `/countries`.
 - Titles and descriptions carry no year, so they stay true without a yearly edit.
 
+## Fifth pass — 1 January 2027
+
+The twelve airline records still dated 17 November 2026 were tried again. Seven were read on the airline's own page: three by automatic reading, with every quote compared word for word with the page text, and four opened in a browser on 1 January 2027 because they could not be read automatically. Those four carry no retrieval hash.
+
+- **Read automatically:** Ryanair is unchanged. Singapore Airlines no longer describes approval for 100–160 Wh: its page now says power banks above 100 Wh are not allowed on board. That page gives no publication date, so the older one was removed from the source record. Vueling has its own page on power banks with limits that were unknown here: two per passenger, 100 Wh each, cabin only, not in the overhead compartments, no use and no charging on board. The source now points to that page.
+- **Opened in a browser:** KLM and Emirates are unchanged. British Airways is unchanged, and its storage rule was added. IndiGo's limit of two is now confirmed. Its page allows up to 160 Wh and describes no approval, so the record says `ask`, uses the IATA limit of 100 Wh and stays `partial`.
+- **Not read again:** AEGEAN, Korean Air, Lufthansa, Qatar Airways (403) and Wizz Air (403 and a CAPTCHA) refuse automatic reading. Nothing was done to get around this, and their check date stays 17 November 2026.
+- Both IATA extracts for 2027 were opened again and still say the same: no power bank over 100 Wh, no more than two.
+- Airline pages no longer count approval routes "in 2026" but those that an airline's page still described when it was last read.
+
 ## Inventory (first pass)
 
 | Source | Retrieval | Audit status |
